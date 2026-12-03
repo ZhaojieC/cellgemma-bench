@@ -21,11 +21,11 @@ pip install numpy
 python reproduce.py
 ```
 
-It reads `results/` (34 questions, 16 draws each, and three timing runs), prints the tables of
+It reads `results/` (34 questions, 16 draws each, and four timing runs), prints the tables of
 the paper and ends with
 
 ```
-23 of 23 headline numbers reproduced
+24 of 24 headline numbers reproduced
 ```
 
 ## Why one answer is not a prediction
@@ -51,7 +51,8 @@ expressed genes of your cell. A gene further down is invisible to it.
 ## Ask your own question
 
 You need the weights of `google/cellgemma-e4b` (Apache 2.0, about 16 GB) and one GPU. Sixteen
-draws take about twenty minutes on an L40S or an H100. A 24 GB card needs `--batch 2`.
+draws take about twenty minutes on an L40S or an H100. A 24 GB card needs `--batch 2` and
+takes about forty minutes.
 
 ```
 pip install -r requirements.txt
@@ -125,7 +126,7 @@ cgread/read.py               reading rules: complete draws, listed up and down, 
 cgread/decoder.py            the decoder network of the model card
 benchmark/                   the questions and the literature directions
 results/pass3 ... pass6      every draw of every question of the paper
-results/gpu                  the same question timed on three kinds of GPU
+results/gpu                  the same question timed on four kinds of GPU
 data/monocyte_baseline.json  pseudobulk of 4292 classical monocytes of four healthy donors
 tools/                       how that baseline was built
 tests/test_prompts.py        the prompts built here match the stored results (tokenizer only)

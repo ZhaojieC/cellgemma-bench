@@ -155,6 +155,8 @@ checks = [
     ("interferon gamma, five baselines: CD163 and MERTK listed down", (20, 20), (five["CD163"][0]["down"], five["MERTK"][0]["down"])),
     ("four temperatures: complete draws of 64", 14, sum(Q6[t]["n_finished"] for t in T6)),
     ("seconds per usable answer, H100 and L40S", (75.7, 75.2), (round(gpu["h100"][1], 1), round(gpu["l40s"][1], 1))),
+    ("seconds per usable answer, RTX PRO 6000 Blackwell and RTX 3090", (38.5, 180.9),
+     (round(gpu["blackwell"][1], 1), round(gpu["3090"][1], 1))),
 ]
 print("\nHeadline numbers of the paper against these results")
 bad = 0
