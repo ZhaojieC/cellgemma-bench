@@ -1,0 +1,342 @@
+{
+ "_about": "The questions of the paper. Each is asked 16 times at temperature 0.7 unless a temperature is given. 'set' is the folder of results/ that holds our answers. A baseline is cell:<i> (a control cell distributed with the model), pool (the distributed control cells pooled) or file:<path>:<profile>:<total> (pseudobulk counts of our own).",
+ "watch": [
+  "HBG1",
+  "HBG2",
+  "HBB",
+  "HBA1",
+  "HBZ",
+  "HBE1",
+  "GATA1",
+  "KLF1",
+  "BCL11A",
+  "ZBTB7A",
+  "ALAS2",
+  "SLC25A37",
+  "GYPA",
+  "GYPB",
+  "TFRC",
+  "CD47",
+  "SIRPA",
+  "THBS1",
+  "MERTK",
+  "CD36",
+  "GBA1",
+  "UGCG",
+  "PSAP",
+  "LAMP1",
+  "CTSD",
+  "MYC",
+  "HMOX1",
+  "SLC40A1",
+  "PIEZO1",
+  "SPTA1",
+  "AXL",
+  "CD163",
+  "FCGR1A",
+  "FCGR2A",
+  "FCGR3A",
+  "TIMD4",
+  "STAB2",
+  "ITGAM",
+  "ITGB2",
+  "FTL",
+  "FTH1",
+  "SPIC",
+  "CHIT1",
+  "STAT1",
+  "IRF1",
+  "GBP1",
+  "CXCL10",
+  "SOCS3",
+  "IL1B",
+  "TNF",
+  "CCL2",
+  "CD14",
+  "LYZ",
+  "GBA",
+  "HBD",
+  "LIN28B",
+  "SOX6",
+  "MYB"
+ ],
+ "questions": [
+  {
+   "tag": "a_myc_k562",
+   "set": "pass3",
+   "kind": "knockdown",
+   "target": "MYC",
+   "dataset": "k562",
+   "baseline": "cell:0"
+  },
+  {
+   "tag": "b_bcl11a_k562",
+   "set": "pass3",
+   "kind": "knockdown",
+   "target": "BCL11A",
+   "dataset": "k562",
+   "baseline": "cell:0"
+  },
+  {
+   "tag": "b2_zbtb7a_k562",
+   "set": "pass3",
+   "kind": "knockdown",
+   "target": "ZBTB7A",
+   "dataset": "k562",
+   "baseline": "cell:0"
+  },
+  {
+   "tag": "b3_gata1_k562",
+   "set": "pass3",
+   "kind": "knockdown",
+   "target": "GATA1",
+   "dataset": "k562",
+   "baseline": "cell:0"
+  },
+  {
+   "tag": "b4_klf1_k562",
+   "set": "pass3",
+   "kind": "knockdown",
+   "target": "KLF1",
+   "dataset": "k562",
+   "baseline": "cell:0"
+  },
+  {
+   "tag": "c_cd47_k562",
+   "set": "pass3",
+   "kind": "knockdown",
+   "target": "CD47",
+   "dataset": "k562",
+   "baseline": "cell:0"
+  },
+  {
+   "tag": "d_sirpa_k562",
+   "set": "pass3",
+   "kind": "knockdown",
+   "target": "SIRPA",
+   "dataset": "k562",
+   "baseline": "cell:0"
+  },
+  {
+   "tag": "e_gba1_k562",
+   "set": "pass3",
+   "kind": "knockdown",
+   "target": "GBA1",
+   "dataset": "k562",
+   "baseline": "cell:0"
+  },
+  {
+   "tag": "f_panobinostat_tahoe",
+   "set": "pass3",
+   "kind": "drug",
+   "dataset": "tahoe",
+   "baseline": "cell:0",
+   "text": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM"
+  },
+  {
+   "tag": "m_ifng_pooled_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142"
+  },
+  {
+   "tag": "m_il6_pooled_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IL6",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142"
+  },
+  {
+   "tag": "m_tnf_pooled_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "TNF",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142"
+  },
+  {
+   "tag": "m_il10_pooled_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IL10",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142"
+  },
+  {
+   "tag": "m_il4_pooled_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IL4",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142"
+  },
+  {
+   "tag": "m_tgfb1_pooled_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "TGFB1",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142"
+  },
+  {
+   "tag": "m_ifng_pooled_T1543",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:1543"
+  },
+  {
+   "tag": "m_ifng_pooled_T4000",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:4000"
+  },
+  {
+   "tag": "m_ifng_donor_Normal1_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:donor_Normal 1:12142"
+  },
+  {
+   "tag": "m_ifng_donor_Normal2_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:donor_Normal 2:12142"
+  },
+  {
+   "tag": "m_ifng_donor_Normal3_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:donor_Normal 3:12142"
+  },
+  {
+   "tag": "m_ifng_donor_Normal4_T12142",
+   "set": "pass4",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:donor_Normal 4:12142"
+  },
+  {
+   "tag": "p_bcl11a_k562pb",
+   "set": "pass5",
+   "kind": "knockdown",
+   "target": "BCL11A",
+   "dataset": "k562",
+   "baseline": "pool"
+  },
+  {
+   "tag": "p_zbtb7a_k562pb",
+   "set": "pass5",
+   "kind": "knockdown",
+   "target": "ZBTB7A",
+   "dataset": "k562",
+   "baseline": "pool"
+  },
+  {
+   "tag": "p_klf1_k562pb",
+   "set": "pass5",
+   "kind": "knockdown",
+   "target": "KLF1",
+   "dataset": "k562",
+   "baseline": "pool"
+  },
+  {
+   "tag": "p_gata1_k562pb",
+   "set": "pass5",
+   "kind": "knockdown",
+   "target": "GATA1",
+   "dataset": "k562",
+   "baseline": "pool"
+  },
+  {
+   "tag": "p_myc_k562pb",
+   "set": "pass5",
+   "kind": "knockdown",
+   "target": "MYC",
+   "dataset": "k562",
+   "baseline": "pool"
+  },
+  {
+   "tag": "p_cd47_k562pb",
+   "set": "pass5",
+   "kind": "knockdown",
+   "target": "CD47",
+   "dataset": "k562",
+   "baseline": "pool"
+  },
+  {
+   "tag": "p_sirpa_k562pb",
+   "set": "pass5",
+   "kind": "knockdown",
+   "target": "SIRPA",
+   "dataset": "k562",
+   "baseline": "pool"
+  },
+  {
+   "tag": "p_gba1_k562pb",
+   "set": "pass5",
+   "kind": "knockdown",
+   "target": "GBA1",
+   "dataset": "k562",
+   "baseline": "pool"
+  },
+  {
+   "tag": "t_ifng_mono_temp0p7",
+   "set": "pass6",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142",
+   "temperature": 0.7
+  },
+  {
+   "tag": "t_ifng_mono_temp0p5",
+   "set": "pass6",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142",
+   "temperature": 0.5
+  },
+  {
+   "tag": "t_ifng_mono_temp0p3",
+   "set": "pass6",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142",
+   "temperature": 0.3
+  },
+  {
+   "tag": "t_ifng_mono_temp0p1",
+   "set": "pass6",
+   "kind": "cytokine",
+   "target": "IFNG",
+   "dataset": "parse",
+   "baseline": "file:data/monocyte_baseline.json:pooled:12142",
+   "temperature": 0.1
+  },
+  {
+   "tag": "t_myc_k562_temp0p1",
+   "set": "pass6",
+   "kind": "knockdown",
+   "target": "MYC",
+   "dataset": "k562",
+   "baseline": "cell:0",
+   "temperature": 0.1
+  }
+ ]
+}

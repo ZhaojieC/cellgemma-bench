@@ -1,0 +1,8 @@
+# reproduce.py and "python -m cgread report|score" need only numpy.
+numpy
+# Asking the model (ask, benchmark) and "shown" on a distributed baseline also need:
+torch
+transformers
+accelerate
+safetensors
+huggingface_hub
