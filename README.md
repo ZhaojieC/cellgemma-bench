@@ -1,9 +1,9 @@
-# Reading CellGemma
+# cellgemma-bench
 
 Code, stored answers and a small benchmark for the paper
 
-> Z. Chai and G. E. Karniadakis, *Reading CellGemma: A Measurement Protocol for a Cell-Response
-> Language Model* (2026).
+> Z. Chai and G. E. Karniadakis, *Auditing CellGemma: An Independent Evaluation of a
+> Cell-Response Language Model* (2026).
 
 [CellGemma](https://huggingface.co/google/cellgemma-e4b) is a language model that is given a cell
 as text and writes, as text, which genes go up and which go down after a knockdown, a cytokine or
