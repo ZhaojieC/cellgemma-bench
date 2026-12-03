@@ -144,4 +144,9 @@ stored answers in `results/` are released under CC BY 4.0.
 
 ## Cite
 
-If you use the code, the answers or the benchmark, please cite the paper (see `CITATION.cff`).
+Our paper is not online yet. Until it is, please cite the model this repository is about:
+
+> Google DeepMind, *CellGemma* (model card, `google/cellgemma-e4b`), 2026.
+> https://huggingface.co/google/cellgemma-e4b
+
+and link to this repository. The reference of our paper will be added here when it is online.
