@@ -146,7 +146,8 @@ stored answers in `results/` are released under CC BY 4.0.
 
 Our paper is not online yet. Until it is, please cite the model this repository is about:
 
-> Google DeepMind, *CellGemma* (model card, `google/cellgemma-e4b`), 2026.
-> https://huggingface.co/google/cellgemma-e4b
+> E. Wang, P. Mahmoudieh, W. Zhou, D. Zhu, *et al.*, *Predicting Transcriptional Responses to
+> Diverse Perturbations with CellGemma*, technical report, Google DeepMind, 1 December 2026.
+> Model: https://huggingface.co/google/cellgemma-e4b
 
 and link to this repository. The reference of our paper will be added here when it is online.
