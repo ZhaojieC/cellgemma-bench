@@ -11,8 +11,8 @@ a drug. This repository is about how to read what it writes. It gives you three 
 
 1. every answer behind the paper, and one command that recomputes the paper's numbers from them;
 2. a small tool, `cgread`, that asks the model your own question the way the paper does;
-3. the questions and the literature directions we scored against, so that another model or a
-   later version of this one can be put through the same test.
+3. the questions and the literature directions we scored against, and a scorer that takes a plain
+   table, so that another model or a later version of this one can be put through the same test.
 
 ## One command, no GPU
 
@@ -25,7 +25,7 @@ It reads `results/` (34 questions, 16 draws each, and four timing runs), prints 
 the paper and ends with
 
 ```
-24 of 24 headline numbers reproduced
+28 of 28 headline numbers reproduced
 ```
 
 ## Why one answer is not a prediction
@@ -106,7 +106,53 @@ python -m cgread score results/pass4                    # our answers: agrees in
 ```
 
 A pair is scored on what the complete answers list, not on the decoded number. It agrees when
-more complete answers list the gene in the expected direction than against it.
+more complete answers list the gene in the expected direction than against it. A pair whose
+source found no change agrees when no complete answer lists the gene.
+
+## Score another model
+
+The questions and the directions in `benchmark/` do not depend on CellGemma. Any model that says
+which way a perturbation moves a gene can be scored on them. The nine questions are
+
+- five cytokines (IFNG, TNF, IL10, IL6 and IL4) added to human classical monocytes, with our
+  baseline of 4292 cells in `data/monocyte_baseline.json`;
+- four knockdowns (BCL11A, ZBTB7A, KLF1 and GATA1) in K562 cells.
+
+Write the answers of your model as a table with one row per question and gene. The names are
+those of `benchmark/ground_truth.json`.
+
+```
+question,gene,up,down,n
+IFNG on monocytes,CD163,0,1,1
+KLF1 knockdown,HBG1,4,0,6
+```
+
+`n` is the number of answers your model gave. `up` and `down` count the answers that list or
+predict the gene going up and going down. A model that gives one answer per question has n = 1.
+A model that gives a number per gene can write a column `change` in place of the three counts.
+Its sign is the direction, and with `--none-below 0.05` a change smaller than 0.05 in size counts
+as no change. Then
+
+```
+python -m cgread score-csv my_model.csv                 # no GPU, no numpy
+```
+
+prints every pair with the call on your table and, beside it, the call of the data-set average.
+That average is the change CellGemma gives a gene its answer does not list (Eq. 1 of the paper);
+the CellGemma report calls it the mean-shift baseline. It needs no model, and it is the reference
+a model should beat. It always predicts some change, so it is scored only on pairs with a
+direction. To compare with the average change of your own training data instead, give a table
+with the columns question, gene and change as `--reference`.
+
+`benchmark/cellgemma_answers.csv` holds our own answers in this form, written by
+
+```
+python -m cgread export results/pass4 results/pass5 --out benchmark/cellgemma_answers.csv
+```
+
+On the twelve monocyte pairs CellGemma agrees in 6 and the data-set average in 6 of the 11 with
+a direction. On the eight fetal globin pairs CellGemma agrees in 5 and the average in 2.
+`benchmark/dataset_average.csv` is the default reference.
 
 ## What is in a result file
 
@@ -123,13 +169,16 @@ each list and the watched genes.
 reproduce.py                 the numbers of the paper from results/, no GPU
 cgread/model.py              prompt, generation, decoder call, one question asked many times
 cgread/read.py               reading rules: complete draws, listed up and down, scoring
+cgread/table.py              the table route: export our answers, score any model's table
 cgread/decoder.py            the decoder network of the model card
-benchmark/                   the questions and the literature directions
+benchmark/                   the questions, the literature directions, our answers as a table
+                             and the data-set average of each pair
 results/pass3 ... pass6      every draw of every question of the paper
 results/gpu                  the same question timed on four kinds of GPU
 data/monocyte_baseline.json  pseudobulk of 4292 classical monocytes of four healthy donors
 tools/                       how that baseline was built
 tests/test_prompts.py        the prompts built here match the stored results (tokenizer only)
+tests/test_table.py          the table route (standard library only)
 ```
 
 ## Licences and sources

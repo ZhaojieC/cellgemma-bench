@@ -1,10 +1,12 @@
-"""Command line: python -m cgread {ask,report,shown,benchmark,score} ...
+"""Command line: python -m cgread {ask,report,shown,benchmark,score,export,score-csv} ...
 
   ask        ask the model one question many times (needs a GPU and the model weights)
   report     read a stored result for chosen genes (no GPU)
   shown      is a gene among the 1000 genes the prompt shows? (no GPU)
   benchmark  ask the questions of benchmark/questions.json (needs a GPU)
   score      score a folder of results against the verified directions (no GPU)
+  export     write stored results as a table of counts per question and gene (no GPU)
+  score-csv  score such a table from any model, beside the data-set average (no GPU)
 """
 
 import argparse
@@ -12,7 +14,7 @@ import json
 import os
 import sys
 
-from . import read
+from . import read, table
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -113,6 +115,31 @@ def cmd_score(a):
     print("agrees in %d of %d pairs" % (agree, scored))
 
 
+def _load_many(paths):
+    out = {}
+    for path in paths:
+        r = read.load(path)
+        out.update({r["tag"]: r} if "draws" in r else r)
+    return out
+
+
+def cmd_export(a):
+    rows = table.export(_load_many(a.results), json.load(open(a.truth)))
+    table.write(rows, a.out)
+    print("wrote %d question and gene pairs to %s" % (len(rows), a.out))
+
+
+def cmd_score_csv(a):
+    truth = json.load(open(a.truth))
+    tab = table.load(a.table, a.none_below)
+    known = {(q, g) for q, g, _ in table.pairs(truth)}
+    for key in sorted(set(tab) - known):
+        print("not a pair of the benchmark, ignored: %s / %s" % key)
+    ref = None if a.reference.lower() == "none" else table.load_reference(a.reference)
+    rows, tot = table.score(tab, truth, ref)
+    print(table.format_score(rows, tot, a.name or os.path.basename(a.table)))
+
+
 def main():
     p = argparse.ArgumentParser(prog="cgread", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -159,6 +186,22 @@ def main():
     s.add_argument("results", help="a folder of result files")
     s.add_argument("--truth", default=os.path.join(HERE, "benchmark", "ground_truth.json"))
     s.set_defaults(f=cmd_score)
+
+    s = sub.add_parser("export")
+    s.add_argument("results", nargs="+", help="result files or folders")
+    s.add_argument("--truth", default=os.path.join(HERE, "benchmark", "ground_truth.json"))
+    s.add_argument("--out", required=True, help="the table to write (.csv)")
+    s.set_defaults(f=cmd_export)
+
+    s = sub.add_parser("score-csv")
+    s.add_argument("table", help="question,gene,up,down,n or question,gene,change")
+    s.add_argument("--truth", default=os.path.join(HERE, "benchmark", "ground_truth.json"))
+    s.add_argument("--reference", default=os.path.join(HERE, "benchmark", "dataset_average.csv"),
+                   help="question,gene,change of a reference; 'none' leaves it out")
+    s.add_argument("--none-below", type=float, default=0.0,
+                   help="with a change column: a smaller change in size counts as no change")
+    s.add_argument("--name", help="what to call the table in the last line")
+    s.set_defaults(f=cmd_score_csv)
 
     a = p.parse_args()
     a.f(a)

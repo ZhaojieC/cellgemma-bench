@@ -7,12 +7,13 @@ timing runs. The script prints the tables and then checks the headline numbers o
 against what it has just computed.
 """
 
+import csv
 import json
 import os
 
 import numpy as np
 
-from cgread import read
+from cgread import read, table
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 R = lambda *p: os.path.join(HERE, "results", *p)
@@ -113,6 +114,39 @@ for row in gt:
     print("  %-7s expected %-5s complete %2d of %d  up %2d  down %2d  %s"
           % (g, row["expected"], r["complete"], r["draws"], r["up"], r["down"], five[g][1]))
 
+# The simplest alternative: the data-set average, which the model returns for every gene its answer
+# does not list (Eq. 1; the CellGemma report's mean-shift baseline). Scored through the table route,
+# export and then score-csv, which is what anyone scoring another model uses.
+truth = json.load(open(os.path.join(HERE, "benchmark", "ground_truth.json")))
+print("\nThe data-set average against the same directions")
+ex4 = table.export(Q4, truth)
+rows4, tot4 = table.score({(r["question"], r["gene"]): (r["up"], r["down"], r["n"]) for r in ex4}, truth,
+                          {(r["question"], r["gene"]): r["dataset_average"] for r in ex4})
+print(table.format_score(rows4, tot4, "the model, pooled monocytes (pass 4),"))
+ex5 = table.export(Q5, truth)
+rows5, tot5 = table.score({(r["question"], r["gene"]): (r["up"], r["down"], r["n"]) for r in ex5}, truth,
+                          {(r["question"], r["gene"]): r["dataset_average"] for r in ex5})
+print(table.format_score(rows5, tot5, "the model, pooled K562 (pass 5),"))
+exp5 = {row["genes"][0]: row["expected"] for row in gt if row["tags"][0] == IF5[0]}
+avg5 = {g: Q4[IF5[0]]["summary_over_finished_draws"]["watch"][g]["fallback"] for g in exp5}
+assert all(Q4[t]["summary_over_finished_draws"]["watch"][g]["fallback"] == avg5[g] for t in IF5 for g in exp5)
+move5 = [g for g in exp5 if exp5[g] != "none"]
+model5 = sum(five[g][1] == "agrees" for g in move5)
+average5 = sum((avg5[g] > 0) == (exp5[g] == "up") for g in move5)
+print("  interferon gamma over five baselines: of the %d pairs that should move the model has %d and the average %d"
+      % (len(move5), model5, average5))
+
+# the two tables in benchmark/ must be what export writes from these results
+fresh = table.export({**Q4, **Q5}, truth)
+with open(os.path.join(HERE, "benchmark", "cellgemma_answers.csv"), newline="") as fh:
+    committed = [(r["question"], r["gene"], int(r["up"]), int(r["down"]), int(r["n"]), round(float(r["dataset_average"]), 6))
+                 for r in csv.DictReader(fh)]
+if committed != [(r["question"], r["gene"], r["up"], r["down"], r["n"], round(r["dataset_average"], 6)) for r in fresh] \
+        or table.load_reference(os.path.join(HERE, "benchmark", "dataset_average.csv")) != {
+            (r["question"], r["gene"]): round(r["dataset_average"], 6) for r in fresh}:
+    raise SystemExit("benchmark/cellgemma_answers.csv or benchmark/dataset_average.csv is not what "
+                     "python -m cgread export results/pass4 results/pass5 writes")
+
 T6 = ["t_ifng_mono_temp0p7", "t_ifng_mono_temp0p5", "t_ifng_mono_temp0p3", "t_ifng_mono_temp0p1"]
 completion(Q6, "The interferon gamma question at four sampling temperatures, and a K562 control (pass 6)")
 
@@ -153,6 +187,12 @@ checks = [
     ("interferon gamma, five baselines: complete draws", 20, five["STAT1"][0]["complete"]),
     ("interferon gamma, five baselines: directions that hold, of six", 5, sum(c == "agrees" for _, c in five.values())),
     ("interferon gamma, five baselines: CD163 and MERTK listed down", (20, 20), (five["CD163"][0]["down"], five["MERTK"][0]["down"])),
+    ("data-set average: pooled panel, pairs that agree, of those with a direction", (6, 11),
+     (tot4["ref_agrees"], tot4["ref_scored"])),
+    ("the table route gives the same panel: model agrees, of twelve", (6, 12), (tot4["agrees"], tot4["pairs"])),
+    ("interferon gamma, five baselines: the five pairs that should move, model and average", (5, 3), (model5, average5)),
+    ("fetal globin, pooled K562: pairs that agree of eight, model and average", (5, 2, 8),
+     (tot5["agrees"], tot5["ref_agrees"], tot5["pairs"])),
     ("four temperatures: complete draws of 64", 14, sum(Q6[t]["n_finished"] for t in T6)),
     ("seconds per usable answer, H100 and L40S", (75.7, 75.2), (round(gpu["h100"][1], 1), round(gpu["l40s"][1], 1))),
     ("seconds per usable answer, RTX PRO 6000 Blackwell and RTX 3090", (38.5, 180.9),
