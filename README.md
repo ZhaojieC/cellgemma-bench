@@ -46,7 +46,7 @@ things follow, and the tool handles each.
   can tell a prediction from the default.
 
 And one thing to check before asking at all: the prompt shows the model only the 1000 most
-expressed genes of your cell. A gene further down is invisible to it.
+expressed genes of your cell. A gene further down is never read from your cell.
 
 ## Ask your own question
 
