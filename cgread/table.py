@@ -37,11 +37,12 @@ def export(results, truth):
     """Rows (question, gene, up, down, n, dataset_average) from stored CellGemma results.
 
     `results` is {tag: result}, as read.load gives for a folder. A pair is exported when one or
-    more of its tags are present; its counts are over the complete draws of all of them."""
+    more of its tags are present; its counts are over the complete draws of all of them. A result
+    without a complete draw holds no answer and is left out."""
     rows = []
     tags = tags_of(truth)
     for q, g, _ in pairs(truth):
-        have = [results[t] for t in tags[(q, g)] if t in results]
+        have = [results[t] for t in tags[(q, g)] if t in results and results[t]["n_finished"]]
         if not have:
             continue
         r = read.read_gene(have, g)

@@ -21,11 +21,11 @@ pip install numpy
 python reproduce.py
 ```
 
-It reads `results/` (34 questions, 16 draws each, and four timing runs), prints the tables of
+It reads `results/` (39 questions, 16 draws each, and four timing runs), prints the tables of
 the paper and ends with
 
 ```
-28 of 28 headline numbers reproduced
+32 of 32 headline numbers reproduced
 ```
 
 ## Why one answer is not a prediction
@@ -173,7 +173,7 @@ cgread/table.py              the table route: export our answers, score any mode
 cgread/decoder.py            the decoder network of the model card
 benchmark/                   the questions, the literature directions, our answers as a table
                              and the data-set average of each pair
-results/pass3 ... pass6      every draw of every question of the paper
+results/pass3 ... pass7      every draw of every question of the paper
 results/gpu                  the same question timed on four kinds of GPU
 data/monocyte_baseline.json  pseudobulk of 4292 classical monocytes of four healthy donors
 tools/                       how that baseline was built
@@ -189,7 +189,10 @@ this repository.
 
 `data/monocyte_baseline.json` is derived from the PBMC atlas of Lee *et al.*, Science Immunology
 5, eabd1554 (2020), as curated and distributed by CZ CELLxGENE Discover under CC BY 4.0. The
-stored answers in `results/` are released under CC BY 4.0.
+stored answers in `results/` are released under CC BY 4.0. The answers in `results/pass7` were
+given on a profile of PBS-treated CD14 monocytes formed from the processed Parse file that the Arc
+Institute publishes (`arcinstitute/State-Parse-Filtered` on Hugging Face, CC BY-NC 4.0). That
+profile is not in this repository.
 
 ## Cite
 

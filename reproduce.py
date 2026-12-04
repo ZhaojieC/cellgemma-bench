@@ -2,7 +2,7 @@
 
     python reproduce.py
 
-results/pass3 ... pass6 hold every draw of every question of the paper, and results/gpu the
+results/pass3 ... pass7 hold every draw of every question of the paper, and results/gpu the
 timing runs. The script prints the tables and then checks the headline numbers of the paper
 against what it has just computed.
 """
@@ -17,7 +17,7 @@ from cgread import read, table
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 R = lambda *p: os.path.join(HERE, "results", *p)
-Q3, Q4, Q5, Q6, QG = (read.load(R(d)) for d in ("pass3", "pass4", "pass5", "pass6", "gpu"))
+Q3, Q4, Q5, Q6, Q7, QG = (read.load(R(d)) for d in ("pass3", "pass4", "pass5", "pass6", "pass7", "gpu"))
 
 
 def jacc(a, b):
@@ -136,6 +136,19 @@ average5 = sum((avg5[g] > 0) == (exp5[g] == "up") for g in move5)
 print("  interferon gamma over five baselines: of the %d pairs that should move the model has %d and the average %d"
       % (len(move5), model5, average5))
 
+# Pass 7: the five cytokines of the panel asked again on PBS-treated CD14 monocytes of the Parse
+# cytokine experiment, the control cells of that experiment (Section 4.5). The profile is not in this
+# repository (its source is CC BY-NC); the answers are. The same literature directions, with the
+# tags p_ in place of m_.
+completion(Q7, "The five panel cytokines on PBS-treated CD14 monocytes of the Parse experiment (pass 7)")
+FIVE = ("ifng", "il6", "tnf", "il10", "il4")
+truth7 = {"pairs": [dict(row, tags=["p" + row["tags"][0][1:]]) for row in gt
+                    if row["tags"][0] in ["m_%s_pooled_T12142" % q for q in FIVE]]}
+ex7 = table.export(Q7, truth7)
+rows7, tot7 = table.score({(r["question"], r["gene"]): (r["up"], r["down"], r["n"]) for r in ex7}, truth7,
+                          {(r["question"], r["gene"]): r["dataset_average"] for r in ex7})
+print(table.format_score(rows7, tot7, "the model, Parse PBS CD14 monocytes (pass 7),"))
+
 # the two tables in benchmark/ must be what export writes from these results
 fresh = table.export({**Q4, **Q5}, truth)
 with open(os.path.join(HERE, "benchmark", "cellgemma_answers.csv"), newline="") as fh:
@@ -197,6 +210,13 @@ checks = [
     ("seconds per usable answer, H100 and L40S", (75.7, 75.2), (round(gpu["h100"][1], 1), round(gpu["l40s"][1], 1))),
     ("seconds per usable answer, RTX PRO 6000 Blackwell and RTX 3090", (38.5, 180.9),
      (round(gpu["blackwell"][1], 1), round(gpu["3090"][1], 1))),
+    ("pass 7: complete draws of 80 on the Parse PBS CD14 profile", 28, sum(q["n_finished"] for q in Q7.values())),
+    ("the same five questions on the atlas profile: complete draws of 80", 10,
+     sum(Q4["m_%s_pooled_T12142" % q]["n_finished"] for q in FIVE)),
+    ("pass 7: complete draws of IL-10, IL-6, TNF, IL-4 and IFN-gamma", (15, 11, 1, 1, 0),
+     tuple(Q7["p_%s_pooled_T12142" % q]["n_finished"] for q in ("il10", "il6", "tnf", "il4", "ifng"))),
+    ("pass 7: pairs with an answer, model agrees, average agrees", (6, 3, 3),
+     (tot7["pairs"], tot7["agrees"], tot7["ref_agrees"])),
 ]
 print("\nHeadline numbers of the paper against these results")
 bad = 0
