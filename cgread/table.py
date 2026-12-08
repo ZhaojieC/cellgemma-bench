@@ -14,6 +14,9 @@ a change smaller in size than `none_below` counts as no change.
 The reference is the data-set average: the change that CellGemma gives a gene its answer does not
 list (Eq. 1 of the paper; the CellGemma report calls it the mean-shift baseline). It needs no
 model at all. It always predicts some change, so it is scored only on pairs with a direction.
+
+The score also gives the floor of a table that says "up" for every pair. With 13 of the 20 pairs
+expected up, that constant already agrees in 13, so a model has to beat it as well.
 """
 
 import csv
@@ -102,7 +105,7 @@ def score(table, truth, reference=None):
 
     Returns the per-pair rows and the totals. A pair the table leaves out is not scored."""
     rows, tot = [], {"pairs": 0, "agrees": 0, "directional": 0, "agrees_directional": 0,
-                     "ref_scored": 0, "ref_agrees": 0}
+                     "ref_scored": 0, "ref_agrees": 0, "up_agrees": 0, "up_agrees_directional": 0}
     for q, g, exp in pairs(truth):
         if (q, g) not in table:
             continue
@@ -117,9 +120,12 @@ def score(table, truth, reference=None):
             tot["ref_agrees"] += rcall == "agrees"
         tot["pairs"] += 1
         tot["agrees"] += call == "agrees"
+        up_call = read.score(1, 0, exp)
+        tot["up_agrees"] += up_call == "agrees"
         if exp != "none":
             tot["directional"] += 1
             tot["agrees_directional"] += call == "agrees"
+            tot["up_agrees_directional"] += up_call == "agrees"
         rows.append({"question": q, "gene": g, "expected": exp, "up": up, "down": down, "n": n,
                      "call": call, "reference": ref, "reference_call": rcall})
     return rows, tot
@@ -134,6 +140,8 @@ def format_score(rows, tot, name="table"):
             "--" if r["reference"] is None else "%+.4f" % r["reference"], r["reference_call"]))
     lines.append("%s agrees in %d of %d pairs (%d of the %d with a direction)"
                  % (name, tot["agrees"], tot["pairs"], tot["agrees_directional"], tot["directional"]))
+    lines.append('a table that always says "up" agrees in %d of %d pairs (%d of the %d with a direction)'
+                 % (tot["up_agrees"], tot["pairs"], tot["up_agrees_directional"], tot["directional"]))
     if tot["ref_scored"]:
         lines.append("the data-set average agrees in %d of the %d pairs with a direction"
                      % (tot["ref_agrees"], tot["ref_scored"]))
