@@ -144,6 +144,11 @@ a model should beat. It always predicts some change, so it is scored only on pai
 direction. To compare with the average change of your own training data instead, give a table
 with the columns question, gene and change as `--reference`.
 
+The last lines also give the score of a table that says "up" for every pair. Of the 20 pairs,
+13 are expected up, 6 down and 1 unchanged, so that constant agrees in 13 of 20. Twenty pairs
+with this balance cannot rank models yet; a model should beat both the constant and the
+data-set average. Thanks to @alex00010 for pointing this out (#1).
+
 `benchmark/cellgemma_answers.csv` holds our own answers in this form, written by
 
 ```
@@ -151,7 +156,7 @@ python -m cgread export results/pass4 results/pass5 --out benchmark/cellgemma_an
 ```
 
 On the twelve monocyte pairs CellGemma agrees in 6 and the data-set average in 6 of the 11 with
-a direction. On the eight fetal globin pairs CellGemma agrees in 5 and the average in 2.
+a direction. On the eight fetal globin pairs CellGemma agrees in 5 and the average in 2. The constant "up" agrees in 13 of the 20.
 `benchmark/dataset_average.csv` is the default reference.
 
 ## What is in a result file
