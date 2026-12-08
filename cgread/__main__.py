@@ -1,4 +1,4 @@
-"""Command line: python -m cgread {ask,report,shown,benchmark,score,export,score-csv} ...
+"""Command line: python -m cgread {ask,report,shown,benchmark,score,export,score-csv,baselines} ...
 
   ask        ask the model one question many times (needs a GPU and the model weights)
   report     read a stored result for chosen genes (no GPU)
@@ -7,6 +7,7 @@
   score      score a folder of results against the verified directions (no GPU)
   export     write stored results as a table of counts per question and gene (no GPU)
   score-csv  score such a table from any model, beside the data-set average (no GPU)
+  baselines  score every baseline that needs no model, and compare a table with each (no GPU)
 """
 
 import argparse
@@ -14,7 +15,7 @@ import json
 import os
 import sys
 
-from . import read, table
+from . import baselines, read, table
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -140,6 +141,15 @@ def cmd_score_csv(a):
     print(table.format_score(rows, tot, a.name or os.path.basename(a.table)))
 
 
+def cmd_baselines(a):
+    truth = json.load(open(a.truth))
+    ref = None if a.reference.lower() == "none" else table.load_reference(a.reference)
+    rows, _ = baselines.score(truth, ref)
+    tab = table.load(a.table, a.none_below) if a.table else None
+    print(baselines.format_baselines(rows, truth, tab,
+                                     a.name or (os.path.basename(a.table) if a.table else "table")))
+
+
 def main():
     p = argparse.ArgumentParser(prog="cgread", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -192,6 +202,16 @@ def main():
     s.add_argument("--truth", default=os.path.join(HERE, "benchmark", "ground_truth.json"))
     s.add_argument("--out", required=True, help="the table to write (.csv)")
     s.set_defaults(f=cmd_export)
+
+    s = sub.add_parser("baselines")
+    s.add_argument("--table", help="a table to score beside the baselines, as score-csv takes it")
+    s.add_argument("--truth", default=os.path.join(HERE, "benchmark", "ground_truth.json"))
+    s.add_argument("--reference", default=os.path.join(HERE, "benchmark", "dataset_average.csv"),
+                   help="question,gene,change of the training-data average; 'none' leaves out the "
+                        "baselines that need it")
+    s.add_argument("--none-below", type=float, default=0.0)
+    s.add_argument("--name", help="what to call the table")
+    s.set_defaults(f=cmd_baselines)
 
     s = sub.add_parser("score-csv")
     s.add_argument("table", help="question,gene,up,down,n or question,gene,change")
