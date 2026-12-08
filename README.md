@@ -159,6 +159,38 @@ On the twelve monocyte pairs CellGemma agrees in 6 and the data-set average in 6
 a direction. On the eight fetal globin pairs CellGemma agrees in 5 and the average in 2. The constant "up" agrees in 13 of the 20.
 `benchmark/dataset_average.csv` is the default reference.
 
+## Baselines that need no model
+
+```
+python -m cgread baselines                                        # no GPU, no numpy
+python -m cgread baselines --table benchmark/cellgemma_answers.csv
+```
+
+The first command scores every baseline in `cgread/baselines.py` on the 20 pairs; the second adds
+a table and compares it with each, by an exact two-sided McNemar test on the pairs where exactly
+one of the two is right. Today:
+
+```
+baseline                 agrees of which dir.  what it does
+constant "up"             13/20       13/19   always "up"
+constant "down"            6/20        6/19   always "down"
+data-set average           8/20        8/19   sign of the average change of the training data
+gene neighbour            10/20       10/19   majority of the other pairs about the same gene, leave-one-out
+linear on the average     13/20       13/19   logistic on the data-set average, leave-one-out
+
+cellgemma_answers.csv     11/20     scored on the same pairs
+```
+
+CellGemma's 11 of 20 is below two of the five baselines, both of which agree in 13, and McNemar
+separates it from none of the five (p from 0.125 to 1.000). Twenty pairs cannot rank models.
+
+The two fitted baselines are given the directions of the other 19 pairs and asked for the one left
+out. They know the gene and not the perturbation: the data-set average is a property of the gene,
+so all four cytokine questions about *CD163* carry the same +0.0249. That is why they are here.
+They say how much of this benchmark can be answered without reading the question, and the linear
+one lands exactly on the constant. A nearest-neighbour or linear model over perturbation space
+would need the responses the model was trained on, which are not in this repository.
+
 ## What is in a result file
 
 One JSON file per question: the perturbation text, the number of prompt tokens and the room left
@@ -175,6 +207,7 @@ reproduce.py                 the numbers of the paper from results/, no GPU
 cgread/model.py              prompt, generation, decoder call, one question asked many times
 cgread/read.py               reading rules: complete draws, listed up and down, scoring
 cgread/table.py              the table route: export our answers, score any model's table
+cgread/baselines.py          the baselines that need no model, and the McNemar test
 cgread/decoder.py            the decoder network of the model card
 benchmark/                   the questions, the literature directions, our answers as a table
                              and the data-set average of each pair
