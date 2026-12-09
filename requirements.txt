@@ -1,5 +1,7 @@
 # reproduce.py needs numpy. "python -m cgread report|score|export|score-csv" need only the standard library.
 numpy
+# single_gene/score_knockdowns.py also needs:
+scipy
 # Asking the model (ask, benchmark) and "shown" on a distributed baseline also need:
 torch
 transformers

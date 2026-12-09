@@ -14,6 +14,9 @@ a drug. This repository is about how to read what it writes. It gives you three 
 3. the questions and the literature directions we scored against, and a scorer that takes a plain
    table, so that another model or a later version of this one can be put through the same test.
 
+The folder [`single_gene/`](single_gene/README.md) holds the answers, the tables and the scoring
+script of a second paper, on the knockdown of single disease genes.
+
 ## One command, no GPU
 
 ```
@@ -212,8 +215,11 @@ cgread/decoder.py            the decoder network of the model card
 benchmark/                   the questions, the literature directions, our answers as a table
                              and the data-set average of each pair
 results/pass3 ... pass7      every draw of every question of the paper
+results/pass9, pass10        every draw of the knockdowns of the second paper
+single_gene/                 the second paper: scoring script, gene ranks and tables
 results/gpu                  the same question timed on four kinds of GPU
 data/monocyte_baseline.json  pseudobulk of 4292 classical monocytes of four healthy donors
+data/macrophage_baselines.json  pseudobulk of liver macrophages, Kupffer cells and spleen macrophages
 tools/                       how that baseline was built
 tests/test_prompts.py        the prompts built here match the stored results (tokenizer only)
 tests/test_table.py          the table route (standard library only)
@@ -231,6 +237,11 @@ stored answers in `results/` are released under CC BY 4.0. The answers in `resul
 given on a profile of PBS-treated CD14 monocytes formed from the processed Parse file that the Arc
 Institute publishes (`arcinstitute/State-Parse-Filtered` on Hugging Face, CC BY-NC 4.0). That
 profile is not in this repository.
+
+`data/macrophage_baselines.json` is derived from the liver data of Andrews *et al.*, Journal of
+Hepatology 80, 730 (2024) and the spleen data of Madissoon *et al.*, Genome Biology 21, 1 (2019),
+as curated and distributed by CZ CELLxGENE Discover under CC BY 4.0. The sources of the files in
+`single_gene/` are listed in its README.
 
 ## Cite
 

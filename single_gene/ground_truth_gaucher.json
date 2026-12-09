@@ -1,0 +1,145 @@
+{
+ "_about": "Directions for Gaucher macrophages that a full text supports (read through PubMed Central on 2026-12-08; Boot 2004 and Hollak 1994 from the PDFs of the journals). They compare patient cells with control cells. No source knocks GBA1 down in a human macrophage and reads the transcriptome, so a GBA1 knockdown is compared with them only as an approximation. 'level' says what was measured. 'strength' is 'significant' or 'exploratory' as the source states it.",
+ "written": "2026-12-08 12:08",
+ "pairs": [
+  {
+   "source": "Serfecz et al., Int. J. Mol. Sci. 22, 9912 (2021)",
+   "doi": "10.3390/ijms22189912",
+   "cells": "iPSC-derived macrophages, one type 2 Gaucher patient line against two control lines, no stimulus",
+   "evidence": "microarray, duplicates, fold change above 2 and p < 0.05 (full text, Sections 2.2 to 2.4 and 3.5)",
+   "genes": [
+    "CAT",
+    "VNN2",
+    "DHCR7",
+    "MSMO1",
+    "SLC27A2",
+    "CYP51A1",
+    "FASN",
+    "APOC1",
+    "APOE",
+    "WLS",
+    "LRP6",
+    "CD44"
+   ],
+   "expected": "down",
+   "level": "RNA",
+   "strength": "significant"
+  },
+  {
+   "source": "Serfecz et al., Int. J. Mol. Sci. 22, 9912 (2021)",
+   "doi": "10.3390/ijms22189912",
+   "cells": "iPSC-derived macrophages, one type 2 Gaucher patient line against two control lines, no stimulus",
+   "evidence": "microarray, duplicates, fold change above 2 and p < 0.05 (full text, Sections 2.2 to 2.4 and 3.5)",
+   "genes": [
+    "NAPRT",
+    "IFIT1",
+    "IFIT2",
+    "MX1",
+    "OAS2",
+    "LY6E"
+   ],
+   "expected": "up",
+   "level": "RNA",
+   "strength": "significant"
+  },
+  {
+   "source": "Kramer et al., FEBS Open Bio 6, 902 (2016)",
+   "doi": "10.1002/2211-5463.12078",
+   "genes": [
+    "GPNMB"
+   ],
+   "expected": "up",
+   "level": "RNA and protein",
+   "strength": "one patient spleen against control spleen",
+   "cells": "spleen of a type 1 Gaucher patient; Gaucher cells by immunohistochemistry",
+   "evidence": "northern blot and qPCR (Fig. 2A), western blot (Fig. 2B), immunohistochemistry (Fig. 2D); plasma 25-fold in 59 patients"
+  },
+  {
+   "source": "Kramer et al., FEBS Open Bio 6, 902 (2016)",
+   "doi": "10.1002/2211-5463.12078",
+   "genes": [
+    "PSAP",
+    "CTSD"
+   ],
+   "expected": "up",
+   "level": "protein",
+   "strength": "one patient spleen against control spleen",
+   "cells": "laser-dissected Gaucher cells of one type 1 spleen against normal spleen",
+   "evidence": "mass spectrometry (Fig. 1B): prosaposin, cathepsin D and gpNMB the most striking"
+  },
+  {
+   "source": "Kramer et al., FEBS Open Bio 6, 902 (2016)",
+   "doi": "10.1002/2211-5463.12078",
+   "genes": [
+    "CHIT1"
+   ],
+   "expected": "up",
+   "level": "protein and enzyme activity",
+   "strength": "one patient spleen against control spleen",
+   "cells": "spleen homogenate of a type 1 Gaucher patient against control",
+   "evidence": "Kramer 2016: western blot, in Gaucher spleen and not in control spleen (Fig. 2B). Hollak et al., J. Clin. Invest. 93, 1288 (1994), doi 10.1172/JCI117084, read in full: plasma activity above 600 times the control median in 30 of 32 symptomatic type 1 patients; cultured monocytes begin to secrete the enzyme when they become macrophages. Boot 2004: Gaucher cells label for chitotriosidase (not shown there). Enzyme and protein only; no source measures CHIT1 RNA"
+  },
+  {
+   "source": "Inci et al., Life 16, 741 (2026)",
+   "doi": "10.3390/life16050741",
+   "cells": "monocyte-derived macrophages of two twins with type 1 Gaucher disease on enzyme therapy against two controls",
+   "genes": [
+    "DDIT4",
+    "RPH3A",
+    "SAMSN1"
+   ],
+   "expected": "up",
+   "level": "RNA",
+   "strength": "exploratory",
+   "evidence": "RNA sequencing trend and qRT-PCR (1.7 to 2.3-fold); no gene passes the false discovery rate"
+  },
+  {
+   "source": "Inci et al., Life 16, 741 (2026)",
+   "doi": "10.3390/life16050741",
+   "cells": "monocyte-derived macrophages of two twins with type 1 Gaucher disease on enzyme therapy against two controls",
+   "genes": [
+    "GBA1"
+   ],
+   "expected": "down",
+   "level": "RNA",
+   "strength": "exploratory",
+   "evidence": "Table 4: log fold change -1.59, p 2.85e-3, false discovery rate 0.875"
+  },
+  {
+   "source": "Boot et al., Blood 103, 33 (2004)",
+   "doi": "10.1182/blood-2003-05-1612",
+   "genes": [
+    "CCL18"
+   ],
+   "expected": "up",
+   "level": "RNA and protein",
+   "strength": "one patient spleen against control spleen (RNA); two patient spleens (protein)",
+   "cells": "spleen of type 1 Gaucher patients; Gaucher cells by immunohistochemistry",
+   "evidence": "northern blot: CCL18 mRNA highly expressed in the patient's spleen and almost absent in control tissue (Fig. 6A); CCL18 protein in all Gaucher cells of two spleens (Fig. 6B-C); plasma 29-fold on average"
+  }
+ ],
+ "not_included": [
+  {
+   "genes": [
+    "GPNMB",
+    "TDO2"
+   ],
+   "why": "Serfecz 2021 names them among its differentially expressed or validated genes; the text gives no direction (figures and supplement not read)."
+  },
+  {
+   "genes": [
+    "TNF"
+   ],
+   "why": "Serfecz 2021: higher in Gaucher macrophages only after C5a; the knockdown question has no C5a."
+  },
+  {
+   "genes": [
+    "ISG15",
+    "RSAD2",
+    "IFI44L"
+   ],
+   "why": "Inci 2026: higher in one twin and not in the other."
+  }
+ ],
+ "updated": "2026-12-08 12:24"
+}

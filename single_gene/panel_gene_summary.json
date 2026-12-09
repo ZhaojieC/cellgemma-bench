@@ -1,0 +1,117 @@
+{
+ "cut": 1000,
+ "renamed": {
+  "C15ORF41": "CDIN1",
+  "GIF": "CBLIF",
+  "GBA": "GBA1"
+ },
+ "panels": {
+  "518": {
+   "name": "Rare anaemia",
+   "version": "4.10",
+   "group": "red cell",
+   "all": 104,
+   "green": 80
+  },
+  "1397": {
+   "name": "Sickle cell, thalassaemia and other haemoglobinopathies",
+   "version": "2.12",
+   "group": "red cell",
+   "all": 5,
+   "green": 5
+  },
+  "529": {
+   "name": "Lysosomal storage disorder",
+   "version": "3.11",
+   "group": "lysosomal",
+   "all": 56,
+   "green": 55
+  }
+ },
+ "counts": {
+  "red cell": {
+   "genes": 80,
+   "in_knowledge_graph": 80,
+   "baselines": {
+    "shipped tahoe": {
+     "inside": 11,
+     "zero_counts": 12,
+     "absent_from_gene_list": 0
+    },
+    "shipped k562": {
+     "inside": 22,
+     "zero_counts": 8,
+     "absent_from_gene_list": 2
+    },
+    "atlas monocytes": {
+     "inside": 17,
+     "zero_counts": 5,
+     "absent_from_gene_list": 0
+    },
+    "Parse CD14 monocytes": {
+     "inside": 2,
+     "zero_counts": 1,
+     "absent_from_gene_list": 0
+    },
+    "liver macrophage": {
+     "inside": 24,
+     "zero_counts": 2,
+     "absent_from_gene_list": 0
+    },
+    "liver Kupffer cell": {
+     "inside": 24,
+     "zero_counts": 2,
+     "absent_from_gene_list": 0
+    },
+    "spleen macrophage": {
+     "inside": 18,
+     "zero_counts": 12,
+     "absent_from_gene_list": 0
+    }
+   },
+   "outside_in_every_baseline": 46
+  },
+  "lysosomal": {
+   "genes": 55,
+   "in_knowledge_graph": 55,
+   "baselines": {
+    "shipped tahoe": {
+     "inside": 2,
+     "zero_counts": 0,
+     "absent_from_gene_list": 0
+    },
+    "shipped k562": {
+     "inside": 0,
+     "zero_counts": 0,
+     "absent_from_gene_list": 4
+    },
+    "atlas monocytes": {
+     "inside": 8,
+     "zero_counts": 0,
+     "absent_from_gene_list": 0
+    },
+    "Parse CD14 monocytes": {
+     "inside": 10,
+     "zero_counts": 1,
+     "absent_from_gene_list": 0
+    },
+    "liver macrophage": {
+     "inside": 12,
+     "zero_counts": 0,
+     "absent_from_gene_list": 0
+    },
+    "liver Kupffer cell": {
+     "inside": 11,
+     "zero_counts": 0,
+     "absent_from_gene_list": 0
+    },
+    "spleen macrophage": {
+     "inside": 8,
+     "zero_counts": 1,
+     "absent_from_gene_list": 0
+    }
+   },
+   "outside_in_every_baseline": 38
+  }
+ }
+}
