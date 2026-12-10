@@ -12,8 +12,9 @@ Reading rules, the same as in the first paper:
 Per knockdown: the rank of the knocked-down gene in the baseline, whether the prompt shows it
 (first 1000 genes of the Source line), the complete draws, and in how many of them the gene is
 listed down or up in its own knockdown.
-Groups: shown and not shown, on the K562 pseudobulk (results/pass5, pass9, pass10) and, as a
-second set, on the single K562 cell of the model card (results/pass3).
+Groups: shown and not shown, on the K562 pseudobulk (results/pass5, pass9, pass10, pass11) and,
+as a second set, on the single K562 cell of the model card (results/pass3). The 21 name-test
+records of pass11 are left out here (their prompt carries an edit); score_nametest.py reads those.
 Overlap: Jaccard index of the first 100 genes listed down (and up) between two complete draws of
 the same knockdown and of two different knockdowns on the K562 pseudobulk.
 Gaucher: for every result of pass 10, what the complete draws list for the genes of
@@ -46,18 +47,30 @@ CUT = 1000
 PASSES = (("pass3", lambda t: "K562 cell 0"),
           ("pass5", lambda t: "K562 pseudobulk"),
           ("pass9", lambda t: "K562 pseudobulk" if t.endswith("_k562pb") else "liver macrophage"),
-          ("pass10", lambda t: "K562 pseudobulk" if "_k562pb" in t else "macrophage"))
+          ("pass10", lambda t: "K562 pseudobulk" if "_k562pb" in t else "macrophage"),
+          ("pass11", lambda t: "K562 pseudobulk" if "_k562pb" in t else "macrophage"))
 TABLES = ("knockdown_scores.csv", "knockdown_summary.json", "knockdown_overlap.csv",
           "knockdown_common_genes.csv", "gaucher_truth_counts.csv")
 
 
 # ------------------------------------------------------------------ baselines
 def one_baseline(genes, v, mean_line):
-    order = np.argsort(v)[::-1]  # the order of the prompt (cgread.model.top_genes)
+    # cgread.model.top_genes orders with np.argsort(v)[::-1]. Many genes share a value (6,219
+    # genes of the single cell take 136 values) and np.argsort is not stable, so the order inside
+    # a block of equal values depends on the run. A stable sort of -v keeps the gene list's order
+    # there, which is what the model's own prompt shows.
+    v = np.asarray(v, dtype=np.float64)
+    order = np.argsort(-v, kind="stable")
     rank = {genes[i]: r + 1 for r, i in enumerate(order)}
-    source = [genes[i] for i in order if v[i] > 0][:CUT]
-    mline = [genes[i] for i in np.argsort(mean_line)[::-1] if mean_line[i] > 0][:CUT]
-    return {"rank": rank, "source": set(source), "mean_line": set(mline),
+    pos = [i for i in order if v[i] > 0]
+    source = [genes[i] for i in pos[:CUT]]
+    mean_line = np.asarray(mean_line, dtype=np.float64)
+    mline = [genes[i] for i in np.argsort(-mean_line, kind="stable") if mean_line[i] > 0][:CUT]
+    # the value of the last gene the prompt shows. A gene that equals it sits on the cut, so the tie
+    # rule decides whether the prompt shows it.
+    cut = float(v[pos[CUT - 1]]) if len(pos) >= CUT else 0.0
+    return {"rank": rank, "value": dict(zip(genes, map(float, v))), "source": set(source),
+            "mean_line": set(mline), "cut": cut,
             "no_counts": {g for g, x in zip(genes, v) if x <= 0}}
 
 
@@ -88,13 +101,15 @@ def rebuild_baselines(kds):
     base = baselines_from_model()
     with open(RANKS, "w", newline="") as fo:
         w = csv.writer(fo, lineterminator="\n")
-        w.writerow(["baseline", "gene", "on_gene_list", "rank", "shown", "in_mean_line", "no_counts"])
+        w.writerow(["baseline", "gene", "on_gene_list", "rank", "shown", "in_mean_line", "no_counts",
+                    "tie_at_cut"])
         for name in ("K562 pseudobulk", "K562 cell 0", "liver macrophage"):
             b = base[name]
             for g in need:
                 on = g in b["rank"]
                 w.writerow([name, g, on, b["rank"][g] if on else "", g in b["source"],
-                            g in b["mean_line"], on and g in b["no_counts"]])
+                            g in b["mean_line"], on and g in b["no_counts"],
+                            on and b["value"][g] == b["cut"]])
     print("wrote", RANKS, "(%d genes, 3 baselines)" % len(need))
 
 
@@ -102,12 +117,13 @@ def baselines():
     out = {}
     for r in csv.DictReader(open(RANKS)):
         b = out.setdefault(r["baseline"], {"rank": {}, "source": set(), "mean_line": set(),
-                                           "no_counts": set(), "known": set()})
+                                           "no_counts": set(), "tie_at_cut": set(), "known": set()})
         g = r["gene"]
         b["known"].add(g)
         if r["on_gene_list"] == "True":
             b["rank"][g] = int(r["rank"])
-        for col, key in (("shown", "source"), ("in_mean_line", "mean_line"), ("no_counts", "no_counts")):
+        for col, key in (("shown", "source"), ("in_mean_line", "mean_line"), ("no_counts", "no_counts"),
+                         ("tie_at_cut", "tie_at_cut")):
             if r[col] == "True":
                 b[key].add(g)
     return out
@@ -132,6 +148,10 @@ def load_knockdowns():
             r = json.load(open(f))
             if not str(r.get("perturbation", "")).startswith("Gene knockdown: "):
                 continue
+            # a prompt the name test edited is not a plain knockdown question; score_nametest.py
+            # reads those records
+            if (r.get("prompt_edit") or {}).get("mode"):
+                continue
             gene = r["perturbation"].split("\n")[0][len("Gene knockdown: "):].split()[0].upper()
             rows.append({"folder": folder, "tag": r["tag"], "baseline": base_of(r["tag"]), "gene": gene, "result": r})
     return rows
@@ -155,8 +175,10 @@ def score(kds, OUT):
             row["in_mean_line"] = g in b["mean_line"]
             # no counts in the baseline: the rank among such genes is arbitrary and is not reported
             row["no_counts"] = g in b["no_counts"]
+            # reported so that a gene sitting on the cut is never silent
+            row["tie_at_cut"] = g in b["tie_at_cut"]
         else:
-            row.update(rank="", on_gene_list="", shown="", in_mean_line="", no_counts="")
+            row.update(rank="", on_gene_list="", shown="", in_mean_line="", no_counts="", tie_at_cut="")
         nm = [named(d, k["gene"]) for d in ok]
         stored = [x for x in nm if x is not None]
         can_name = bool(b) and row["on_gene_list"]
@@ -171,7 +193,8 @@ def score(kds, OUT):
         table.append(row)
 
     cols = ["folder", "tag", "baseline", "gene", "rank", "on_gene_list", "shown", "in_mean_line", "draws",
-            "complete", "target_down", "target_up", "target_both", "mean_genes_down", "mean_genes_up", "no_counts"]
+            "complete", "target_down", "target_up", "target_both", "mean_genes_down", "mean_genes_up", "no_counts",
+            "tie_at_cut"]
     with open(os.path.join(OUT, "knockdown_scores.csv"), "w", newline="") as fo:
         w = csv.DictWriter(fo, cols, extrasaction="ignore", lineterminator="\n")
         w.writeheader()
@@ -183,6 +206,11 @@ def score(kds, OUT):
         print("%-6s %-22s %-17s %-8s %6s %-5s %-5s %5d/%-2d %5s %5s" % (
             t["folder"], t["tag"], t["baseline"], t["gene"], t["rank"] if t["rank"] != "" else "-",
             t["shown"], t["in_mean_line"], t["complete"], t["draws"], t["target_down"], t["target_up"]))
+
+    tie = [t for t in table if t["tie_at_cut"] is True]
+    if tie:
+        print("\non the cut (the tie rule decides whether the prompt shows it): %s" % ", ".join(
+            "%s %s rank %s shown %s" % (t["gene"], t["baseline"], t["rank"], t["shown"]) for t in tie))
 
     summary = {"cut": CUT, "groups": {}}
     for bname in ("K562 pseudobulk", "K562 cell 0"):

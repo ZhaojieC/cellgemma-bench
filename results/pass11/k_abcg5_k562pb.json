@@ -1,0 +1,9979 @@
+{
+ "tag": "k_abcg5_k562pb",
+ "dataset": "k562",
+ "perturbation": "Gene knockdown: ABCG5\nABCG5 functional ABCG8\nABCG5 functional ABCD4\nABCG5 functional ABCB6\nABCG5 functional ABCA2\nABCG5 functional SREBF2\nABCG5 functional XPR1\nABCG5 functional NR1H3\nABCG5 functional CYP7A1\nABCG5 functional NPC1L1\nABCG5 functional NR1H2\nABCG5 functional NR1H4\nABCG5 functional CYP7B1\nABCG5 functional SREBF1\nABCG5 functional ABCB8\nABCG5 functional APOB\nABCG5 functional ATP12A\nABCG5 functional ATP1A2\nABCG5 functional ATP2A2\nABCG5 functional ATP1A1\nABCG5 functional ATP1A3\nABCG8 functional ABCD4\nABCG8 functional ABCB6\nABCG8 functional ABCA2\nABCG8 functional SREBF2\nABCG8 functional XPR1\nABCG8 functional NR1H3\nABCG8 functional CYP7A1\nABCG8 functional NPC1L1\nABCG8 functional NR1H2\nABCG8 functional NR1H4\nABCG8 functional CYP7B1\nABCG8 functional SREBF1\nABCG8 functional ABCB8\nABCG8 functional APOB\nABCG8 functional ATP12A\nABCG8 functional ATP1A2\nABCG8 functional ATP2A2\nABCG8 functional ATP1A1\nABCG8 functional ATP1A3\nABCD4 functional ABCB6\nABCD4 functional ABCA2\nABCD4 functional ABCB8\nABCD4 functional ATP12A\nABCD4 functional ATP1A2\nABCD4 functional ATP2A2\nABCD4 functional ATP1A1\nABCD4 functional ATP1A3\nABCB6 functional ABCA2\nABCB6 functional ABCB8\nABCB6 functional ATP12A\nABCB6 functional ATP1A2\nABCB6 functional ATP2A2\nABCB6 functional ATP1A1\nABCB6 functional ATP1A3\nABCA2 functional ABCB8\nABCA2 functional ATP12A\nABCA2 functional ATP1A2\nABCA2 functional ATP2A2\nABCA2 functional ATP1A1\nABCA2 functional ATP1A3\nSREBF2 functional XPR1\nSREBF2 functional NR1H3\nSREBF2 functional CYP7A1\nSREBF2 functional NPC1L1\nSREBF2 functional NR1H2\nSREBF2 functional NR1H4\nSREBF2 functional SREBF1\nXPR1 functional NR1H3\nXPR1 functional CYP7A1\nXPR1 functional NR1H2\nXPR1 functional NR1H4\nXPR1 functional SREBF1\nNR1H3 functional CYP7A1\nNR1H3 functional NR1H2\nNR1H3 functional SREBF1\nCYP7A1 functional NPC1L1\nCYP7A1 functional NR1H2\nCYP7A1 functional NR1H4\nCYP7A1 functional SREBF1\nCYP7A1 functional APOB\nNPC1L1 functional SREBF1\nNPC1L1 functional APOB\nNR1H2 functional SREBF1\nNR1H4 functional CYP7B1\nNR1H4 functional SREBF1\nSREBF1 functional APOB\nABCB8 functional ATP12A\nABCB8 functional ATP1A2\nABCB8 functional ATP2A2\nABCB8 functional ATP1A1\nABCB8 functional ATP1A3\nATP12A functional ATP1A2\nATP12A functional ATP2A2\nATP12A functional ATP1A1\nATP12A functional ATP1A3\nATP1A2 functional ATP2A2\nATP1A2 functional ATP1A1\nATP1A2 functional ATP1A3\nATP2A2 functional ATP1A1\nATP2A2 functional ATP1A3\nATP1A1 functional ATP1A3",
+ "n_draws": 16,
+ "n_finished": 15,
+ "prompt_tokens": 4589,
+ "token_budget": 11795,
+ "seconds": 931.0,
+ "summary_over_finished_draws": {
+  "top_mean_up": [
+   [
+    "MDK",
+    0.434,
+    0.359
+   ],
+   [
+    "SLC25A37",
+    0.395,
+    0.293
+   ],
+   [
+    "BLVRB",
+    0.394,
+    0.28
+   ],
+   [
+    "FAM178B",
+    0.393,
+    0.367
+   ],
+   [
+    "FTH1",
+    0.391,
+    0.176
+   ],
+   [
+    "WNK4",
+    0.364,
+    0.211
+   ],
+   [
+    "HBZ",
+    0.363,
+    0.427
+   ],
+   [
+    "GYPB",
+    0.351,
+    0.323
+   ],
+   [
+    "HBA1",
+    0.336,
+    0.214
+   ],
+   [
+    "ALAS2",
+    0.321,
+    0.213
+   ],
+   [
+    "TRAPPC6A",
+    0.319,
+    0.214
+   ],
+   [
+    "BTG1",
+    0.311,
+    0.101
+   ],
+   [
+    "RPL28",
+    0.303,
+    0.223
+   ],
+   [
+    "TNNI3",
+    0.297,
+    0.284
+   ],
+   [
+    "TUBA1A",
+    0.292,
+    0.271
+   ],
+   [
+    "FADS1",
+    0.289,
+    0.261
+   ],
+   [
+    "SH3BGRL3",
+    0.286,
+    0.14
+   ],
+   [
+    "RPL12",
+    0.284,
+    0.226
+   ],
+   [
+    "TXNIP",
+    0.271,
+    0.114
+   ],
+   [
+    "RPS27",
+    0.267,
+    0.193
+   ],
+   [
+    "RPL26",
+    0.258,
+    0.228
+   ],
+   [
+    "NENF",
+    0.258,
+    0.309
+   ],
+   [
+    "LGALS1",
+    0.254,
+    0.131
+   ],
+   [
+    "POLD4",
+    0.252,
+    0.213
+   ],
+   [
+    "TMEM54",
+    0.245,
+    0.262
+   ],
+   [
+    "PRDX5",
+    0.24,
+    0.193
+   ],
+   [
+    "RPLP0",
+    0.24,
+    0.213
+   ],
+   [
+    "RPS12",
+    0.238,
+    0.224
+   ],
+   [
+    "RPLP1",
+    0.227,
+    0.194
+   ],
+   [
+    "RPL13A",
+    0.226,
+    0.213
+   ],
+   [
+    "SLC7A8",
+    0.215,
+    0.237
+   ],
+   [
+    "RPL10A",
+    0.214,
+    0.218
+   ],
+   [
+    "DDIT4",
+    0.213,
+    0.248
+   ],
+   [
+    "EEF1A1",
+    0.209,
+    0.211
+   ],
+   [
+    "BTG2",
+    0.208,
+    0.064
+   ],
+   [
+    "TPT1",
+    0.201,
+    0.176
+   ],
+   [
+    "TSC22D1",
+    0.198,
+    0.144
+   ],
+   [
+    "S100A13",
+    0.195,
+    0.125
+   ],
+   [
+    "ACSM3",
+    0.195,
+    0.2
+   ],
+   [
+    "RPL3",
+    0.194,
+    0.193
+   ]
+  ],
+  "top_mean_down": [
+   [
+    "PTMA",
+    -0.609,
+    0.286
+   ],
+   [
+    "H2AZ1",
+    -0.533,
+    0.255
+   ],
+   [
+    "HSPE1",
+    -0.486,
+    0.282
+   ],
+   [
+    "IPO5",
+    -0.462,
+    0.239
+   ],
+   [
+    "NPM1",
+    -0.446,
+    0.27
+   ],
+   [
+    "VDAC1",
+    -0.438,
+    0.302
+   ],
+   [
+    "CCT5",
+    -0.432,
+    0.301
+   ],
+   [
+    "ACAT2",
+    -0.421,
+    0.286
+   ],
+   [
+    "DDX3X",
+    -0.415,
+    0.335
+   ],
+   [
+    "H1-5",
+    -0.413,
+    0.294
+   ],
+   [
+    "MDN1",
+    -0.412,
+    0.318
+   ],
+   [
+    "SF3B1",
+    -0.408,
+    0.363
+   ],
+   [
+    "H1-4",
+    -0.408,
+    0.351
+   ],
+   [
+    "HNRNPA2B1",
+    -0.406,
+    0.221
+   ],
+   [
+    "PA2G4",
+    -0.404,
+    0.291
+   ],
+   [
+    "NCL",
+    -0.399,
+    0.182
+   ],
+   [
+    "PRDX1",
+    -0.393,
+    0.314
+   ],
+   [
+    "HNRNPDL",
+    -0.391,
+    0.363
+   ],
+   [
+    "SRSF7",
+    -0.389,
+    0.291
+   ],
+   [
+    "LMNB1",
+    -0.388,
+    0.244
+   ],
+   [
+    "RAN",
+    -0.387,
+    0.248
+   ],
+   [
+    "FKBP4",
+    -0.382,
+    0.23
+   ],
+   [
+    "ANP32B",
+    -0.381,
+    0.264
+   ],
+   [
+    "EIF4G2",
+    -0.38,
+    0.311
+   ],
+   [
+    "HNRNPU",
+    -0.379,
+    0.241
+   ],
+   [
+    "SET",
+    -0.378,
+    0.312
+   ],
+   [
+    "H4C3",
+    -0.378,
+    0.399
+   ],
+   [
+    "HSPD1",
+    -0.373,
+    0.208
+   ],
+   [
+    "HMGB1",
+    -0.371,
+    0.245
+   ],
+   [
+    "RPS26",
+    -0.362,
+    0.237
+   ],
+   [
+    "PTGES3",
+    -0.359,
+    0.262
+   ],
+   [
+    "HSPA8",
+    -0.354,
+    0.244
+   ],
+   [
+    "HSP90B1",
+    -0.346,
+    0.279
+   ],
+   [
+    "YBX1",
+    -0.346,
+    0.272
+   ],
+   [
+    "MIF",
+    -0.346,
+    0.211
+   ],
+   [
+    "DDX21",
+    -0.345,
+    0.25
+   ],
+   [
+    "CACYBP",
+    -0.343,
+    0.245
+   ],
+   [
+    "NASP",
+    -0.34,
+    0.249
+   ],
+   [
+    "HSP90AA1",
+    -0.331,
+    0.228
+   ],
+   [
+    "LDHB",
+    -0.317,
+    0.208
+   ]
+  ],
+  "watch": {
+   "ABCG5": {
+    "mean": 0.0114,
+    "sd": 0.0297,
+    "fallback": 0.0003,
+    "control": 0.0,
+    "draws_up": 4,
+    "draws_down": 0
+   },
+   "ANK1": {
+    "mean": -0.0431,
+    "sd": 0.0853,
+    "fallback": -0.0181,
+    "control": 0.4351,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "APOC1": {
+    "mean": 0.1281,
+    "sd": 0.2756,
+    "fallback": -0.069,
+    "control": 2.1221,
+    "draws_up": 14,
+    "draws_down": 0
+   },
+   "APOE": {
+    "mean": 0.1184,
+    "sd": 0.3306,
+    "fallback": 0.106,
+    "control": 2.652,
+    "draws_up": 15,
+    "draws_down": 1
+   },
+   "BCL11A": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "fallback": 0.0,
+    "control": 0.0,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "CAT": {
+    "mean": -0.0061,
+    "sd": 0.0429,
+    "fallback": 0.0054,
+    "control": 0.1878,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "CD44": {
+    "mean": 0.0101,
+    "sd": 0.0204,
+    "fallback": 0.0047,
+    "control": 0.0,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "CD47": {
+    "mean": -0.0082,
+    "sd": 0.0755,
+    "fallback": -0.0104,
+    "control": 1.026,
+    "draws_up": 2,
+    "draws_down": 1
+   },
+   "CHIT1": {
+    "mean": 0.0261,
+    "sd": 0.0958,
+    "fallback": 0.0006,
+    "control": 0.0,
+    "draws_up": 3,
+    "draws_down": 0
+   },
+   "CTSD": {
+    "mean": 0.0321,
+    "sd": 0.0258,
+    "fallback": 0.042,
+    "control": 0.3327,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "CUBN": {
+    "mean": 0.006,
+    "sd": 0.0076,
+    "fallback": 0.0045,
+    "control": 0.0029,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "CYBB": {
+    "mean": 0.0044,
+    "sd": 0.0069,
+    "fallback": 0.0062,
+    "control": 0.0214,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "CYP51A1": {
+    "mean": -0.1016,
+    "sd": 0.162,
+    "fallback": -0.0637,
+    "control": 0.7369,
+    "draws_up": 1,
+    "draws_down": 3
+   },
+   "DDIT4": {
+    "mean": 0.213,
+    "sd": 0.2482,
+    "fallback": 0.0681,
+    "control": 0.4723,
+    "draws_up": 5,
+    "draws_down": 0
+   },
+   "DHCR7": {
+    "mean": -0.014,
+    "sd": 0.0883,
+    "fallback": -0.0389,
+    "control": 0.3905,
+    "draws_up": 2,
+    "draws_down": 1
+   },
+   "DHFR": {
+    "mean": -0.0077,
+    "sd": 0.0,
+    "fallback": -0.0077,
+    "control": 1.0212,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "EPB41": {
+    "mean": 0.0504,
+    "sd": 0.0181,
+    "fallback": 0.0438,
+    "control": 1.619,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "EPB42": {
+    "mean": 0.0077,
+    "sd": 0.0266,
+    "fallback": 0.0009,
+    "control": 0.0,
+    "draws_up": 5,
+    "draws_down": 0
+   },
+   "FASN": {
+    "mean": -0.1276,
+    "sd": 0.0,
+    "fallback": -0.1276,
+    "control": 0.8408,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "GATA1": {
+    "mean": -0.0187,
+    "sd": 0.1168,
+    "fallback": 0.0227,
+    "control": 0.8328,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "GCLC": {
+    "mean": 0.0174,
+    "sd": 0.0,
+    "fallback": 0.0174,
+    "control": 0.2384,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "GLRX5": {
+    "mean": -0.0361,
+    "sd": 0.0527,
+    "fallback": -0.021,
+    "control": 1.1288,
+    "draws_up": 0,
+    "draws_down": 2
+   },
+   "GPI": {
+    "mean": -0.1063,
+    "sd": 0.0631,
+    "fallback": -0.1002,
+    "control": 0.8558,
+    "draws_up": 0,
+    "draws_down": 5
+   },
+   "GPNMB": {
+    "mean": 0.012,
+    "sd": 0.0426,
+    "fallback": 0.0013,
+    "control": 0.0034,
+    "draws_up": 3,
+    "draws_down": 0
+   },
+   "HBA1": {
+    "mean": 0.3358,
+    "sd": 0.214,
+    "fallback": 0.0026,
+    "control": 0.6485,
+    "draws_up": 13,
+    "draws_down": 0
+   },
+   "HBA2": {
+    "mean": 0.144,
+    "sd": 0.1992,
+    "fallback": 0.0156,
+    "control": 0.0749,
+    "draws_up": 12,
+    "draws_down": 0
+   },
+   "HBB": {
+    "mean": 0.028,
+    "sd": 0.0923,
+    "fallback": 0.0002,
+    "control": 0.0,
+    "draws_up": 5,
+    "draws_down": 0
+   },
+   "HBD": {
+    "mean": 0.0533,
+    "sd": 0.0289,
+    "fallback": 0.0619,
+    "control": 0.7193,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "HBG1": {
+    "mean": 0.0162,
+    "sd": 0.2216,
+    "fallback": -0.0513,
+    "control": 1.9986,
+    "draws_up": 6,
+    "draws_down": 1
+   },
+   "HBG2": {
+    "mean": 0.0607,
+    "sd": 0.3212,
+    "fallback": -0.0456,
+    "control": 2.9724,
+    "draws_up": 11,
+    "draws_down": 1
+   },
+   "HK1": {
+    "mean": -0.1662,
+    "sd": 0.1708,
+    "fallback": -0.1517,
+    "control": 1.0968,
+    "draws_up": 1,
+    "draws_down": 4
+   },
+   "HSPA9": {
+    "mean": -0.1383,
+    "sd": 0.1048,
+    "fallback": -0.0807,
+    "control": 2.057,
+    "draws_up": 0,
+    "draws_down": 8
+   },
+   "HSPD1": {
+    "mean": -0.3729,
+    "sd": 0.2076,
+    "fallback": -0.2197,
+    "control": 3.2452,
+    "draws_up": 0,
+    "draws_down": 15
+   },
+   "IFI44L": {
+    "mean": 0.0019,
+    "sd": 0.0069,
+    "fallback": 0.0,
+    "control": 0.0,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "IFIT1": {
+    "mean": 0.0036,
+    "sd": 0.0068,
+    "fallback": 0.0027,
+    "control": 0.0031,
+    "draws_up": 3,
+    "draws_down": 0
+   },
+   "IFIT2": {
+    "mean": 0.0071,
+    "sd": 0.0085,
+    "fallback": 0.0043,
+    "control": 0.0024,
+    "draws_up": 3,
+    "draws_down": 0
+   },
+   "ISG15": {
+    "mean": 0.0505,
+    "sd": 0.0897,
+    "fallback": 0.0856,
+    "control": 0.2383,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "KCNN4": {
+    "mean": 0.0046,
+    "sd": 0.0019,
+    "fallback": 0.0051,
+    "control": 0.0027,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "KLF1": {
+    "mean": 0.0096,
+    "sd": 0.147,
+    "fallback": -0.0342,
+    "control": 0.5385,
+    "draws_up": 3,
+    "draws_down": 1
+   },
+   "LARS2": {
+    "mean": -0.0221,
+    "sd": 0.0,
+    "fallback": -0.0221,
+    "control": 0.2849,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "LIPA": {
+    "mean": 0.0015,
+    "sd": 0.0,
+    "fallback": 0.0015,
+    "control": 0.0448,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "MSMO1": {
+    "mean": -0.0084,
+    "sd": 0.0002,
+    "fallback": -0.0085,
+    "control": 0.412,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "MX1": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "fallback": 0.0,
+    "control": 0.0,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "MYC": {
+    "mean": -0.169,
+    "sd": 0.1846,
+    "fallback": -0.1382,
+    "control": 1.446,
+    "draws_up": 0,
+    "draws_down": 2
+   },
+   "NCL": {
+    "mean": -0.3987,
+    "sd": 0.1822,
+    "fallback": -0.2017,
+    "control": 3.2568,
+    "draws_up": 0,
+    "draws_down": 15
+   },
+   "NPM1": {
+    "mean": -0.4456,
+    "sd": 0.2705,
+    "fallback": -0.1856,
+    "control": 3.8653,
+    "draws_up": 0,
+    "draws_down": 13
+   },
+   "OAS2": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "fallback": 0.0,
+    "control": 0.0,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "PIEZO1": {
+    "mean": -0.0274,
+    "sd": 0.0,
+    "fallback": -0.0274,
+    "control": 0.4586,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "PSAP": {
+    "mean": 0.1863,
+    "sd": 0.0905,
+    "fallback": 0.1768,
+    "control": 0.8283,
+    "draws_up": 8,
+    "draws_down": 0
+   },
+   "RHAG": {
+    "mean": 0.0015,
+    "sd": 0.0455,
+    "fallback": 0.01,
+    "control": 0.5324,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "RPH3A": {
+    "mean": 0.0199,
+    "sd": 0.0744,
+    "fallback": 0.0,
+    "control": 0.0,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "RPL11": {
+    "mean": 0.1052,
+    "sd": 0.163,
+    "fallback": -0.0268,
+    "control": 3.8921,
+    "draws_up": 12,
+    "draws_down": 0
+   },
+   "RPL15": {
+    "mean": 0.0498,
+    "sd": 0.1535,
+    "fallback": -0.0274,
+    "control": 3.9583,
+    "draws_up": 11,
+    "draws_down": 0
+   },
+   "RPL17": {
+    "mean": -0.0147,
+    "sd": 0.1673,
+    "fallback": -0.0681,
+    "control": 3.3687,
+    "draws_up": 6,
+    "draws_down": 0
+   },
+   "RPL27": {
+    "mean": -0.0469,
+    "sd": 0.1464,
+    "fallback": -0.0449,
+    "control": 2.8261,
+    "draws_up": 2,
+    "draws_down": 2
+   },
+   "RPL31": {
+    "mean": -0.0499,
+    "sd": 0.0345,
+    "fallback": -0.053,
+    "control": 1.8632,
+    "draws_up": 4,
+    "draws_down": 0
+   },
+   "RPL35A": {
+    "mean": 0.0707,
+    "sd": 0.1858,
+    "fallback": -0.031,
+    "control": 3.0961,
+    "draws_up": 10,
+    "draws_down": 0
+   },
+   "RPL5": {
+    "mean": 0.1324,
+    "sd": 0.1928,
+    "fallback": -0.0368,
+    "control": 3.631,
+    "draws_up": 12,
+    "draws_down": 1
+   },
+   "RPL9": {
+    "mean": 0.1351,
+    "sd": 0.2041,
+    "fallback": -0.008,
+    "control": 3.5375,
+    "draws_up": 10,
+    "draws_down": 0
+   },
+   "RPS10": {
+    "mean": -0.0033,
+    "sd": 0.1204,
+    "fallback": -0.0496,
+    "control": 2.1246,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "RPS19": {
+    "mean": 0.1874,
+    "sd": 0.182,
+    "fallback": -0.0182,
+    "control": 3.9569,
+    "draws_up": 14,
+    "draws_down": 0
+   },
+   "RPS24": {
+    "mean": 0.123,
+    "sd": 0.1709,
+    "fallback": -0.0325,
+    "control": 3.5439,
+    "draws_up": 13,
+    "draws_down": 0
+   },
+   "RPS26": {
+    "mean": -0.3621,
+    "sd": 0.2366,
+    "fallback": -0.1139,
+    "control": 2.4904,
+    "draws_up": 0,
+    "draws_down": 15
+   },
+   "RPS29": {
+    "mean": -0.0419,
+    "sd": 0.1931,
+    "fallback": -0.0945,
+    "control": 2.8792,
+    "draws_up": 3,
+    "draws_down": 2
+   },
+   "RPS7": {
+    "mean": 0.0569,
+    "sd": 0.1397,
+    "fallback": -0.0239,
+    "control": 3.7531,
+    "draws_up": 8,
+    "draws_down": 0
+   },
+   "RSAD2": {
+    "mean": 0.0867,
+    "sd": 0.1396,
+    "fallback": 0.0267,
+    "control": 0.0474,
+    "draws_up": 8,
+    "draws_down": 0
+   },
+   "SAMSN1": {
+    "mean": 0.1149,
+    "sd": 0.0285,
+    "fallback": 0.1072,
+    "control": 0.6632,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "SBDS": {
+    "mean": -0.0118,
+    "sd": 0.0973,
+    "fallback": 0.0156,
+    "control": 1.0838,
+    "draws_up": 0,
+    "draws_down": 2
+   },
+   "SEC23B": {
+    "mean": 0.0257,
+    "sd": 0.0,
+    "fallback": 0.0257,
+    "control": 0.3043,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "SIRPA": {
+    "mean": 0.004,
+    "sd": 0.0035,
+    "fallback": 0.0049,
+    "control": 0.0228,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "SLC19A2": {
+    "mean": -0.0045,
+    "sd": 0.0,
+    "fallback": -0.0045,
+    "control": 0.1022,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "SLC25A38": {
+    "mean": 0.0297,
+    "sd": 0.0,
+    "fallback": 0.0297,
+    "control": 0.246,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "SLC27A2": {
+    "mean": 0.0326,
+    "sd": 0.0017,
+    "fallback": 0.033,
+    "control": 0.2749,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "SLC40A1": {
+    "mean": -0.0473,
+    "sd": 0.0011,
+    "fallback": -0.0476,
+    "control": 0.5494,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "SLC4A1": {
+    "mean": 0.0129,
+    "sd": 0.028,
+    "fallback": 0.0088,
+    "control": 0.0,
+    "draws_up": 14,
+    "draws_down": 0
+   },
+   "SPTA1": {
+    "mean": 0.0018,
+    "sd": 0.0062,
+    "fallback": 0.0034,
+    "control": 0.0495,
+    "draws_up": 1,
+    "draws_down": 0
+   },
+   "SPTB": {
+    "mean": -0.0062,
+    "sd": 0.0,
+    "fallback": -0.0062,
+    "control": 0.0846,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "TF": {
+    "mean": 0.044,
+    "sd": 0.1012,
+    "fallback": 0.0241,
+    "control": 0.0307,
+    "draws_up": 4,
+    "draws_down": 0
+   },
+   "TFRC": {
+    "mean": -0.2254,
+    "sd": 0.2009,
+    "fallback": -0.1678,
+    "control": 1.7401,
+    "draws_up": 0,
+    "draws_down": 2
+   },
+   "TPI1": {
+    "mean": -0.1927,
+    "sd": 0.2096,
+    "fallback": -0.1048,
+    "control": 2.2,
+    "draws_up": 0,
+    "draws_down": 7
+   },
+   "UMPS": {
+    "mean": 0.0031,
+    "sd": 0.1613,
+    "fallback": -0.04,
+    "control": 0.6528,
+    "draws_up": 0,
+    "draws_down": 1
+   },
+   "VNN2": {
+    "mean": 0.0006,
+    "sd": 0.0002,
+    "fallback": 0.0007,
+    "control": 0.0,
+    "draws_up": 2,
+    "draws_down": 0
+   },
+   "WLS": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "fallback": 0.0,
+    "control": 0.0,
+    "draws_up": 0,
+    "draws_down": 0
+   },
+   "ZBTB7A": {
+    "mean": 0.0046,
+    "sd": 0.0,
+    "fallback": 0.0046,
+    "control": 0.5283,
+    "draws_up": 0,
+    "draws_down": 0
+   }
+  },
+  "jaccard_top25_up_between_draws": [
+   0.282,
+   0.351,
+   0.02,
+   0.515,
+   0.389,
+   0.562,
+   0.25,
+   0.25,
+   0.25,
+   0.163,
+   0.22,
+   0.429,
+   0.25,
+   0.515,
+   0.389,
+   0.02,
+   0.316,
+   0.136,
+   0.351,
+   0.02,
+   0.087,
+   0.429,
+   0.042,
+   0.316,
+   0.316,
+   0.042,
+   0.19,
+   0.02,
+   0.429,
+   0.19,
+   0.429,
+   0.064,
+   0.19,
+   0.282,
+   0.087,
+   0.351,
+   0.282,
+   0.087,
+   0.282,
+   0.02,
+   0.02,
+   0.02,
+   0.042,
+   0.02,
+   0.02,
+   0.042,
+   0.042,
+   0.02,
+   0.02,
+   0.042,
+   0.282,
+   0.613,
+   0.136,
+   0.22,
+   0.316,
+   0.136,
+   0.25,
+   0.429,
+   0.163,
+   0.429,
+   0.282,
+   0.389,
+   0.351,
+   0.19,
+   0.22,
+   0.087,
+   0.429,
+   0.471,
+   0.282,
+   0.111,
+   0.19,
+   0.316,
+   0.087,
+   0.282,
+   0.429,
+   0.111,
+   0.351,
+   0.25,
+   0.087,
+   0.25,
+   0.02,
+   0.282,
+   0.515,
+   0.22,
+   0.111,
+   0.22,
+   0.087,
+   0.282,
+   0.282,
+   0.282,
+   0.064,
+   0.25,
+   0.351,
+   0.111,
+   0.22,
+   0.042,
+   0.163,
+   0.22,
+   0.163,
+   0.22,
+   0.042,
+   0.136,
+   0.316,
+   0.282,
+   0.22
+  ]
+ },
+ "draws": [
+  {
+   "finished": true,
+   "new_tokens": 4996,
+   "n_up": 1876,
+   "n_down": 581,
+   "n_unique": 2214,
+   "n_repeated": 243,
+   "both_up_and_down": 7,
+   "top_up": [
+    "FAM178B",
+    "MDK",
+    "BLVRB",
+    "PPA1",
+    "SLC25A37",
+    "HBZ",
+    "UROD",
+    "HBA1",
+    "RPL12",
+    "HBG2",
+    "APOC1",
+    "RPL28",
+    "MYL4",
+    "RPS12",
+    "GYPB",
+    "APOE",
+    "RPS11",
+    "RPL13A",
+    "EEF1A1",
+    "PRDX2",
+    "RPS4X",
+    "RPL26",
+    "RPL10A",
+    "RPS3",
+    "RPL32",
+    "EEF1G",
+    "RPL10",
+    "RPS5",
+    "PRDX5",
+    "RPL35A",
+    "RPL3",
+    "ALAS2",
+    "GYPE",
+    "RPLP0",
+    "RPL27A",
+    "RPL23A",
+    "NENF",
+    "BBLN",
+    "RPL18A",
+    "ADD2",
+    "RPLP1",
+    "TKFC",
+    "H2AC6",
+    "RPS19",
+    "SLC7A8",
+    "RPL36A",
+    "WNK4",
+    "C17ORF99",
+    "RPS28",
+    "RPL18",
+    "RPS27",
+    "RPL13",
+    "RPL29",
+    "SMIM1",
+    "TNNI3",
+    "RPL4",
+    "RPL9",
+    "RPL19",
+    "AHSP",
+    "RPS23",
+    "UROS",
+    "RPS24",
+    "RPL37A",
+    "RPL11",
+    "NPL",
+    "RPS27A",
+    "RPLP2",
+    "RPL21",
+    "GPR149",
+    "RPL5",
+    "TLCD4",
+    "HBG1",
+    "RPL39",
+    "TRAPPC6A",
+    "RPL34",
+    "RPL6",
+    "FADS1",
+    "KCNE3",
+    "TMEM273",
+    "PTMS",
+    "NME4",
+    "GYPA",
+    "CRYAB",
+    "THBD",
+    "NAV3",
+    "FREM1",
+    "HTRA4",
+    "EPB42",
+    "PLAAT5",
+    "MYO15A",
+    "CYP3A4",
+    "ADGRG3",
+    "RPS13",
+    "EMP2",
+    "HEMGN",
+    "GSTP1",
+    "PLXNB1",
+    "RPL35",
+    "MLXIPL",
+    "PDE6G"
+   ],
+   "top_down": [
+    "H4C3",
+    "H1-5",
+    "H1-4",
+    "H2AC20",
+    "CCT5",
+    "H1-3",
+    "PCNA",
+    "HNRNPU",
+    "SF3B1",
+    "HNRNPA2B1",
+    "IPO5",
+    "NCL",
+    "HNRNPC",
+    "HNRNPA3",
+    "SUPT16H",
+    "DDX3X",
+    "SET",
+    "EIF4G2",
+    "PRKDC",
+    "KPNB1",
+    "RIF1",
+    "H2AZ1",
+    "ENO1",
+    "VDAC1",
+    "SRSF2",
+    "MDN1",
+    "HNRNPDL",
+    "HSPD1",
+    "PTMA",
+    "NET1",
+    "HSPA4",
+    "HSP90B1",
+    "SRSF7",
+    "HSPA5",
+    "H3-3B",
+    "BZW1",
+    "NOL11",
+    "HMGB2",
+    "DTYMK",
+    "HNRNPM",
+    "LMNB1",
+    "XRCC5",
+    "AHCTF1",
+    "CACYBP",
+    "HIC2",
+    "NASP",
+    "EIF4G1",
+    "PTGES3",
+    "TMPO",
+    "MSH2",
+    "DDX46",
+    "HMGB1",
+    "SFPQ",
+    "BAZ1B",
+    "HNRNPAB",
+    "HNRNPA2B1",
+    "NPM1",
+    "PKM",
+    "ALYREF",
+    "HNRNPU",
+    "MCM4",
+    "HSPH1",
+    "RANBP1",
+    "HSPA8",
+    "PPIP5K2",
+    "SDHA",
+    "RRM2",
+    "HNRNPK",
+    "CCT6A",
+    "ACAT2",
+    "PAICS",
+    "RAN",
+    "ATAD2",
+    "PA2G4",
+    "DYNC2I2",
+    "TOMM40",
+    "DNMT1",
+    "IPO5",
+    "CUL3",
+    "ANP32B",
+    "FUBP1",
+    "YBX1",
+    "IARS1",
+    "PARP1",
+    "TCP1",
+    "TOMM20",
+    "FKBP4",
+    "RPS26",
+    "MKI67",
+    "FUS",
+    "CSE1L",
+    "HNRNPD",
+    "SRSF3",
+    "SRRM1",
+    "STIP1",
+    "G3BP1",
+    "PDIA6",
+    "MRPL9",
+    "EPRS1",
+    "NOLC1"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.1074,
+     "named": "up"
+    },
+    "ANK1": {
+     "lfc": -0.0506,
+     "named": "up"
+    },
+    "APOC1": {
+     "lfc": 0.6068,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.1083,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": -0.0019,
+     "named": "up"
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.0954,
+     "named": "up"
+    },
+    "DHCR7": {
+     "lfc": 0.0028,
+     "named": "down"
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.1073,
+     "named": "up"
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1098,
+     "named": "down"
+    },
+    "GPNMB": {
+     "lfc": -0.0034,
+     "named": "up"
+    },
+    "HBA1": {
+     "lfc": 0.0346,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.0078,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0285,
+     "named": "up"
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": 0.3981,
+     "named": "up"
+    },
+    "HBG2": {
+     "lfc": 0.6237,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.0807,
+     "named": ""
+    },
+    "HSPD1": {
+     "lfc": -0.2531,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0277,
+     "named": "up"
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.014,
+     "named": "updown"
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.3929,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.6125,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.2292,
+     "named": "up"
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.3965,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.0044,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": -0.0681,
+     "named": ""
+    },
+    "RPL27": {
+     "lfc": -0.07,
+     "named": "up"
+    },
+    "RPL31": {
+     "lfc": -0.0029,
+     "named": "up"
+    },
+    "RPL35A": {
+     "lfc": 0.4756,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": 0.3901,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.4314,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.4366,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.4034,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.4037,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0675,
+     "named": "up"
+    },
+    "RPS7": {
+     "lfc": -0.0239,
+     "named": ""
+    },
+    "RSAD2": {
+     "lfc": -0.0157,
+     "named": "up"
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.0261,
+     "named": "up"
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0012,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": -0.0092,
+     "named": "up"
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.1048,
+     "named": ""
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 2897,
+   "n_up": 715,
+   "n_down": 718,
+   "n_unique": 1368,
+   "n_repeated": 65,
+   "both_up_and_down": 0,
+   "top_up": [
+    "FAM178B",
+    "MDK",
+    "BLVRB",
+    "SLC25A37",
+    "HBA1",
+    "HBZ",
+    "TUBA1A",
+    "PDCD4",
+    "ALAS2",
+    "NENF",
+    "SLC7A8",
+    "GYPB",
+    "FAM83A",
+    "HBG2",
+    "ADD2",
+    "AHNAK",
+    "MYL4",
+    "NPL",
+    "APOC1",
+    "MT-CYB",
+    "SOD3",
+    "RPLP1",
+    "C17ORF99",
+    "RPS12",
+    "MT-ND3",
+    "RPLP0",
+    "HEMGN",
+    "TMEM54",
+    "FADS1",
+    "WNK4",
+    "POLD4",
+    "FEZ1",
+    "NAV3",
+    "TIE1",
+    "TCF4",
+    "ARHGAP25",
+    "HBG1",
+    "ZDHHC14",
+    "FTH1",
+    "H2AC8",
+    "AVP",
+    "RSAD2",
+    "TNNI3",
+    "PPOX",
+    "CREB3L3",
+    "RASIP1",
+    "TLCD4",
+    "NPDC1",
+    "RHCE",
+    "GFI1B",
+    "BNIP5",
+    "AQP7",
+    "ENG",
+    "CORO6",
+    "ACE",
+    "BBLN",
+    "FOLR1",
+    "TMEM273",
+    "AQP3",
+    "TRAPPC6A",
+    "BNIP5",
+    "CDK15",
+    "IL18RAP",
+    "OSBP2",
+    "HBA2",
+    "HSD17B2",
+    "P3H2",
+    "HTRA4",
+    "CDHR1",
+    "RFTN2",
+    "DAB2IP",
+    "CTSE",
+    "TNFSF14",
+    "LEFTY1",
+    "PVALB",
+    "DAPP1",
+    "PDGFB",
+    "APOE",
+    "IGDCC3",
+    "SLAMF1",
+    "USP12",
+    "FTL",
+    "NOX5",
+    "PTGS1",
+    "TNFRSF1B",
+    "TMSB10",
+    "EBI3",
+    "FAXDC2",
+    "FSCN2",
+    "GCNT3",
+    "AKR1C2",
+    "KCNK4",
+    "FFAR2",
+    "TNS3",
+    "GOLGA8R",
+    "PDE2A",
+    "DNAAF6",
+    "RHBDL2",
+    "KLHL35",
+    "PHYHIP"
+   ],
+   "top_down": [
+    "H4C3",
+    "ACAT2",
+    "H1-4",
+    "CCT5",
+    "SF3B1",
+    "IPO5",
+    "HNRNPU",
+    "HNRNPA2B1",
+    "NCL",
+    "HNRNPC",
+    "SET",
+    "MDN1",
+    "HSPD1",
+    "ENO1",
+    "VDAC1",
+    "TKT",
+    "SRSF7",
+    "HNRNPM",
+    "NET1",
+    "CACYBP",
+    "LMNB1",
+    "H3-3B",
+    "PSMA6",
+    "RANBP1",
+    "EIF4G2",
+    "H2AZ1",
+    "HMGB1",
+    "ANP32B",
+    "PTMA",
+    "SRSF3",
+    "TOMM40",
+    "NPM1",
+    "FUS",
+    "HNRNPDL",
+    "SRSF2",
+    "PTGES3",
+    "TIMM13",
+    "IARS1",
+    "HSPE1",
+    "PRKDC",
+    "PA2G4",
+    "HNRNPA1",
+    "RPS26",
+    "HNRNPA3",
+    "NASP",
+    "BZW1",
+    "NOL11",
+    "STIP1",
+    "PKM",
+    "PAICS",
+    "MCM4",
+    "SNRPG",
+    "HNRNPD",
+    "HNRNPAB",
+    "HNRNPA2B1",
+    "TOMM20",
+    "ATP5F1D",
+    "TCP1",
+    "RAN",
+    "MRPL52",
+    "SERBP1",
+    "BHLHE40",
+    "YBX1",
+    "EIF4G1",
+    "HSP90B1",
+    "SNRPD1",
+    "NOL7",
+    "TXNL4A",
+    "CYCS",
+    "SYNCRIP",
+    "CCT7",
+    "ATP5PF",
+    "MRPS34",
+    "NME1",
+    "MRTO4",
+    "FKBP4",
+    "KPNB1",
+    "MRPL36",
+    "STMN1",
+    "CCT6A",
+    "NDUFS6",
+    "C17ORF58",
+    "ATP5MC3",
+    "YRDC",
+    "EBNA1BP2",
+    "HMGN1",
+    "EIF4A1",
+    "DCTPP1",
+    "MIF",
+    "PPP1R14B",
+    "PRELID1",
+    "CCT4",
+    "FARSA",
+    "PRDX1",
+    "CCT2",
+    "PSMB5",
+    "C1QBP",
+    "NDUFS5",
+    "THAP7",
+    "TUBA1B"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0603,
+     "named": "up"
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.4474,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.3919,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0638,
+     "named": "down"
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.2843,
+     "named": "down"
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.6738,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.3712,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": 0.3698,
+     "named": "up"
+    },
+    "HBG2": {
+     "lfc": 0.4918,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": -0.1938,
+     "named": "down"
+    },
+    "HSPA9": {
+     "lfc": -0.1923,
+     "named": "down"
+    },
+    "HSPD1": {
+     "lfc": -0.9675,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": -0.0031,
+     "named": "up"
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.1607,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.7504,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": -0.0848,
+     "named": "up"
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": -0.0268,
+     "named": ""
+    },
+    "RPL15": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "RPL17": {
+     "lfc": -0.0681,
+     "named": ""
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": -0.031,
+     "named": ""
+    },
+    "RPL5": {
+     "lfc": -0.0368,
+     "named": ""
+    },
+    "RPL9": {
+     "lfc": -0.008,
+     "named": ""
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": -0.0182,
+     "named": ""
+    },
+    "RPS24": {
+     "lfc": -0.026,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.6419,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": -0.0239,
+     "named": ""
+    },
+    "RSAD2": {
+     "lfc": 0.4653,
+     "named": "up"
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0156,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.2282,
+     "named": "down"
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 5425,
+   "n_up": 1324,
+   "n_down": 1348,
+   "n_unique": 2318,
+   "n_repeated": 354,
+   "both_up_and_down": 16,
+   "top_up": [
+    "PRSS57",
+    "FAM178B",
+    "MDK",
+    "BLVRB",
+    "FADS1",
+    "APOC1",
+    "TNNI3",
+    "MYL4",
+    "SLC25A37",
+    "HBZ",
+    "UROD",
+    "FEZ1",
+    "NENF",
+    "MVD",
+    "MT-ND3",
+    "PPIC",
+    "TUBA1A",
+    "H2AC6",
+    "RPS12",
+    "RPL12",
+    "HBA1",
+    "GYPB",
+    "GBGT1",
+    "RPLP1",
+    "RPS11",
+    "APOE",
+    "RPS3",
+    "RPL28",
+    "WNK4",
+    "MT-CYB",
+    "TRAPPC6A",
+    "RPLP0",
+    "ALAS2",
+    "TMEM54",
+    "SLC7A8",
+    "BBLN",
+    "PTMS",
+    "GMPR",
+    "HBG2",
+    "EEF1A1",
+    "GFI1B",
+    "PRDX2",
+    "AHSP",
+    "PGA5",
+    "C17ORF99",
+    "CYB5D2",
+    "RPS28",
+    "RPLP2",
+    "WIPF3",
+    "MTHFR",
+    "ADD2",
+    "TKFC",
+    "RPL26",
+    "RPS27A",
+    "CST3",
+    "POLD4",
+    "KIF9",
+    "TUBB2B",
+    "RPL10A",
+    "EBI3",
+    "HBA2",
+    "RPS19",
+    "RPL27A",
+    "RPL13A",
+    "RPL3",
+    "RHCE",
+    "GCHFR",
+    "FAM174A",
+    "RPL18A",
+    "NLRX1",
+    "CRYAB",
+    "TMSB10",
+    "RPL13",
+    "NME4",
+    "PCSK4",
+    "SLC4A1",
+    "SEMA4A",
+    "RASGRP2",
+    "FAXDC2",
+    "FTH1",
+    "RPS27",
+    "NPL",
+    "HBE1",
+    "CCDC22",
+    "NPRL3",
+    "SOD3",
+    "PEG10",
+    "RHOC",
+    "RPS4X",
+    "SLC6A19",
+    "IGDCC3",
+    "GYPC",
+    "SLC45A3",
+    "SH3BGRL3",
+    "FTL",
+    "CD93",
+    "OPTN",
+    "RPL21",
+    "CD7",
+    "RPS5"
+   ],
+   "top_down": [
+    "H4C3",
+    "H1-5",
+    "H1-4",
+    "H2AC20",
+    "SUPT16H",
+    "PCNA",
+    "ACAT2",
+    "IPO5",
+    "HNRNPDL",
+    "SF3B1",
+    "CCT5",
+    "HNRNPU",
+    "NCL",
+    "HNRNPA2B1",
+    "NET1",
+    "SET",
+    "H1-3",
+    "HNRNPC",
+    "MDN1",
+    "EIF4G2",
+    "SRSF7",
+    "HSPD1",
+    "RIF1",
+    "SRSF2",
+    "HNRNPM",
+    "BAZ1B",
+    "DDX3X",
+    "PRKDC",
+    "BZW1",
+    "ENO1",
+    "HSPA5",
+    "PAK2",
+    "PTMA",
+    "LMNB1",
+    "CACYBP",
+    "FKBP4",
+    "H3-3B",
+    "VDAC1",
+    "HSPA4",
+    "RRM2",
+    "TCP1",
+    "STIP1",
+    "HMGB1",
+    "CCT6A",
+    "MSH2",
+    "H2AZ1",
+    "HNRNPA2B1",
+    "NPM1",
+    "IARS1",
+    "TMPO",
+    "HSPE1",
+    "KPNB1",
+    "HNRNPD",
+    "SRSF3",
+    "ATP5MC3",
+    "PRDX1",
+    "SYNCRIP",
+    "PKM",
+    "HNRNPA3",
+    "G3BP1",
+    "PTGES3",
+    "RANBP1",
+    "NASP",
+    "NOL11",
+    "IPO5",
+    "MCM4",
+    "EIF4G1",
+    "XRCC5",
+    "RAN",
+    "RPS26",
+    "FAM136A",
+    "TIMM13",
+    "DDX46",
+    "PA2G4",
+    "ANP32B",
+    "CYCS",
+    "PARP1",
+    "ATAD2",
+    "TOMM40",
+    "HSP90B1",
+    "HNRNPAB",
+    "WDR43",
+    "SRRM1",
+    "HMGB2",
+    "YBX1",
+    "HSPH1",
+    "HSPA8",
+    "SERBP1",
+    "FUS",
+    "PRKRA",
+    "AK2",
+    "DNAJA1",
+    "CCT7",
+    "SFPQ",
+    "NOL7",
+    "DDX21",
+    "LETM1",
+    "PSMB4",
+    "YRDC",
+    "PSMA6"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": -0.06,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.1154,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": 0.2014,
+     "named": "down"
+    },
+    "CHIT1": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": 0.0088,
+     "named": "down"
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": 0.3135,
+     "named": "up"
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": -0.1501,
+     "named": "up"
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.0357,
+     "named": "down"
+    },
+    "GPI": {
+     "lfc": -0.1116,
+     "named": "down"
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.7161,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.5876,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": -0.0513,
+     "named": ""
+    },
+    "HBG2": {
+     "lfc": 0.5473,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.386,
+     "named": "down"
+    },
+    "HSPD1": {
+     "lfc": -0.1412,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.6488,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.8745,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.1768,
+     "named": ""
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.1784,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.0015,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": -0.0286,
+     "named": "up"
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.1014,
+     "named": "up"
+    },
+    "RPL35A": {
+     "lfc": 0.0953,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": 0.0377,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": -0.008,
+     "named": ""
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.4849,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.3466,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.7203,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0768,
+     "named": "up"
+    },
+    "RPS7": {
+     "lfc": -0.0239,
+     "named": ""
+    },
+    "RSAD2": {
+     "lfc": 0.0267,
+     "named": ""
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": -0.0058,
+     "named": "down"
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.4087,
+     "named": "down"
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 8979,
+   "n_up": 3988,
+   "n_down": 408,
+   "n_unique": 3493,
+   "n_repeated": 903,
+   "both_up_and_down": 14,
+   "top_up": [
+    "DDIT4",
+    "FAM178B",
+    "SLC41A3",
+    "MMAB",
+    "TNR",
+    "STUM",
+    "TAFA4",
+    "NME5",
+    "TDRD5",
+    "SESN3",
+    "TJP3",
+    "SPN",
+    "ACSM3",
+    "IGFBP4",
+    "SIPA1",
+    "AGRN",
+    "RTCA",
+    "BARX2",
+    "ADAMTS17",
+    "WDR17",
+    "CELA2B",
+    "JAK3",
+    "BRINP1",
+    "OSMR",
+    "MYBPC3",
+    "HSPB7",
+    "SPP1",
+    "CPTP",
+    "CYP1A1",
+    "CLDN3",
+    "ANP32D",
+    "PRSS35",
+    "ELOVL7",
+    "BHLHE41",
+    "HOXA10",
+    "MYOZ1",
+    "RAB33A",
+    "MAMSTR",
+    "LAMB4",
+    "SPACDR",
+    "SLAMF6",
+    "CNKSR1",
+    "AQP3",
+    "WNK4",
+    "SLPI",
+    "HID1",
+    "RTL9",
+    "SMTNL2",
+    "SARM1",
+    "CCT6B",
+    "RPS15",
+    "IGSF10",
+    "ELAPOR1",
+    "RBM11",
+    "IDUA",
+    "OR10H3",
+    "FCGR2A",
+    "RTN1",
+    "TMEM59L",
+    "MAPK10",
+    "ZNF568",
+    "CAPS2",
+    "TSPAN6",
+    "WNK4",
+    "KLF5",
+    "SLC4A1",
+    "CCDC34",
+    "ANXA2R",
+    "LINC03040",
+    "TEX19",
+    "CD200",
+    "MYOZ3",
+    "TRIM7",
+    "TEKTIP1",
+    "KRT7",
+    "ZNF44",
+    "MYT1",
+    "NUDT18",
+    "PKD2L2",
+    "BOLA1",
+    "THBD",
+    "ZNF620",
+    "SPINK4",
+    "TNFRSF1B",
+    "GRP",
+    "IRF2BPL",
+    "ZDHHC1",
+    "ATP2C2",
+    "S100A14",
+    "NCR3",
+    "H2AC20",
+    "CNKSR1",
+    "CD160",
+    "SLC17A3",
+    "STX19",
+    "OR2AJ1",
+    "IL13",
+    "GIMAP1",
+    "ELAVL2",
+    "IGFBP7"
+   ],
+   "top_down": [
+    "GMNN",
+    "NOLC1",
+    "IPO5",
+    "PSIP1",
+    "WDR4",
+    "PAK2",
+    "FDXR",
+    "MRPS25",
+    "DDX21",
+    "MCM4",
+    "EIF4G1",
+    "DCTPP1",
+    "STIP1",
+    "SOCS2",
+    "HNRNPC",
+    "FAM184A",
+    "NASP",
+    "NCL",
+    "DDX3X",
+    "HNRNPA2B1",
+    "PSMB5",
+    "RPS26",
+    "PA2G4",
+    "ENO1",
+    "ACAT2",
+    "HNRNPAB",
+    "PTGES3",
+    "HNRNPU",
+    "CCT3",
+    "CCT5",
+    "PRKDC",
+    "HNRNPM",
+    "SET",
+    "ATP5PF",
+    "SNRPD1",
+    "AHCTF1",
+    "HSPD1",
+    "ATP5F1B",
+    "NDUFS6",
+    "RANBP1",
+    "PPIA",
+    "H2AZ1",
+    "UQCRH",
+    "PRDX1",
+    "HMGB1",
+    "GLRX2",
+    "CYCS",
+    "ANP32B",
+    "AK2",
+    "ATP5MC3",
+    "PRELID1",
+    "SNRPG",
+    "THAP7",
+    "TOMM40",
+    "MRPL36",
+    "HMGN1",
+    "MIF",
+    "TCP1",
+    "YBX1",
+    "PTMA",
+    "EIF4G2",
+    "ODC1",
+    "RBM8A",
+    "CACYBP",
+    "RAN",
+    "APRT",
+    "EEF1E1",
+    "HSPE1",
+    "TXNL4A",
+    "TIMM13",
+    "TOMM20",
+    "TOMM5",
+    "SERBP1",
+    "UQCRFS1",
+    "CCT6A",
+    "PGK1",
+    "NDUFS7",
+    "WDR43",
+    "NDUFC1",
+    "MT-ND6",
+    "NDUFS5",
+    "NME1",
+    "C1QBP",
+    "FKBP4",
+    "NME2",
+    "NPM1",
+    "VDAC1",
+    "ACTL6A",
+    "NDUFAB1",
+    "NDUFA5",
+    "PPP1R14B",
+    "MRPL21",
+    "SRSF7",
+    "SRSF2",
+    "LDHB",
+    "MRPS34",
+    "MARCKSL1",
+    "MRPL14",
+    "TPI1",
+    "GAPDH"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": -0.5184,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.3495,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0864,
+     "named": "up"
+    },
+    "CD47": {
+     "lfc": -0.2108,
+     "named": "up"
+    },
+    "CHIT1": {
+     "lfc": 0.3845,
+     "named": "up"
+    },
+    "CTSD": {
+     "lfc": -0.0468,
+     "named": "up"
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": -0.0213,
+     "named": "up"
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.8022,
+     "named": "up"
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.0026,
+     "named": ""
+    },
+    "HBA2": {
+     "lfc": 0.0357,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.3723,
+     "named": "up"
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": -0.0513,
+     "named": ""
+    },
+    "HBG2": {
+     "lfc": -0.0456,
+     "named": ""
+    },
+    "HK1": {
+     "lfc": -0.1533,
+     "named": "updown"
+    },
+    "HSPA9": {
+     "lfc": -0.2975,
+     "named": "down"
+    },
+    "HSPD1": {
+     "lfc": -0.6221,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0286,
+     "named": "up"
+    },
+    "ISG15": {
+     "lfc": -0.1717,
+     "named": "up"
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0077,
+     "named": "up"
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.7108,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.4422,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.1884,
+     "named": "up"
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "RPL11": {
+     "lfc": -0.0024,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.2074,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": -0.0681,
+     "named": ""
+    },
+    "RPL27": {
+     "lfc": -0.0995,
+     "named": "down"
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": -0.031,
+     "named": ""
+    },
+    "RPL5": {
+     "lfc": -0.0096,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.0127,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.1997,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": -0.0118,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.5802,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.165,
+     "named": "down"
+    },
+    "RPS7": {
+     "lfc": 0.0522,
+     "named": "up"
+    },
+    "RSAD2": {
+     "lfc": 0.0015,
+     "named": "up"
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": -0.009,
+     "named": "up"
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0433,
+     "named": "up"
+    },
+    "SLC4A1": {
+     "lfc": 0.0006,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.3307,
+     "named": "down"
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 626,
+   "n_up": 229,
+   "n_down": 83,
+   "n_unique": 309,
+   "n_repeated": 3,
+   "both_up_and_down": 0,
+   "top_up": [
+    "FAM178B",
+    "PRSS57",
+    "BLVRB",
+    "SELENOW",
+    "FADS1",
+    "SLC25A37",
+    "HBZ",
+    "MYL4",
+    "APOC1",
+    "RPL28",
+    "RPL12",
+    "HBA1",
+    "RPS12",
+    "APOE",
+    "GYPB",
+    "S100A13",
+    "HBG2",
+    "MDK",
+    "RPS3",
+    "RPL13A",
+    "RPS11",
+    "TMEM54",
+    "ADD2",
+    "RPLP0",
+    "PPIC",
+    "ALAS2",
+    "RPS5",
+    "RPL3",
+    "RPL10A",
+    "EEF1A1",
+    "RPL4",
+    "NPL",
+    "RPL23A",
+    "RPL26",
+    "RPLP1",
+    "H2AC6",
+    "RPL36A",
+    "RPS27",
+    "H1-2",
+    "AHSP",
+    "HBG1",
+    "ST3GAL4",
+    "RPL32",
+    "TRAPPC6A",
+    "SLC7A8",
+    "WNK4",
+    "CIMAP1C",
+    "CTSE",
+    "RPS27A",
+    "SLC45A3",
+    "GAS6",
+    "PRDX2",
+    "C17ORF99",
+    "HBA2",
+    "RPS8",
+    "RPS7",
+    "RPL19",
+    "RPL27A",
+    "RPS19",
+    "PCSK4",
+    "CST3",
+    "SLC6A19",
+    "EBI3",
+    "RPL5",
+    "AVP",
+    "RPS4X",
+    "RHCE",
+    "TNNI3",
+    "HEMGN",
+    "SPATA31G1",
+    "SH2D1B",
+    "CEP15",
+    "TPT1",
+    "PRCD",
+    "NME5",
+    "RTP3",
+    "MARVELD1",
+    "OR2AT4",
+    "SLC4A1",
+    "RPL10",
+    "BBLN",
+    "ACE",
+    "FTH1",
+    "IGDCC3",
+    "SYP",
+    "CSF3R",
+    "AGFG2",
+    "TMEM273",
+    "SEMA4A",
+    "SLC45A3",
+    "MAGEF1",
+    "POLD4",
+    "MPZ",
+    "ZNF672",
+    "CHST1",
+    "THBS4",
+    "DPPA3",
+    "CDHR1",
+    "TCP11",
+    "COL10A1"
+   ],
+   "top_down": [
+    "PRDX3",
+    "BCAT1",
+    "IPO5",
+    "CCT5",
+    "HNRNPA3",
+    "STMN1",
+    "HNRNPC",
+    "HNRNPA2B1",
+    "LMNB1",
+    "EIF4G1",
+    "MCM4",
+    "ENO1",
+    "HNRNPU",
+    "SF3B1",
+    "NCL",
+    "SET",
+    "HSPD1",
+    "IARS1",
+    "PTGES3",
+    "EIF4G2",
+    "PRKDC",
+    "PRDX1",
+    "HNRNPD",
+    "SRSF7",
+    "VDAC1",
+    "HSP90AA1",
+    "HMGB1",
+    "HNRNPAB",
+    "HNRNPM",
+    "PTMA",
+    "RANBP1",
+    "YBX1",
+    "HSPE1",
+    "CACYBP",
+    "H2AZ1",
+    "RPS26",
+    "FUS",
+    "NASP",
+    "RIF1",
+    "BZW1",
+    "ANP32B",
+    "HSPH1",
+    "FKBP4",
+    "TOMM40",
+    "HSPA4",
+    "TCP1",
+    "PA2G4",
+    "ACAT2",
+    "SFPQ",
+    "HNRNPA1",
+    "HSP90AB1",
+    "HNRNPA2B1",
+    "SNRPG",
+    "MRTO4",
+    "NPM1",
+    "PSMA6",
+    "NDUFS6",
+    "RAN",
+    "STIP1",
+    "HSPA8",
+    "ATP5MC3",
+    "TXNL4A",
+    "DDX3X",
+    "MRPL52",
+    "HSPA9",
+    "H3-3B",
+    "PRPF4",
+    "SRSF3",
+    "MRPS34",
+    "HNRNPDL",
+    "SRSF2",
+    "CYCS",
+    "PAICS",
+    "TIMM13",
+    "EIF4A1",
+    "RABL6",
+    "DTYMK",
+    "PSMD12",
+    "GADD45GIP1",
+    "PRELID1",
+    "SERBP1",
+    "XRCC5",
+    "SUPT16H"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.0988,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.2246,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.1839,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.0427,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": 0.032,
+     "named": "up"
+    },
+    "HBG2": {
+     "lfc": 0.0613,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.0231,
+     "named": "down"
+    },
+    "HSPD1": {
+     "lfc": -0.256,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.2605,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.1707,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.1768,
+     "named": ""
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": -0.0268,
+     "named": ""
+    },
+    "RPL15": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "RPL17": {
+     "lfc": -0.0681,
+     "named": ""
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": -0.031,
+     "named": ""
+    },
+    "RPL5": {
+     "lfc": 0.0213,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": -0.008,
+     "named": ""
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.0405,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": -0.0325,
+     "named": ""
+    },
+    "RPS26": {
+     "lfc": -0.1129,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": 0.037,
+     "named": "up"
+    },
+    "RSAD2": {
+     "lfc": 0.009,
+     "named": "up"
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.1048,
+     "named": ""
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 814,
+   "n_up": 297,
+   "n_down": 108,
+   "n_unique": 404,
+   "n_repeated": 1,
+   "both_up_and_down": 0,
+   "top_up": [
+    "TSC22D1",
+    "FAM178B",
+    "RPL12",
+    "SLC25A37",
+    "BLVRB",
+    "RPL10A",
+    "MDK",
+    "SELENOW",
+    "HBA1",
+    "RPL26",
+    "RPL10",
+    "RPS3",
+    "RPL3",
+    "RPS11",
+    "RPS24",
+    "RPL28",
+    "RPL13A",
+    "RPS27",
+    "RPS4X",
+    "WNK4",
+    "ALAS2",
+    "EEF1A1",
+    "ATP6V0A1",
+    "TNNI3",
+    "EEF1G",
+    "RPL27A",
+    "RPL29",
+    "RPL9",
+    "RPLP0",
+    "RPL14",
+    "RPL4",
+    "RPS12",
+    "RPL13",
+    "RPL36A",
+    "APOC1",
+    "HBZ",
+    "RPL37A",
+    "RPLP1",
+    "APOE",
+    "H2AC6",
+    "RPS5",
+    "RPL32",
+    "AHNAK",
+    "RPL35A",
+    "RPL23A",
+    "RPL7",
+    "RPS19",
+    "RPL11",
+    "RPL17",
+    "NPL",
+    "RPL5",
+    "RPL18A",
+    "RPL21",
+    "RPS14",
+    "GYPB",
+    "RPL6",
+    "RPL15",
+    "C17ORF99",
+    "UROS",
+    "RPL34",
+    "RACK1",
+    "SLC7A8",
+    "RPS23",
+    "RNF168",
+    "FEZ1",
+    "NENF",
+    "PTMS",
+    "MYL4",
+    "NOP53",
+    "TMEM9",
+    "RPL18",
+    "PPDPF",
+    "POLD4",
+    "TKFC",
+    "TRAPPC6A",
+    "IL1RN",
+    "PCSK9",
+    "BNIP5",
+    "CDKL2",
+    "RPS8",
+    "ADD2",
+    "AHSP",
+    "COMMD6",
+    "TNFRSF1B",
+    "HMBS",
+    "RPS27A",
+    "RPS15A",
+    "RPL19",
+    "FAXDC2",
+    "RPLP2",
+    "RPS7",
+    "SLC45A3",
+    "EPHX2",
+    "FADS1",
+    "HBA2",
+    "RPS6",
+    "UNC5A",
+    "TPT1",
+    "AKR1C2",
+    "ZNF541"
+   ],
+   "top_down": [
+    "H4C3",
+    "H1-5",
+    "H1-4",
+    "ACAT2",
+    "H2AC20",
+    "IPO5",
+    "CCT5",
+    "HNRNPA2B1",
+    "DDX3X",
+    "SF3B1",
+    "NCL",
+    "SRSF7",
+    "SET",
+    "HNRNPU",
+    "HSPD1",
+    "ENO1",
+    "EIF4G2",
+    "TMPO",
+    "CACYBP",
+    "LRPPRC",
+    "H2AZ1",
+    "PTMA",
+    "HNRNPM",
+    "SNRPG",
+    "SRSF2",
+    "HNRNPC",
+    "RANBP1",
+    "PARP1",
+    "NASP",
+    "HSPE1",
+    "PRKDC",
+    "NET1",
+    "PTGES3",
+    "HMGB1",
+    "KPNB1",
+    "TOMM40",
+    "ALYREF",
+    "HNRNPDL",
+    "RIF1",
+    "PSMA6",
+    "ODC1",
+    "H3-3B",
+    "ATP5MC3",
+    "TCP1",
+    "MSH2",
+    "HSPA4",
+    "RPS26",
+    "YBX1",
+    "NOL11",
+    "HSPA8",
+    "CYCS",
+    "RRM2",
+    "MCM4",
+    "STIP1",
+    "DTYMK",
+    "NOLC1",
+    "DDX46",
+    "WDR43",
+    "HSP90B1",
+    "LMNB1",
+    "TIMM13",
+    "HSPA5",
+    "PA2G4",
+    "PRELID1",
+    "FAM136A",
+    "FKBP4",
+    "G3BP1",
+    "BAZ1B",
+    "HNRNPD",
+    "SRSF3",
+    "MRPS34",
+    "RAN",
+    "VDAC1",
+    "XRCC5",
+    "DNMT1",
+    "NPM1",
+    "IARS1",
+    "PAICS",
+    "MRPL36",
+    "TUBA1B",
+    "EIF4G1",
+    "CKB",
+    "ANP32B",
+    "FUS",
+    "SFPQ",
+    "TRA2B",
+    "NOL7",
+    "SSBP1",
+    "MRTO4",
+    "HNRNPAB",
+    "SERBP1",
+    "CSE1L",
+    "BZW1",
+    "PDIA6",
+    "PRDX1",
+    "NDUFS6",
+    "NOP56",
+    "HNRNPA3",
+    "C1QBP",
+    "HSP90AA1"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.0495,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.2117,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.3466,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.0374,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": -0.0513,
+     "named": ""
+    },
+    "HBG2": {
+     "lfc": -0.0586,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.0807,
+     "named": ""
+    },
+    "HSPD1": {
+     "lfc": -0.3549,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.3811,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.1598,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.1768,
+     "named": ""
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.0626,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.0536,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": 0.024,
+     "named": "up"
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": 0.0675,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": 0.0515,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.1062,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.0717,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.1381,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.1202,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0503,
+     "named": "up"
+    },
+    "RPS7": {
+     "lfc": 0.0368,
+     "named": "up"
+    },
+    "RSAD2": {
+     "lfc": 0.0267,
+     "named": ""
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": -0.007,
+     "named": "up"
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.1048,
+     "named": ""
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 884,
+   "n_up": 322,
+   "n_down": 118,
+   "n_unique": 437,
+   "n_repeated": 3,
+   "both_up_and_down": 0,
+   "top_up": [
+    "FAM178B",
+    "MDK",
+    "SLC25A37",
+    "BLVRB",
+    "FADS1",
+    "RPL12",
+    "SELENOW",
+    "TMEM54",
+    "UROD",
+    "HBA1",
+    "RPL28",
+    "MYL4",
+    "ALAS2",
+    "HBZ",
+    "UROS",
+    "RPS12",
+    "GYPB",
+    "PRDX2",
+    "APOE",
+    "CST3",
+    "HBG2",
+    "APOC1",
+    "RPL13A",
+    "NENF",
+    "RPS11",
+    "RPS27",
+    "RPLP1",
+    "WNK4",
+    "RPL26",
+    "GYPE",
+    "FEZ1",
+    "SLC7A8",
+    "TRAPPC6A",
+    "ADD2",
+    "EEF1A1",
+    "PPIC",
+    "RPL10A",
+    "RPS3",
+    "TNNI3",
+    "RPS5",
+    "RPL3",
+    "RPL32",
+    "RPLP0",
+    "BBLN",
+    "RPL27A",
+    "RPS4X",
+    "PRDX5",
+    "C17ORF99",
+    "TKFC",
+    "ZFAND1",
+    "GSTM3",
+    "RPL18A",
+    "RPL29",
+    "ID2",
+    "RPL13",
+    "RPS24",
+    "RPL36A",
+    "SLC41A3",
+    "RPSA",
+    "FTH1",
+    "WFDC1",
+    "PCSK9",
+    "DUSP21",
+    "RPS21",
+    "SLC45A3",
+    "SH3BGRL3",
+    "CD3E",
+    "NOX5",
+    "SLC6A19",
+    "HBA2",
+    "RPL19",
+    "RPS27A",
+    "RPL10",
+    "POLD4",
+    "PTMS",
+    "RPS16",
+    "CRYAB",
+    "TMEM217",
+    "RPL4",
+    "RPS19",
+    "C16ORF86",
+    "WIPF3",
+    "RPL6",
+    "TMEM273",
+    "NPRL3",
+    "PRG2",
+    "ADAM12",
+    "CLEC4E",
+    "TPD52",
+    "SH2D1A",
+    "FOXF1",
+    "ASCL1",
+    "LHX2",
+    "KMO",
+    "MYADML2",
+    "GRN",
+    "PLPP4",
+    "CD34",
+    "CA1",
+    "AMY2B"
+   ],
+   "top_down": [
+    "H4C3",
+    "H1-5",
+    "H1-4",
+    "IPO5",
+    "PCNA",
+    "CCT5",
+    "NCL",
+    "HNRNPA2B1",
+    "SF3B1",
+    "HNRNPU",
+    "EIF4G2",
+    "HNRNPDL",
+    "HSPD1",
+    "SET",
+    "NET1",
+    "MSH2",
+    "MDN1",
+    "HNRNPC",
+    "HNRNPM",
+    "CACYBP",
+    "H2AZ1",
+    "RIF1",
+    "HMGB1",
+    "PTMA",
+    "ATAD2",
+    "SRSF2",
+    "ENO1",
+    "CHCHD3",
+    "TCP1",
+    "H3-3B",
+    "CCT6A",
+    "SRSF7",
+    "NASP",
+    "TMPO",
+    "SRSF3",
+    "NOL11",
+    "ALYREF",
+    "DDX3X",
+    "XRCC5",
+    "LMNB1",
+    "STIP1",
+    "SFPQ",
+    "HNRNPD",
+    "HNRNPA2B1",
+    "BAZ1B",
+    "HSPA4",
+    "RANBP1",
+    "HSP90AA1",
+    "PTGES3",
+    "ATP5MC3",
+    "BZW1",
+    "PA2G4",
+    "HNRNPA3",
+    "SERBP1",
+    "H2AC20",
+    "VDAC1",
+    "HMGB2",
+    "HSPH1",
+    "PAICS",
+    "RAN",
+    "EIF4G1",
+    "HSPA5",
+    "MCM4",
+    "YBX1",
+    "NPM1",
+    "HSPA8",
+    "DDX46",
+    "ACAT2",
+    "HSPE1",
+    "CYCS",
+    "SYNCRIP",
+    "RPS26",
+    "PKM",
+    "DNAJA1",
+    "G3BP1",
+    "HSP90B1",
+    "FUBP1",
+    "TRA2B",
+    "FKBP4",
+    "TOMM40",
+    "RRM2",
+    "ANP32B",
+    "FUS",
+    "PARP1",
+    "IARS1",
+    "DYNC2I2",
+    "SNRPG",
+    "KPNB1",
+    "ANP32E",
+    "MRPL36",
+    "CSE1L",
+    "PRKDC",
+    "YRDC",
+    "WDR43",
+    "MRPS34",
+    "NOL7",
+    "PRDX1",
+    "NOP56",
+    "TMEM70",
+    "TIMM13"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.1307,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.3035,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.38,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.062,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": -0.0156,
+     "named": "up"
+    },
+    "HBG2": {
+     "lfc": 0.1356,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.0807,
+     "named": ""
+    },
+    "HSPD1": {
+     "lfc": -0.4068,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.4542,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.1794,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.1705,
+     "named": "up"
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": -0.0268,
+     "named": ""
+    },
+    "RPL15": {
+     "lfc": -0.2244,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": -0.3157,
+     "named": "up"
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": -0.1991,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": -0.0368,
+     "named": ""
+    },
+    "RPL9": {
+     "lfc": -0.1513,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.0515,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.0613,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.1018,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": -0.0239,
+     "named": ""
+    },
+    "RSAD2": {
+     "lfc": 0.0267,
+     "named": ""
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0088,
+     "named": ""
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.1048,
+     "named": ""
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 712,
+   "n_up": 256,
+   "n_down": 97,
+   "n_unique": 350,
+   "n_repeated": 3,
+   "both_up_and_down": 0,
+   "top_up": [
+    "DDIT4",
+    "ACSM3",
+    "RPL12",
+    "RPL28",
+    "RPL10",
+    "RPL10A",
+    "RPL13A",
+    "HBA1",
+    "RPS3",
+    "EEF2",
+    "RPS11",
+    "EEF1A1",
+    "RPL3",
+    "CELF2",
+    "RPL26",
+    "RPS4X",
+    "ATF7IP2",
+    "RPS15A",
+    "RPS27",
+    "WNK4",
+    "RPL9",
+    "RPL7",
+    "RPL34",
+    "RPL4",
+    "RACK1",
+    "KRT8",
+    "RPL14",
+    "MDK",
+    "FAM178B",
+    "ATP6V0A1",
+    "NOP53",
+    "RPL11",
+    "RPL32",
+    "EBI3",
+    "RPS8",
+    "RPL5",
+    "RPL37A",
+    "APOC1",
+    "RPL27A",
+    "TUBA1A",
+    "ZNF587",
+    "CYP2S1",
+    "RPS12",
+    "ACE",
+    "RPL13",
+    "RPL18A",
+    "YPEL3",
+    "RPLP0",
+    "RPL29",
+    "RPS19",
+    "SIPA1",
+    "RPLP1",
+    "C16ORF86",
+    "RPL15",
+    "RPL6",
+    "HRC",
+    "ID2",
+    "RPS5",
+    "CTH",
+    "RPS24",
+    "EEF1G",
+    "RPS23",
+    "ACP5",
+    "AMPD1",
+    "STK32A",
+    "CD207",
+    "NLRC3",
+    "RAMP1",
+    "ADORA3",
+    "ZNF541",
+    "LAMB3",
+    "SKAP1",
+    "BHLHE41",
+    "DUSP21",
+    "TCEAL7",
+    "ATP1B2",
+    "TPGS1",
+    "RPS27A",
+    "WDR72",
+    "WNT2B",
+    "VPS37D",
+    "ZFHX2",
+    "SREBF2",
+    "AVP",
+    "TRAPPC6A",
+    "PPDPF",
+    "ATG9B",
+    "SH3BP4",
+    "CEP15",
+    "ASB10",
+    "RORA",
+    "TBX3",
+    "ERN2",
+    "OR52H1",
+    "CRYGN",
+    "TH",
+    "GRPR",
+    "ADRB2",
+    "LIX1",
+    "ERBB4"
+   ],
+   "top_down": [
+    "GMNN",
+    "SLBP",
+    "H2AZ1",
+    "STMN1",
+    "HMGB1",
+    "HSP90AA1",
+    "HMGN2",
+    "PTMA",
+    "SNRPG",
+    "TUBA1B",
+    "H3-3B",
+    "RANBP1",
+    "HNRNPA2B1",
+    "SNRPD1",
+    "H2BC11",
+    "CYCS",
+    "PTGES3",
+    "NDUFAB1",
+    "RPS26",
+    "HSPE1",
+    "PA2G4",
+    "NCL",
+    "PRDX1",
+    "ENO1",
+    "PRELID1",
+    "HSPD1",
+    "ATP5MC3",
+    "ATP5MF",
+    "NDUFS6",
+    "RAN",
+    "TOMM5",
+    "CACYBP",
+    "MIF",
+    "CCT5",
+    "HNRNPAB",
+    "YBX1",
+    "RBM8A",
+    "SET",
+    "CKB",
+    "MRPL36",
+    "MT-ND6",
+    "TMA7",
+    "TCP1",
+    "MCM4",
+    "NASP",
+    "PRKDC",
+    "PARP1",
+    "TXNL4A",
+    "ATP5MC1",
+    "HNRNPC",
+    "HMGN1",
+    "BIRC5",
+    "ATP5PF",
+    "HSPH1",
+    "TUBB4B",
+    "CENPX",
+    "MRPS34",
+    "AK2",
+    "YRDC",
+    "CHCHD3",
+    "STIP1",
+    "DTYMK",
+    "PGK1",
+    "GTF2A2",
+    "LSM3",
+    "PSMA7",
+    "SSBP1",
+    "SRPK1",
+    "ACAT2",
+    "GSTP1",
+    "TOMM40",
+    "ERH",
+    "H2AZ1",
+    "PHB1",
+    "FKBP4",
+    "VDAC1",
+    "NDUFS5",
+    "PPP1R14B",
+    "EIF4G1",
+    "GADD45GIP1",
+    "FUS",
+    "ODC1",
+    "PSMA6",
+    "HINT1",
+    "PSMB5",
+    "EIF4G2",
+    "ATP5F1E",
+    "ANP32B",
+    "MRPL41",
+    "PRDX4",
+    "HSPA8",
+    "HNRNPM",
+    "EBNA1BP2",
+    "NME2",
+    "TIMM13",
+    "SNRPB",
+    "GNL3"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.028,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": -0.0105,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.447,
+     "named": "up"
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": -0.0034,
+     "named": "up"
+    },
+    "HBA1": {
+     "lfc": 0.2969,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": -0.0513,
+     "named": ""
+    },
+    "HBG2": {
+     "lfc": -0.0456,
+     "named": ""
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.0807,
+     "named": ""
+    },
+    "HSPD1": {
+     "lfc": -0.2382,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.2301,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.1856,
+     "named": ""
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.1768,
+     "named": ""
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.0633,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.0422,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": -0.0681,
+     "named": ""
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": -0.031,
+     "named": ""
+    },
+    "RPL5": {
+     "lfc": 0.0516,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.1019,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.0549,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.0349,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.1895,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": -0.0239,
+     "named": ""
+    },
+    "RSAD2": {
+     "lfc": 0.0267,
+     "named": ""
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.1048,
+     "named": ""
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 4668,
+   "n_up": 1153,
+   "n_down": 1160,
+   "n_unique": 2068,
+   "n_repeated": 245,
+   "both_up_and_down": 14,
+   "top_up": [
+    "PRSS57",
+    "FAM178B",
+    "SDF2L1",
+    "CD3E",
+    "RPL12",
+    "RPL23",
+    "BLVRB",
+    "RPS11",
+    "RPL13A",
+    "RPL28",
+    "RPS27",
+    "PPDPF",
+    "TNNI3",
+    "RPL26",
+    "MDK",
+    "RPS20",
+    "RPL7",
+    "RPL10",
+    "RPS3",
+    "NENF",
+    "CSKMT",
+    "RPL18",
+    "RPL10A",
+    "GFI1B",
+    "RPL27A",
+    "RPS14",
+    "RPL34",
+    "RPS5",
+    "RPL5",
+    "BST2",
+    "RPS4X",
+    "HBZ",
+    "RPL35A",
+    "ID2",
+    "RPL23A",
+    "APOC1",
+    "RPS19",
+    "RPL15",
+    "RPSA",
+    "APOE",
+    "RPL14",
+    "CNFN",
+    "RPS12",
+    "RPL21",
+    "RPL3",
+    "TMEM54",
+    "RPL6",
+    "RPS24",
+    "BEX2",
+    "RPL32",
+    "RPL17",
+    "WNK4",
+    "RAB33A",
+    "PI16",
+    "RPLP1",
+    "RPL11",
+    "RPS7",
+    "RPLP0",
+    "RPL18A",
+    "RPS27A",
+    "RPL19",
+    "S100A13",
+    "RPL4",
+    "RPL37A",
+    "RPL9",
+    "PCSK9",
+    "EEF1G",
+    "KCNJ15",
+    "RPLP2",
+    "RPL13",
+    "FADS1",
+    "PTMS",
+    "RPL27",
+    "RPS8",
+    "EEF1A1",
+    "CCL13",
+    "FAIM2",
+    "LGALS1",
+    "LGALS3BP",
+    "RPS10",
+    "SPSB2",
+    "TPT1",
+    "RPS23",
+    "ICAM4",
+    "SMIM1",
+    "CCL26",
+    "ARHGEF15",
+    "LDHAL6A",
+    "APOD",
+    "CREB3L3",
+    "ZNF541",
+    "LGALS2",
+    "SIGLEC10",
+    "RHPN1",
+    "TGM2",
+    "IRF1",
+    "CRYZL1",
+    "PPP1R13L",
+    "NOX5",
+    "C17ORF99"
+   ],
+   "top_down": [
+    "H4C3",
+    "H1-5",
+    "H1-4",
+    "RRM2",
+    "MT-ND5",
+    "H2AC20",
+    "IPO5",
+    "DGCR6L",
+    "CHCHD3",
+    "NCL",
+    "LRPPRC",
+    "PRKDC",
+    "DNMT1",
+    "EIF4G2",
+    "HNRNPDL",
+    "HSP90B1",
+    "HNRNPA2B1",
+    "HSPD1",
+    "HNRNPA3",
+    "MT-ND6",
+    "ENO1",
+    "RIF1",
+    "SET",
+    "HNRNPU",
+    "DDX3X",
+    "HNRNPC",
+    "PAICS",
+    "GFM1",
+    "DIAPH1",
+    "MYC",
+    "ABCE1",
+    "EIF4G1",
+    "MCM4",
+    "MDN1",
+    "SF3B1",
+    "NOLC1",
+    "TMPO",
+    "HSPA5",
+    "DDX1",
+    "CCT6A",
+    "CCT5",
+    "AGPS",
+    "KPNB1",
+    "HNRNPM",
+    "HSPA4",
+    "ATAD2",
+    "H2AZ1",
+    "PTMA",
+    "SRSF2",
+    "SRSF7",
+    "NASP",
+    "ACAT2",
+    "FUS",
+    "XRCC5",
+    "H1-3",
+    "DTYMK",
+    "TOMM40",
+    "IPO5",
+    "NPM1",
+    "H3-3B",
+    "AHCTF1",
+    "PARP1",
+    "BZW1",
+    "NSD2",
+    "EPRS1",
+    "SYNCRIP",
+    "SDHA",
+    "XRCC2",
+    "VDAC1",
+    "POLR2I",
+    "NET1",
+    "HNRNPAB",
+    "ATP5MC3",
+    "NPEPPS",
+    "CACYBP",
+    "URB1",
+    "SRRM1",
+    "DYNC2I2",
+    "YBX1",
+    "UQCRC1",
+    "HNRNPA2B1",
+    "LDHB",
+    "ANP32B",
+    "CSE1L",
+    "KNTC1",
+    "DDX46",
+    "RPS26",
+    "HMGB1",
+    "LMNB1",
+    "TCP1",
+    "RANBP1",
+    "FARSA",
+    "VEGFB",
+    "SRPK1",
+    "PA2G4",
+    "CORO1C",
+    "SEPTIN11",
+    "HNRNPD",
+    "EIF3I",
+    "SFPQ"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.4886,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.0966,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.1114,
+     "named": "up"
+    },
+    "EPB42": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.2329,
+     "named": "down"
+    },
+    "GPI": {
+     "lfc": -0.1425,
+     "named": "down"
+    },
+    "GPNMB": {
+     "lfc": 0.1713,
+     "named": "up"
+    },
+    "HBA1": {
+     "lfc": 0.3691,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.3918,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": -0.0513,
+     "named": ""
+    },
+    "HBG2": {
+     "lfc": -0.0242,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": 0.2221,
+     "named": "down"
+    },
+    "HSPA9": {
+     "lfc": -0.2984,
+     "named": "down"
+    },
+    "HSPD1": {
+     "lfc": -0.4227,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "MYC": {
+     "lfc": -0.8267,
+     "named": "down"
+    },
+    "NCL": {
+     "lfc": -0.5492,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.7754,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.3938,
+     "named": "up"
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.2984,
+     "named": "up"
+    },
+    "RPL11": {
+     "lfc": 0.4417,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.1765,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": 0.4239,
+     "named": "up"
+    },
+    "RPL27": {
+     "lfc": 0.3781,
+     "named": "up"
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": 0.5254,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": 0.5272,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.4335,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": 0.3615,
+     "named": "up"
+    },
+    "RPS19": {
+     "lfc": 0.5145,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.4674,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.6104,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": 0.4427,
+     "named": "up"
+    },
+    "RSAD2": {
+     "lfc": 0.0315,
+     "named": "up"
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0005,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": -0.0215,
+     "named": "up"
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.2243,
+     "named": "down"
+    },
+    "TPI1": {
+     "lfc": -0.2012,
+     "named": "down"
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 2919,
+   "n_up": 1046,
+   "n_down": 399,
+   "n_unique": 1360,
+   "n_repeated": 85,
+   "both_up_and_down": 1,
+   "top_up": [
+    "ST6GALNAC1",
+    "PLD3",
+    "FAM178B",
+    "BLVRB",
+    "SLC25A37",
+    "HBZ",
+    "CRYM",
+    "MYL4",
+    "ALAS2",
+    "AHNAK",
+    "NENF",
+    "SLC7A8",
+    "NPL",
+    "GYPB",
+    "HBA1",
+    "RPS12",
+    "RPL12",
+    "POLD4",
+    "WNK4",
+    "FTH1",
+    "RPLP1",
+    "RPLP0",
+    "ADD2",
+    "RPL26",
+    "TMEM54",
+    "H2BC21",
+    "SELENOP",
+    "RPS3",
+    "EEF1A1",
+    "RPL13",
+    "RPL13A",
+    "RPL3",
+    "RPL28",
+    "PPOX",
+    "PCSK4",
+    "C17ORF99",
+    "RHCE",
+    "RPL10A",
+    "RPS27",
+    "PRDX5",
+    "RPL9",
+    "AHSP",
+    "ATP7B",
+    "SEMA4A",
+    "EBI3",
+    "S100A1",
+    "MT-ND3",
+    "FAXDC2",
+    "RPL4",
+    "SOD3",
+    "SLC4A1",
+    "TKFC",
+    "TNNI3",
+    "RPS11",
+    "RPL18A",
+    "FADS1",
+    "H1-2",
+    "TMEM273",
+    "HEMGN",
+    "BBLN",
+    "CTSE",
+    "NLRC5",
+    "SLC45A3",
+    "OR2AT4",
+    "SEMA4A",
+    "APOC3",
+    "DGKG",
+    "PLXNA4",
+    "ANKRD61",
+    "PKD1L1",
+    "AKR1C2",
+    "KRT15",
+    "NME5",
+    "TMPRSS11B",
+    "DNAH6",
+    "HTRA4",
+    "FKBP6",
+    "ABCC3",
+    "TSPAN7",
+    "GLDN",
+    "HPD",
+    "NPC1L1",
+    "EXOC3L4",
+    "P2RX1",
+    "CA1",
+    "RHD",
+    "FGD2",
+    "FZD10",
+    "CES3",
+    "FYB1",
+    "TLCD4",
+    "RPS21",
+    "TNFRSF1B",
+    "RPS15A",
+    "UBAC1",
+    "TRAPPC6A",
+    "RPS19",
+    "RPS27A",
+    "RPL27A",
+    "SIPA1"
+   ],
+   "top_down": [
+    "GMNN",
+    "CACYBP",
+    "HSPH1",
+    "NET1",
+    "DDX3X",
+    "SET",
+    "PAICS",
+    "NCL",
+    "HNRNPA2B1",
+    "IPO5",
+    "VDAC1",
+    "HNRNPU",
+    "RAN",
+    "PRDX1",
+    "HSP90AA1",
+    "RANBP1",
+    "C1QBP",
+    "HSPD1",
+    "HSPE1",
+    "PTMA",
+    "ENO1",
+    "CYCS",
+    "HMGB1",
+    "RPS26",
+    "PA2G4",
+    "BZW1",
+    "MRPL36",
+    "SSBP1",
+    "HNRNPM",
+    "H2AZ1",
+    "NDUFAB1",
+    "ATP5PF",
+    "STIP1",
+    "NOL7",
+    "EBNA1BP2",
+    "HNRNPC",
+    "TIMM13",
+    "FKBP4",
+    "ACAT2",
+    "YBX1",
+    "SNRPD1",
+    "PTGES3",
+    "PSMA6",
+    "DNAJC2",
+    "SNRPG",
+    "PSMB5",
+    "HNRNPD",
+    "NDUFS6",
+    "RBM8A",
+    "NPM1",
+    "CCT5",
+    "ATP5MC3",
+    "SRSF7",
+    "GADD45GIP1",
+    "H3-3B",
+    "ANP32B",
+    "TOMM20",
+    "TCP1",
+    "YRDC",
+    "NME1",
+    "APRT",
+    "TXNL4A",
+    "TMEM70",
+    "UBE2V2",
+    "PPIA",
+    "DCTPP1",
+    "PRELID1",
+    "HNRNPA3",
+    "TOMM40",
+    "MRTO4",
+    "SRSF3",
+    "NDUFS5",
+    "HSPA8",
+    "MRPS34",
+    "HNRNPAB",
+    "NOL11",
+    "HNRNPDL",
+    "SRSF2",
+    "EEF1E1",
+    "SERBP1",
+    "MIF",
+    "DDX21",
+    "MRPL52",
+    "NOP16",
+    "NUDC",
+    "EIF4G2",
+    "PRDX4",
+    "NDUFA5",
+    "GNL3",
+    "COX7A2",
+    "CMTM6",
+    "PSMA7",
+    "RIF1",
+    "PDCD5",
+    "DYNLL1",
+    "DNAJA1",
+    "LYAR",
+    "HSP90AB1",
+    "PPP1R14B",
+    "EIF4A1"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": -0.0196,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.1575,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": -0.0597,
+     "named": "up"
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0753,
+     "named": "up"
+    },
+    "EPB42": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.5464,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.0765,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": -0.0513,
+     "named": ""
+    },
+    "HBG2": {
+     "lfc": -0.0456,
+     "named": ""
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.0963,
+     "named": "down"
+    },
+    "HSPD1": {
+     "lfc": -0.2828,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": -0.0031,
+     "named": "up"
+    },
+    "IFIT2": {
+     "lfc": -0.0024,
+     "named": "up"
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": 0.0109,
+     "named": "up"
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.27,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.5058,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.2078,
+     "named": "up"
+    },
+    "RHAG": {
+     "lfc": 0.055,
+     "named": "up"
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.0144,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": -0.0239,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": -0.0263,
+     "named": "up"
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": 0.0138,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": 0.0136,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.3805,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.2269,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.0165,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.579,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": 0.021,
+     "named": "up"
+    },
+    "RSAD2": {
+     "lfc": 0.0963,
+     "named": "up"
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0002,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": -0.0089,
+     "named": "up"
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.1378,
+     "named": "down"
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 9132,
+   "n_up": 2237,
+   "n_down": 2259,
+   "n_unique": 3381,
+   "n_repeated": 1115,
+   "both_up_and_down": 53,
+   "top_up": [
+    "DDIT4",
+    "MDK",
+    "FAM178B",
+    "SLC7A5",
+    "PHGDH",
+    "WARS1",
+    "TRIB3",
+    "PRSS57",
+    "EIF4EBP1",
+    "PSAT1",
+    "SHMT2",
+    "RPL10",
+    "FAM89A",
+    "ESAM",
+    "RACK1",
+    "RPL28",
+    "CCPG1",
+    "MTHFD2",
+    "RPL12",
+    "RPL7",
+    "RPL3",
+    "PSPH",
+    "RPL26",
+    "RPS3",
+    "EEF1A1",
+    "RPS4X",
+    "RPS14",
+    "RPS8",
+    "RPL10A",
+    "MEF2B",
+    "RPL37A",
+    "RPS27",
+    "RPL34",
+    "RPL9",
+    "ATF5",
+    "GARS1",
+    "TPT1",
+    "RPLP0",
+    "PPDPF",
+    "CTH",
+    "RPL5",
+    "NOP53",
+    "DDIT3",
+    "ASS1",
+    "RPLP1",
+    "RPL15",
+    "RPL32",
+    "PIM1",
+    "RPL18",
+    "RPS11",
+    "RPL13A",
+    "RPL4",
+    "SLC6A9",
+    "RPL19",
+    "RPS23",
+    "RPL27A",
+    "ANAPC16",
+    "IGFBP2",
+    "EDF1",
+    "SARS1",
+    "RPL18A",
+    "RPS19",
+    "MAP1B",
+    "CEBPB",
+    "JDP2",
+    "RPL6",
+    "INHBE",
+    "ATF4",
+    "AKNA",
+    "RPL13",
+    "TF",
+    "ATP2A3",
+    "GDF15",
+    "TCEA1",
+    "RPL11",
+    "RPS12",
+    "XBP1",
+    "RPS5",
+    "SLC7A11",
+    "RPS16",
+    "RPS6",
+    "RSL24D1",
+    "LST1",
+    "ALDH2",
+    "SH3BGRL3",
+    "LCP2",
+    "RAB27A",
+    "RGS16",
+    "ADM2",
+    "ALDH1L2",
+    "BEX2",
+    "COLGALT2",
+    "EIF3L",
+    "TMEM154",
+    "EIF1",
+    "RNF41",
+    "FYN",
+    "SLC3A2",
+    "CSF3R",
+    "HAX1"
+   ],
+   "top_down": [
+    "MYL4",
+    "ANXA2",
+    "MT-ND6",
+    "VIM",
+    "CAPRIN1",
+    "FAM178B",
+    "COA7",
+    "WDR4",
+    "COA3",
+    "EIF4G2",
+    "NCL",
+    "DDX3X",
+    "H1-2",
+    "APOE",
+    "SF3B1",
+    "MDN1",
+    "CYP51A1",
+    "MT-ND4L",
+    "EIF4G1",
+    "HBZ",
+    "PRKAR2B",
+    "HNRNPA2B1",
+    "HNRNPC",
+    "SNRPG",
+    "MRPS34",
+    "NOLC1",
+    "FAM184A",
+    "HNRNPM",
+    "RPS26",
+    "TBRG4",
+    "SNRPD1",
+    "MRPL36",
+    "HNRNPDL",
+    "UQCRFS1",
+    "CYCS",
+    "PRDX1",
+    "CKB",
+    "PA2G4",
+    "PSMB5",
+    "LETM1",
+    "ATP5PF",
+    "H3-3B",
+    "ATP5MC3",
+    "PTMA",
+    "EEF1E1",
+    "TFRC",
+    "PTGES3",
+    "HSPH1",
+    "TMEM70",
+    "YBX1",
+    "HSPE1",
+    "SRSF2",
+    "PRELID1",
+    "HSPD1",
+    "TCP1",
+    "RANBP1",
+    "PRKDC",
+    "SRSF7",
+    "TIMM13",
+    "HINT1",
+    "CENPX",
+    "MRPL14",
+    "PGK1",
+    "TMA7",
+    "TPI1",
+    "PAICS",
+    "CALR",
+    "NOP56",
+    "MRPL41",
+    "FKBP4",
+    "C1QBP",
+    "EXOSC9",
+    "NEFH",
+    "CCT3",
+    "BOLA3",
+    "ENO1",
+    "TOMM40",
+    "GSTP1",
+    "HEMGN",
+    "NME1",
+    "MT-ND2",
+    "ACAT2",
+    "VDAC1",
+    "ATP5MF",
+    "PHB1",
+    "MT-ND4",
+    "TRMT10C",
+    "HSP90AA1",
+    "MT-ATP6",
+    "STIP1",
+    "CLTC",
+    "HSPA1A",
+    "MIF",
+    "NDUFS5",
+    "PSMA5",
+    "TXNL4A",
+    "CBX3",
+    "TOMM5",
+    "HDGF",
+    "PSMA7"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.3609,
+     "named": "up"
+    },
+    "APOC1": {
+     "lfc": -0.069,
+     "named": ""
+    },
+    "APOE": {
+     "lfc": -0.9969,
+     "named": "updown"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": -0.1665,
+     "named": "up"
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": 0.0116,
+     "named": "up"
+    },
+    "CHIT1": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "CTSD": {
+     "lfc": -0.0174,
+     "named": "up"
+    },
+    "CUBN": {
+     "lfc": 0.0338,
+     "named": "up"
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.7041,
+     "named": "updown"
+    },
+    "DDIT4": {
+     "lfc": 0.6881,
+     "named": "up"
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": 0.056,
+     "named": "down"
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.0026,
+     "named": ""
+    },
+    "HBA2": {
+     "lfc": -0.0389,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0478,
+     "named": "up"
+    },
+    "HBG1": {
+     "lfc": -0.5384,
+     "named": "down"
+    },
+    "HBG2": {
+     "lfc": -0.0057,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": -0.6988,
+     "named": "down"
+    },
+    "HSPA9": {
+     "lfc": -0.0394,
+     "named": "down"
+    },
+    "HSPD1": {
+     "lfc": -0.6205,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "IFIT1": {
+     "lfc": 0.028,
+     "named": "up"
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": -0.1845,
+     "named": "up"
+    },
+    "KCNN4": {
+     "lfc": -0.0026,
+     "named": "up"
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": 0.0885,
+     "named": "down"
+    },
+    "NCL": {
+     "lfc": -0.752,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.8178,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.2273,
+     "named": "up"
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.4016,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.5008,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": 0.3161,
+     "named": "up"
+    },
+    "RPL27": {
+     "lfc": -0.4176,
+     "named": "down"
+    },
+    "RPL31": {
+     "lfc": 0.0472,
+     "named": "up"
+    },
+    "RPL35A": {
+     "lfc": 0.0152,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": 0.5077,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.5633,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": 0.2346,
+     "named": "up"
+    },
+    "RPS19": {
+     "lfc": 0.4535,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.3549,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.512,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": 0.6753,
+     "named": "down"
+    },
+    "RPS7": {
+     "lfc": 0.3637,
+     "named": "up"
+    },
+    "RSAD2": {
+     "lfc": 0.1311,
+     "named": "up"
+    },
+    "SAMSN1": {
+     "lfc": 0.2216,
+     "named": "up"
+    },
+    "SBDS": {
+     "lfc": -0.3753,
+     "named": "down"
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0914,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.4195,
+     "named": "up"
+    },
+    "TFRC": {
+     "lfc": -0.9752,
+     "named": "down"
+    },
+    "TPI1": {
+     "lfc": -0.8539,
+     "named": "down"
+    },
+    "UMPS": {
+     "lfc": 0.6065,
+     "named": "down"
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 3376,
+   "n_up": 1276,
+   "n_down": 388,
+   "n_unique": 1524,
+   "n_repeated": 140,
+   "both_up_and_down": 4,
+   "top_up": [
+    "FAM178B",
+    "PRSS57",
+    "FADS1",
+    "BLVRB",
+    "NPL",
+    "SLC25A37",
+    "UROD",
+    "MMAB",
+    "HBZ",
+    "NME4",
+    "MYL4",
+    "GBGT1",
+    "NENF",
+    "HBG2",
+    "TUBA1A",
+    "H1-2",
+    "SLC7A8",
+    "GYPB",
+    "KLF1",
+    "TMEM9",
+    "BBLN",
+    "APOC1",
+    "ICAM4",
+    "CD7",
+    "WNK4",
+    "HBA1",
+    "MDK",
+    "RPLP1",
+    "RPS12",
+    "PRDX5",
+    "MT-ND3",
+    "RPS3",
+    "TRAPPC6A",
+    "PPIC",
+    "TMEM54",
+    "TNNI3",
+    "RPL23A",
+    "GMPR",
+    "RPLP0",
+    "S100A1",
+    "HBA2",
+    "RPL12",
+    "TNNT1",
+    "FAM210B",
+    "ADD2",
+    "C11ORF21",
+    "PLIN5",
+    "RPL28",
+    "C17ORF99",
+    "RPS27",
+    "TKFC",
+    "FTH1",
+    "CSTB",
+    "PTMS",
+    "SIPA1",
+    "GAS6",
+    "ATP6V1F",
+    "FAXDC2",
+    "CSF3R",
+    "PPDPF",
+    "CTSE",
+    "RPL34",
+    "MT-CYB",
+    "ADD2",
+    "HBG1",
+    "POLD4",
+    "ALAS2",
+    "SH3BGRL3",
+    "EBI3",
+    "DYSF",
+    "RPS28",
+    "FAM83A",
+    "AVP",
+    "RHCE",
+    "GALNT5",
+    "GFI1B",
+    "AHNAK",
+    "CRYAB",
+    "RPL3",
+    "EEF1A1",
+    "TNFRSF1B",
+    "BSDC1",
+    "CRYM",
+    "AQP3",
+    "RSAD2",
+    "RELB",
+    "COL2A1",
+    "APOE",
+    "TCEAL8",
+    "TNS1",
+    "NLRC5",
+    "PVALB",
+    "PRPH",
+    "PEAR1",
+    "TGM2",
+    "YPEL4",
+    "AHSP",
+    "COMMD6",
+    "SLC4A1",
+    "CRAT"
+   ],
+   "top_down": [
+    "STARD7",
+    "ACTL6A",
+    "HBG2",
+    "IPO5",
+    "CCT5",
+    "DDX3X",
+    "TKT",
+    "HNRNPDL",
+    "SF3B1",
+    "HNRNPA2B1",
+    "PRDX1",
+    "PTGES3",
+    "HNRNPC",
+    "NCL",
+    "VDAC1",
+    "HNRNPU",
+    "SET",
+    "SRSF3",
+    "ENO1",
+    "PABPC1",
+    "DDX21",
+    "KPNB1",
+    "HNRNPA3",
+    "NPM1",
+    "FKBP4",
+    "EIF4A1",
+    "BZW1",
+    "RAN",
+    "HSPD1",
+    "IARS1",
+    "YBX1",
+    "RPS26",
+    "SRSF7",
+    "HNRNPA1",
+    "EIF4G2",
+    "HMGB1",
+    "HNRNPK",
+    "ANP32B",
+    "NASP",
+    "CACYBP",
+    "HSP90AB1",
+    "H2AZ1",
+    "LMNB1",
+    "HSPH1",
+    "HNRNPM",
+    "TOMM20",
+    "H3-3B",
+    "HNRNPD",
+    "RANBP1",
+    "PTMA",
+    "STIP1",
+    "PA2G4",
+    "HSP90AA1",
+    "TOMM40",
+    "PKM",
+    "HSPA4",
+    "TCP1",
+    "TIMM13",
+    "HNRNPA2B1",
+    "SYNCRIP",
+    "NDUFAB1",
+    "NOL11",
+    "PSMD12",
+    "PRKDC",
+    "CCT4",
+    "SERBP1",
+    "YRDC",
+    "NET1",
+    "FAM184A",
+    "PRDX6",
+    "PSMA6",
+    "XRCC5",
+    "EPRS1",
+    "CYCS",
+    "PARP1",
+    "ATP5MC3",
+    "MRPS34",
+    "PPIP5K2",
+    "DCTPP1",
+    "SRSF2",
+    "MRPL36",
+    "PGK1",
+    "MRPL52",
+    "FUS",
+    "EIF4G1",
+    "C1QBP",
+    "SNRPD1",
+    "LDHB",
+    "PSMB1",
+    "SNRPG",
+    "ACAT2",
+    "ATP5F1D",
+    "CCT6A",
+    "PAICS",
+    "HSPE1",
+    "NPEPPS",
+    "ATP5PF",
+    "PSMB5",
+    "UQCRFS1",
+    "C17ORF58"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.4832,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.4678,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": -0.425,
+     "named": "up"
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.5382,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.502,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0168,
+     "named": "up"
+    },
+    "HBD": {
+     "lfc": -0.054,
+     "named": "up"
+    },
+    "HBG1": {
+     "lfc": 0.3618,
+     "named": "up"
+    },
+    "HBG2": {
+     "lfc": -0.7933,
+     "named": "updown"
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.1764,
+     "named": "down"
+    },
+    "HSPD1": {
+     "lfc": -0.2531,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0279,
+     "named": "up"
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": 0.5579,
+     "named": "up"
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.2339,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.6527,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.2247,
+     "named": "up"
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": -0.0363,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "RPL17": {
+     "lfc": -0.0681,
+     "named": ""
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": 0.011,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": 0.3417,
+     "named": "down"
+    },
+    "RPL9": {
+     "lfc": -0.008,
+     "named": ""
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.101,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": -0.0325,
+     "named": ""
+    },
+    "RPS26": {
+     "lfc": -0.5308,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": 0.0118,
+     "named": "up"
+    },
+    "RSAD2": {
+     "lfc": 0.3944,
+     "named": "up"
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0748,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": 0.1078,
+     "named": "down"
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": false,
+   "new_tokens": 11795,
+   "n_up": 2867,
+   "n_down": 2242,
+   "n_unique": 3828,
+   "n_repeated": 1281,
+   "both_up_and_down": 79,
+   "top_up": [
+    "DDIT4",
+    "PRSS57",
+    "TRIB3",
+    "PHGDH",
+    "ATF5",
+    "CEBPB",
+    "PSAT1",
+    "FAM89A",
+    "GARS1",
+    "ATF4",
+    "WARS1",
+    "RPL12",
+    "EIF4EBP1",
+    "BHLHE40",
+    "MEF2B",
+    "SARS1",
+    "SLC3A2",
+    "MTHFD2",
+    "RPL28",
+    "RPL3",
+    "RPS11",
+    "YARS1",
+    "RSL24D1",
+    "RPL26",
+    "EEF1A1",
+    "STC2",
+    "RPS4X",
+    "CCPG1",
+    "RGS16",
+    "RPS3",
+    "RPL10",
+    "MAP1B",
+    "PPDPF",
+    "RACK1",
+    "RPS14",
+    "PSPH",
+    "RPL19",
+    "RPL18A",
+    "RPL10A",
+    "RPL13A",
+    "LCP2",
+    "SHMT2",
+    "EIF1",
+    "RPS8",
+    "SLC7A11",
+    "TPT1",
+    "RPL18",
+    "RPS27",
+    "EDF1",
+    "RPL34",
+    "GDF15",
+    "RPL4",
+    "PIM1",
+    "ANAPC16",
+    "INHBE",
+    "ASS1",
+    "RPS23",
+    "RPL7",
+    "IGFBP2",
+    "RPL5",
+    "TCEA1",
+    "RPL15",
+    "NOP53",
+    "RPL27A",
+    "DDIT3",
+    "RPL9",
+    "RPL6",
+    "XBP1",
+    "RPL32",
+    "HERPUD1",
+    "EIF3L",
+    "RPS24",
+    "RPS6",
+    "RPL13",
+    "RPLP2",
+    "RPS5",
+    "CTH",
+    "ADM2",
+    "ALDH1L2",
+    "AKNA",
+    "RPL11",
+    "LMO4",
+    "RPS16",
+    "TF",
+    "TMEM154",
+    "COMMD7",
+    "BEX2",
+    "ALDH2",
+    "NIBAN1",
+    "RPL37A",
+    "RPS12",
+    "LST1",
+    "RPLP0",
+    "RPS19",
+    "RPS15A",
+    "RPLP1",
+    "SLC6A9",
+    "S100P",
+    "ANXA3",
+    "HRK"
+   ],
+   "top_down": [
+    "MT-ND6",
+    "STMN1",
+    "H1-2",
+    "MYL4",
+    "FAM178B",
+    "MT-ND4L",
+    "NCL",
+    "PRKAR2B",
+    "HSP90B1",
+    "FAM184A",
+    "CYP51A1",
+    "HSPA1A",
+    "APOE",
+    "EIF4G1",
+    "HK1",
+    "CKB",
+    "MT-ND5",
+    "NOLC1",
+    "HNRNPA2B1",
+    "TFRC",
+    "EIF4G2",
+    "POP7",
+    "MT-ND2",
+    "TOMM5",
+    "PTMA",
+    "RPS26",
+    "SF3B1",
+    "SRSF2",
+    "H2BC11",
+    "DDX3X",
+    "SNRPG",
+    "MRPS34",
+    "HSPH1",
+    "MRPL14",
+    "TBRG4",
+    "CALR",
+    "CYCS",
+    "NEFH",
+    "HSPE1",
+    "UQCRFS1",
+    "HSP90AA1",
+    "SYNCRIP",
+    "ATP5PF",
+    "FKBP4",
+    "MT-ND1",
+    "PA2G4",
+    "MRPL36",
+    "HNRNPM",
+    "TCP1",
+    "ATP5MC3",
+    "PRDX1",
+    "TRMT10C",
+    "RANBP1",
+    "SNRPD1",
+    "PTGES3",
+    "ECI2",
+    "BOLA3",
+    "ATP5MC1",
+    "YBX1",
+    "MT-ND3",
+    "HSPA8",
+    "HNRNPC",
+    "TMA7",
+    "PSMB5",
+    "PGK1",
+    "LMO2",
+    "ATP1B3",
+    "ATP5MF",
+    "OAZ1",
+    "TXNL4A",
+    "VDAC1",
+    "PHB1",
+    "H2AZ1",
+    "HSPD1",
+    "PAICS",
+    "SPTSSA",
+    "NDUFS5",
+    "MT-ND4",
+    "PRELID1",
+    "TPI1",
+    "MIF",
+    "ENO1",
+    "HMGN2",
+    "GSTP1",
+    "TOMM6",
+    "MARCKSL1",
+    "HDGF",
+    "PEBP1",
+    "HMGB1",
+    "NDUFS6",
+    "GTF2A2",
+    "LETM1",
+    "CAPRIN1",
+    "ATP5F1E",
+    "DDX1",
+    "PRKDC",
+    "GMNN",
+    "CCT7",
+    "TOMM40",
+    "HINT1"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": -0.069,
+     "named": ""
+    },
+    "APOE": {
+     "lfc": -0.9597,
+     "named": "down"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "CAT": {
+     "lfc": 0.1888,
+     "named": "down"
+    },
+    "CD44": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "CD47": {
+     "lfc": 0.0337,
+     "named": "up"
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.0318,
+     "named": "up"
+    },
+    "CUBN": {
+     "lfc": 0.0363,
+     "named": "up"
+    },
+    "CYBB": {
+     "lfc": 0.0673,
+     "named": "up"
+    },
+    "CYP51A1": {
+     "lfc": -0.6981,
+     "named": "down"
+    },
+    "DDIT4": {
+     "lfc": 0.134,
+     "named": "up"
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0018,
+     "named": "up"
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0258,
+     "named": "down"
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.0588,
+     "named": "down"
+    },
+    "GPI": {
+     "lfc": -0.1315,
+     "named": "down"
+    },
+    "GPNMB": {
+     "lfc": 0.6422,
+     "named": "down"
+    },
+    "HBA1": {
+     "lfc": -0.3063,
+     "named": "updown"
+    },
+    "HBA2": {
+     "lfc": 0.0489,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.1458,
+     "named": "up"
+    },
+    "HBG1": {
+     "lfc": -0.0949,
+     "named": "down"
+    },
+    "HBG2": {
+     "lfc": -0.5552,
+     "named": "down"
+    },
+    "HK1": {
+     "lfc": -0.9305,
+     "named": "down"
+    },
+    "HSPA9": {
+     "lfc": -0.0807,
+     "named": ""
+    },
+    "HSPD1": {
+     "lfc": -0.6298,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": -0.0022,
+     "named": "up"
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": -0.0026,
+     "named": "up"
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.0877,
+     "named": "down"
+    },
+    "NCL": {
+     "lfc": -0.7128,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.7058,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": 0.0363,
+     "named": "down"
+    },
+    "PSAP": {
+     "lfc": 0.2018,
+     "named": "up"
+    },
+    "RHAG": {
+     "lfc": -0.1943,
+     "named": "down"
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.4037,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.4249,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": 0.1017,
+     "named": "up"
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": 0.013,
+     "named": "updown"
+    },
+    "RPL5": {
+     "lfc": 0.4162,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.4374,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.399,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.405,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.2852,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": 0.3227,
+     "named": "up"
+    },
+    "RSAD2": {
+     "lfc": 0.0267,
+     "named": ""
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0992,
+     "named": "down"
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.1864,
+     "named": "updown"
+    },
+    "SLC4A1": {
+     "lfc": 0.0088,
+     "named": ""
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.3789,
+     "named": "up"
+    },
+    "TFRC": {
+     "lfc": -1.0591,
+     "named": "down"
+    },
+    "TPI1": {
+     "lfc": -0.7683,
+     "named": "down"
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 750,
+   "n_up": 291,
+   "n_down": 83,
+   "n_unique": 371,
+   "n_repeated": 3,
+   "both_up_and_down": 0,
+   "top_up": [
+    "FAM178B",
+    "RPL12",
+    "BLVRB",
+    "HBZ",
+    "SLC25A37",
+    "AHNAK",
+    "HBA1",
+    "RPS27",
+    "RPL28",
+    "RPL10",
+    "MYL4",
+    "EEF1A1",
+    "RPS3",
+    "HBG2",
+    "RPL13A",
+    "NENF",
+    "FADS1",
+    "ALAS2",
+    "RPL3",
+    "HMGCS1",
+    "SLC7A8",
+    "RPS11",
+    "RPS12",
+    "RPL10A",
+    "RPLP0",
+    "UROS",
+    "RPL29",
+    "FAM210B",
+    "RPL4",
+    "FAM83A",
+    "APOC1",
+    "PRG2",
+    "RPL34",
+    "GYPB",
+    "RPS28",
+    "RPLP1",
+    "POLD4",
+    "C17ORF99",
+    "EBI3",
+    "TRAPPC6A",
+    "H1-2",
+    "ADD2",
+    "AHSP",
+    "HBG1",
+    "RPL26",
+    "RPS27A",
+    "WNK4",
+    "RPS5",
+    "PRDX2",
+    "FAXDC2",
+    "RPS23",
+    "PRDX5",
+    "NPL",
+    "RPL13",
+    "RPS19",
+    "RPL39",
+    "RPL36A",
+    "INSIG1",
+    "FTH1",
+    "SLC4A1",
+    "RPL5",
+    "RPL18",
+    "BBLN",
+    "RPL27A",
+    "CRYM",
+    "MOGAT1",
+    "RPS4X",
+    "SOD3",
+    "ADD2",
+    "RPS8",
+    "SLC6A19",
+    "RPL11",
+    "TMEM273",
+    "RHCE",
+    "RPS15A",
+    "SIPA1",
+    "IGDCC3",
+    "ST3GAL4",
+    "RPL37A",
+    "RNF168",
+    "UNC5A",
+    "TPT1",
+    "CD244",
+    "AKR1C1",
+    "TAFA2",
+    "GYPE",
+    "ACE",
+    "RPL21",
+    "AVP",
+    "TUBA1A",
+    "CHST15",
+    "SGIP1",
+    "NME5",
+    "TMPRSS11B",
+    "ADAMTS7",
+    "CFAP99",
+    "SAMD14",
+    "DMKN",
+    "KLRK1",
+    "SYNPO2L"
+   ],
+   "top_down": [
+    "STARD7",
+    "GP1BB",
+    "NOLC1",
+    "H2AZ1",
+    "STMN1",
+    "HMGB1",
+    "HNRNPA2B1",
+    "PTMA",
+    "FUS",
+    "RANBP1",
+    "IPO5",
+    "HSP90AA1",
+    "PTGES3",
+    "HNRNPD",
+    "H3-3B",
+    "ENO1",
+    "PRDX1",
+    "NDUFAB1",
+    "HNRNPC",
+    "PRKDC",
+    "RPS26",
+    "CCT5",
+    "HMGN2",
+    "NCL",
+    "SET",
+    "ATP5MC3",
+    "NASP",
+    "EIF4G1",
+    "HNRNPAB",
+    "HSPE1",
+    "CYCS",
+    "ATP5PF",
+    "RAN",
+    "HNRNPM",
+    "PA2G4",
+    "TIMM13",
+    "SNRPD1",
+    "YBX1",
+    "HSPD1",
+    "CACYBP",
+    "SNRPG",
+    "TUBA1B",
+    "EBNA1BP2",
+    "BHLHE40",
+    "TOMM20",
+    "ANP32B",
+    "VDAC1",
+    "TOMM40",
+    "PPP1R14B",
+    "MRPL36",
+    "HNRNPA3",
+    "MRTO4",
+    "ODC1",
+    "HSPH1",
+    "NPM1",
+    "TXNL4A",
+    "ACTB",
+    "HNRNPA1",
+    "SRSF7",
+    "BZW1",
+    "MIF",
+    "APRT",
+    "RBM8A",
+    "ACAT2",
+    "TOMM5",
+    "NDUFS6",
+    "TCP1",
+    "DCTPP1",
+    "PSMB5",
+    "STIP1",
+    "NME1",
+    "HSPA8",
+    "DKC1",
+    "C1QBP",
+    "GADD45GIP1",
+    "UBE2V2",
+    "SFPQ",
+    "PSMA6",
+    "HNRNPDL",
+    "MARCKSL1",
+    "SERBP1",
+    "UQCRFS1",
+    "SRSF2"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.041,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.1553,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.29,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": 0.0461,
+     "named": "up"
+    },
+    "HBG2": {
+     "lfc": 0.0904,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.0807,
+     "named": ""
+    },
+    "HSPD1": {
+     "lfc": -0.2182,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.2142,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.1714,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.1768,
+     "named": ""
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.0226,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "RPL17": {
+     "lfc": -0.0681,
+     "named": ""
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": -0.031,
+     "named": ""
+    },
+    "RPL5": {
+     "lfc": 0.0253,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": -0.008,
+     "named": ""
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.0419,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": -0.0103,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.1323,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": -0.0239,
+     "named": ""
+    },
+    "RSAD2": {
+     "lfc": 0.0267,
+     "named": ""
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0002,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.1048,
+     "named": ""
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 818,
+   "n_up": 307,
+   "n_down": 97,
+   "n_unique": 400,
+   "n_repeated": 4,
+   "both_up_and_down": 0,
+   "top_up": [
+    "DDIT4",
+    "PRSS57",
+    "TSC22D1",
+    "RPL12",
+    "RPS4X",
+    "RPL28",
+    "RPL10",
+    "HBA1",
+    "RPS11",
+    "RPS3",
+    "RPL3",
+    "RPS27",
+    "RPL26",
+    "EEF1A1",
+    "RPL13A",
+    "RPL10A",
+    "EEF2",
+    "WNK4",
+    "CELF2",
+    "ATP6V0A1",
+    "AHNAK",
+    "RPL27A",
+    "RPL13",
+    "RPL11",
+    "ALKBH7",
+    "RPL29",
+    "RPL9",
+    "RPL36A",
+    "RPS5",
+    "RPL7",
+    "RPS19",
+    "CIITA",
+    "RPL15",
+    "GAB3",
+    "RPL19",
+    "RPS15A",
+    "RPL4",
+    "GYPB",
+    "RPLP1",
+    "NOP53",
+    "RPS14",
+    "RPL34",
+    "RPS8",
+    "RPLP0",
+    "RPL18A",
+    "RPL5",
+    "RPL32",
+    "ZNF587",
+    "TAFA2",
+    "RACK1",
+    "APOC1",
+    "DNAI1",
+    "FOXF1",
+    "DNAAF6",
+    "MAGEA10",
+    "FER1L6",
+    "MAPK10",
+    "PTGDR2",
+    "DAPP1",
+    "PYCARD",
+    "ITGA2",
+    "RPS28",
+    "PTMS",
+    "RPS24",
+    "RPS12",
+    "LGALS3BP",
+    "PKDCC",
+    "AVP",
+    "SMOX",
+    "IGDCC3",
+    "RPL8",
+    "RAB20",
+    "TNNI3",
+    "RNF168",
+    "RPL37A",
+    "TPT1",
+    "ASIC1",
+    "TNFAIP8",
+    "RPL35A",
+    "RPL21",
+    "SLC4A10",
+    "STX19",
+    "EHF",
+    "TMEM220",
+    "CYP1A1",
+    "PIGR",
+    "GRP",
+    "NRIP2",
+    "PGAM2",
+    "GRAP",
+    "ZNF541",
+    "MATN3",
+    "CDO1",
+    "NME5",
+    "CDK14",
+    "PLD4",
+    "FAM83F",
+    "UPK3A",
+    "ANKRD24",
+    "SIGLEC7"
+   ],
+   "top_down": [
+    "GMNN",
+    "POP7",
+    "NOLC1",
+    "H2AZ1",
+    "STMN1",
+    "HMGN2",
+    "HMGB1",
+    "CYCS",
+    "PTMA",
+    "SUPT16H",
+    "HSPE1",
+    "SNRPG",
+    "NCL",
+    "HSP90AA1",
+    "SNRPD1",
+    "HNRNPA2B1",
+    "CACYBP",
+    "RANBP1",
+    "TUBA1B",
+    "RPS26",
+    "HNRNPAB",
+    "HSPD1",
+    "PRDX1",
+    "CCT5",
+    "ENO1",
+    "YBX1",
+    "PRELID1",
+    "H3-3B",
+    "PA2G4",
+    "PTGES3",
+    "RAN",
+    "ATP5MF",
+    "ATP5MC3",
+    "CKB",
+    "SET",
+    "EIF4G1",
+    "NDUFAB1",
+    "MRPL36",
+    "MCM4",
+    "NASP",
+    "GTF2A2",
+    "NDUFS6",
+    "ATP5PF",
+    "TMA7",
+    "HNRNPC",
+    "MIF",
+    "ODC1",
+    "TOMM5",
+    "XRCC5",
+    "ACAT2",
+    "HMGN1",
+    "DTYMK",
+    "AK2",
+    "SSBP1",
+    "ATP5MC1",
+    "HSPH1",
+    "PRKDC",
+    "RBM8A",
+    "HNRNPM",
+    "TXNL4A",
+    "FUS",
+    "BIRC5",
+    "DCTPP1",
+    "MRPS34",
+    "TCP1",
+    "CENPX",
+    "SNRNP25",
+    "STIP1",
+    "NDUFS5",
+    "LSM3",
+    "SNRPE",
+    "ANP32B",
+    "PRDX3",
+    "SFPQ",
+    "TOMM40",
+    "SRSF7",
+    "PPIA",
+    "MYL4",
+    "NME1",
+    "THAP7",
+    "YRDC",
+    "FABP5",
+    "PSMB2",
+    "HSPA8",
+    "MRPL14",
+    "TIMM13",
+    "WWC2",
+    "SRSF9",
+    "LSM7",
+    "PPP1R14B",
+    "MARCKSL1",
+    "PSMB5",
+    "SERBP1",
+    "C1QBP",
+    "HINT1",
+    "HNRNPDL",
+    "SRSF2"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.0291,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": -0.0866,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.4818,
+     "named": "up"
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.3333,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": -0.0513,
+     "named": ""
+    },
+    "HBG2": {
+     "lfc": -0.0456,
+     "named": ""
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.0807,
+     "named": ""
+    },
+    "HSPD1": {
+     "lfc": -0.2517,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.3283,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.1856,
+     "named": ""
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.1768,
+     "named": ""
+    },
+    "RHAG": {
+     "lfc": -0.1637,
+     "named": "up"
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.0744,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.0624,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": -0.0681,
+     "named": ""
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.053,
+     "named": ""
+    },
+    "RPL35A": {
+     "lfc": 0.0357,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": 0.0503,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.0957,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.0729,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.0437,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.1809,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": -0.0239,
+     "named": ""
+    },
+    "RSAD2": {
+     "lfc": 0.0267,
+     "named": ""
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.1048,
+     "named": ""
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  },
+  {
+   "finished": true,
+   "new_tokens": 842,
+   "n_up": 293,
+   "n_down": 125,
+   "n_unique": 413,
+   "n_repeated": 5,
+   "both_up_and_down": 0,
+   "top_up": [
+    "PRSS57",
+    "FAM178B",
+    "SPN",
+    "RPL12",
+    "BLVRB",
+    "MDK",
+    "LPCAT3",
+    "BLVRA",
+    "MYL4",
+    "RPS12",
+    "RPL34",
+    "RPS11",
+    "RPL28",
+    "HBZ",
+    "HBA1",
+    "APOC1",
+    "RPL35A",
+    "RPL26",
+    "RPS3",
+    "RPL10A",
+    "RPS20",
+    "APOE",
+    "RPS4X",
+    "TMEM54",
+    "RPL32",
+    "RPS27",
+    "EEF1A1",
+    "RPL29",
+    "H2AC6",
+    "RPS24",
+    "RPS14",
+    "PPDPF",
+    "RPL37A",
+    "RPL7",
+    "RPL3",
+    "SLC7A8",
+    "RPLP0",
+    "RPL13A",
+    "RPL6",
+    "WNK4",
+    "RPL27A",
+    "ALAS2",
+    "RPL9",
+    "RPS19",
+    "RPS28",
+    "TNNI3",
+    "EEF1G",
+    "RPL23A",
+    "UROS",
+    "NENF",
+    "RPL13",
+    "RPLP1",
+    "RPL36A",
+    "CST3",
+    "RPL5",
+    "RPS5",
+    "RPL15",
+    "SLC25A37",
+    "RAB33A",
+    "PGA5",
+    "C17ORF99",
+    "FADS1",
+    "RPS7",
+    "TRAPPC6A",
+    "RPL37",
+    "WIPF3",
+    "RPSA",
+    "RPLP2",
+    "ADD2",
+    "AHSP",
+    "RPL18A",
+    "RPS23",
+    "RPS8",
+    "RPL21",
+    "RPL11",
+    "RPL19",
+    "SMIM1",
+    "HBG2",
+    "BST2",
+    "PTMS",
+    "RPL4",
+    "CD7",
+    "CIMAP1C",
+    "DUSP21",
+    "RPS13",
+    "CABCOCO1",
+    "ZNF541",
+    "ZNF431",
+    "LIPE",
+    "SLC45A3",
+    "CELF5",
+    "RPL8",
+    "NOX5",
+    "SLC25A45",
+    "HBA2",
+    "GSTP1",
+    "TPT1",
+    "RPS27A",
+    "IGDCC3",
+    "LRRC4B"
+   ],
+   "top_down": [
+    "H4C3",
+    "H1-5",
+    "H1-4",
+    "ACAT2",
+    "MT-ND5",
+    "IPO5",
+    "PCNA",
+    "SF3B1",
+    "RRM2",
+    "HSP90B1",
+    "CHCHD3",
+    "RIF1",
+    "DCTPP1",
+    "NCL",
+    "HNRNPDL",
+    "PRKDC",
+    "HNRNPU",
+    "HNRNPC",
+    "HNRNPA2B1",
+    "LRPPRC",
+    "MDN1",
+    "H2AZ1",
+    "MSH2",
+    "TMPO",
+    "HSPD1",
+    "ENO1",
+    "NET1",
+    "SRSF2",
+    "SRSF7",
+    "SET",
+    "DDX3X",
+    "PTMA",
+    "IPO5",
+    "HSPA5",
+    "DNMT1",
+    "MT-ND6",
+    "CCT5",
+    "AHCTF1",
+    "NASP",
+    "XRCC2",
+    "STIP1",
+    "VDAC1",
+    "MCM4",
+    "DTYMK",
+    "NOLC1",
+    "LMNB1",
+    "NOL11",
+    "DIAPH1",
+    "NUDC",
+    "EIF4G1",
+    "NPM1",
+    "TYMS",
+    "SUPT16H",
+    "CACYBP",
+    "CUL3",
+    "BAZ1B",
+    "H3-3B",
+    "XRCC5",
+    "EPRS1",
+    "KPNB1",
+    "ATAD2",
+    "HNRNPM",
+    "HMGB1",
+    "HSPA4",
+    "PARP1",
+    "EIF4G2",
+    "HNRNPA2B1",
+    "HMGB2",
+    "PPIP5K2",
+    "H2AC20",
+    "TOMM40",
+    "DYNC2I2",
+    "HNRNPD",
+    "CALR",
+    "PGK1",
+    "GNL2",
+    "SYNCRIP",
+    "HSPA8",
+    "HNRNPA3",
+    "FKBP4",
+    "HNRNPAB",
+    "ANP32B",
+    "SDHA",
+    "PTGES3",
+    "CCT6A",
+    "HSPH1",
+    "PKM",
+    "TCP1",
+    "DDX46",
+    "RAN",
+    "ATP5MC3",
+    "G3BP1",
+    "BZW1",
+    "FUS",
+    "RANBP1",
+    "YBX1",
+    "NOP56",
+    "USP1",
+    "PAICS",
+    "PA2G4"
+   ],
+   "watch": {
+    "ABCG5": {
+     "lfc": 0.0003,
+     "named": ""
+    },
+    "ANK1": {
+     "lfc": -0.0181,
+     "named": ""
+    },
+    "APOC1": {
+     "lfc": 0.1854,
+     "named": "up"
+    },
+    "APOE": {
+     "lfc": 0.2882,
+     "named": "up"
+    },
+    "BCL11A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "CAT": {
+     "lfc": 0.0054,
+     "named": ""
+    },
+    "CD44": {
+     "lfc": 0.0047,
+     "named": ""
+    },
+    "CD47": {
+     "lfc": -0.0104,
+     "named": ""
+    },
+    "CHIT1": {
+     "lfc": 0.0006,
+     "named": ""
+    },
+    "CTSD": {
+     "lfc": 0.042,
+     "named": ""
+    },
+    "CUBN": {
+     "lfc": 0.0045,
+     "named": ""
+    },
+    "CYBB": {
+     "lfc": 0.0062,
+     "named": ""
+    },
+    "CYP51A1": {
+     "lfc": -0.0637,
+     "named": ""
+    },
+    "DDIT4": {
+     "lfc": 0.0681,
+     "named": ""
+    },
+    "DHCR7": {
+     "lfc": -0.0389,
+     "named": ""
+    },
+    "DHFR": {
+     "lfc": -0.0077,
+     "named": ""
+    },
+    "EPB41": {
+     "lfc": 0.0438,
+     "named": ""
+    },
+    "EPB42": {
+     "lfc": 0.0009,
+     "named": ""
+    },
+    "FASN": {
+     "lfc": -0.1276,
+     "named": ""
+    },
+    "GATA1": {
+     "lfc": 0.0227,
+     "named": ""
+    },
+    "GCLC": {
+     "lfc": 0.0174,
+     "named": ""
+    },
+    "GLRX5": {
+     "lfc": -0.021,
+     "named": ""
+    },
+    "GPI": {
+     "lfc": -0.1002,
+     "named": ""
+    },
+    "GPNMB": {
+     "lfc": 0.0013,
+     "named": ""
+    },
+    "HBA1": {
+     "lfc": 0.3233,
+     "named": "up"
+    },
+    "HBA2": {
+     "lfc": 0.0373,
+     "named": "up"
+    },
+    "HBB": {
+     "lfc": 0.0002,
+     "named": ""
+    },
+    "HBD": {
+     "lfc": 0.0619,
+     "named": ""
+    },
+    "HBG1": {
+     "lfc": -0.0513,
+     "named": ""
+    },
+    "HBG2": {
+     "lfc": 0.0246,
+     "named": "up"
+    },
+    "HK1": {
+     "lfc": -0.1517,
+     "named": ""
+    },
+    "HSPA9": {
+     "lfc": -0.0807,
+     "named": ""
+    },
+    "HSPD1": {
+     "lfc": -0.305,
+     "named": "down"
+    },
+    "IFI44L": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "IFIT1": {
+     "lfc": 0.0027,
+     "named": ""
+    },
+    "IFIT2": {
+     "lfc": 0.0043,
+     "named": ""
+    },
+    "ISG15": {
+     "lfc": 0.0856,
+     "named": ""
+    },
+    "KCNN4": {
+     "lfc": 0.0051,
+     "named": ""
+    },
+    "KLF1": {
+     "lfc": -0.0342,
+     "named": ""
+    },
+    "LARS2": {
+     "lfc": -0.0221,
+     "named": ""
+    },
+    "LIPA": {
+     "lfc": 0.0015,
+     "named": ""
+    },
+    "MSMO1": {
+     "lfc": -0.0085,
+     "named": ""
+    },
+    "MX1": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "MYC": {
+     "lfc": -0.1382,
+     "named": ""
+    },
+    "NCL": {
+     "lfc": -0.3943,
+     "named": "down"
+    },
+    "NPM1": {
+     "lfc": -0.1998,
+     "named": "down"
+    },
+    "OAS2": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "PIEZO1": {
+     "lfc": -0.0274,
+     "named": ""
+    },
+    "PSAP": {
+     "lfc": 0.1768,
+     "named": ""
+    },
+    "RHAG": {
+     "lfc": 0.01,
+     "named": ""
+    },
+    "RPH3A": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "RPL11": {
+     "lfc": 0.042,
+     "named": "up"
+    },
+    "RPL15": {
+     "lfc": 0.0562,
+     "named": "up"
+    },
+    "RPL17": {
+     "lfc": -0.0681,
+     "named": ""
+    },
+    "RPL27": {
+     "lfc": -0.0449,
+     "named": ""
+    },
+    "RPL31": {
+     "lfc": -0.109,
+     "named": "up"
+    },
+    "RPL35A": {
+     "lfc": 0.1746,
+     "named": "up"
+    },
+    "RPL5": {
+     "lfc": 0.0509,
+     "named": "up"
+    },
+    "RPL9": {
+     "lfc": 0.0929,
+     "named": "up"
+    },
+    "RPS10": {
+     "lfc": -0.0496,
+     "named": ""
+    },
+    "RPS19": {
+     "lfc": 0.0791,
+     "named": "up"
+    },
+    "RPS24": {
+     "lfc": 0.0914,
+     "named": "up"
+    },
+    "RPS26": {
+     "lfc": -0.0154,
+     "named": "down"
+    },
+    "RPS29": {
+     "lfc": -0.0945,
+     "named": ""
+    },
+    "RPS7": {
+     "lfc": 0.0552,
+     "named": "up"
+    },
+    "RSAD2": {
+     "lfc": 0.0267,
+     "named": ""
+    },
+    "SAMSN1": {
+     "lfc": 0.1072,
+     "named": ""
+    },
+    "SBDS": {
+     "lfc": 0.0156,
+     "named": ""
+    },
+    "SEC23B": {
+     "lfc": 0.0257,
+     "named": ""
+    },
+    "SIRPA": {
+     "lfc": 0.0049,
+     "named": ""
+    },
+    "SLC19A2": {
+     "lfc": -0.0045,
+     "named": ""
+    },
+    "SLC25A38": {
+     "lfc": 0.0297,
+     "named": ""
+    },
+    "SLC27A2": {
+     "lfc": 0.033,
+     "named": ""
+    },
+    "SLC40A1": {
+     "lfc": -0.0476,
+     "named": ""
+    },
+    "SLC4A1": {
+     "lfc": 0.0,
+     "named": "up"
+    },
+    "SPTA1": {
+     "lfc": 0.0034,
+     "named": ""
+    },
+    "SPTB": {
+     "lfc": -0.0062,
+     "named": ""
+    },
+    "TF": {
+     "lfc": 0.0241,
+     "named": ""
+    },
+    "TFRC": {
+     "lfc": -0.1678,
+     "named": ""
+    },
+    "TPI1": {
+     "lfc": -0.1048,
+     "named": ""
+    },
+    "UMPS": {
+     "lfc": -0.04,
+     "named": ""
+    },
+    "VNN2": {
+     "lfc": 0.0007,
+     "named": ""
+    },
+    "WLS": {
+     "lfc": 0.0,
+     "named": ""
+    },
+    "ZBTB7A": {
+     "lfc": 0.0046,
+     "named": ""
+    }
+   }
+  }
+ ],
+ "prompt_edit": {
+  "knocked_down": "ABCG5",
+  "mode": null
+ }
+}

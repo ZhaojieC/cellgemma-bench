@@ -2,23 +2,39 @@
  "cut": 1000,
  "groups": {
   "K562 pseudobulk|shown": {
-   "questions": 7,
+   "questions": 23,
    "genes": [
     "EPB41",
+    "GLRX5",
+    "HBG1",
     "HBG2",
     "HK1",
     "HSPA9",
     "MYC",
+    "RPL11",
+    "RPL15",
+    "RPL17",
+    "RPL27",
+    "RPL31",
+    "RPL35A",
+    "RPL5",
+    "RPL9",
+    "RPS10",
     "RPS19",
+    "RPS24",
+    "RPS26",
+    "RPS29",
+    "RPS7",
+    "SBDS",
     "TPI1"
    ],
-   "draws": 112,
-   "complete": 59,
-   "target_down": 42,
-   "target_up": 9,
-   "questions_with_complete_draw": 7,
-   "questions_target_down_in_most": 5,
-   "questions_target_never_down": 2,
+   "draws": 368,
+   "complete": 198,
+   "target_down": 158,
+   "target_up": 18,
+   "questions_with_complete_draw": 22,
+   "questions_target_down_in_most": 17,
+   "questions_target_never_down": 3,
    "per_question_fraction_down": [
     0.917,
     0.0,
@@ -26,34 +42,65 @@
     0.0,
     1.0,
     1.0,
+    1.0,
+    0.167,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.125,
     1.0
    ]
   },
   "K562 pseudobulk|not shown": {
-   "questions": 14,
+   "questions": 30,
    "genes": [
+    "ABCG5",
     "ANK1",
     "BCL11A",
     "CD47",
+    "CUBN",
     "CYBB",
+    "DHFR",
+    "EPB42",
     "GATA1",
+    "GCLC",
+    "GPI",
+    "HBA1",
     "HBB",
+    "HBD",
     "KCNN4",
     "KLF1",
+    "LARS2",
     "LIPA",
     "PIEZO1",
+    "SEC23B",
     "SIRPA",
+    "SLC19A2",
+    "SLC25A38",
     "SLC40A1",
     "SLC4A1",
+    "SPTA1",
+    "SPTB",
+    "TF",
+    "UMPS",
     "ZBTB7A"
    ],
-   "draws": 224,
-   "complete": 123,
-   "target_down": 16,
-   "target_up": 13,
-   "questions_with_complete_draw": 14,
-   "questions_target_down_in_most": 2,
-   "questions_target_never_down": 8,
+   "draws": 480,
+   "complete": 283,
+   "target_down": 27,
+   "target_up": 26,
+   "questions_with_complete_draw": 30,
+   "questions_target_down_in_most": 3,
+   "questions_target_never_down": 20,
    "per_question_fraction_down": [
     0.0,
     0.429,
@@ -68,46 +115,59 @@
     0.0,
     0.0,
     0.0,
-    0.083
+    0.083,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.091,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.077,
+    0.0,
+    0.25
    ]
   },
   "K562 pseudobulk|test": {
-   "mann_whitney_per_question_fraction_down_p": 0.042546339088938546,
-   "fisher_pooled_draws_down_p": 7.459607553019515e-15,
-   "fisher_complete_draws_p": 0.7283518793119121
+   "mann_whitney_per_question_fraction_down_p": 2.035678861517904e-06,
+   "fisher_pooled_draws_down_p": 9.693951404640508e-59,
+   "fisher_complete_draws_p": 0.14222117860623112
   },
   "K562 cell 0|shown": {
-   "questions": 1,
-   "genes": [
-    "CD47"
-   ],
-   "draws": 16,
-   "complete": 15,
-   "target_down": 9,
-   "target_up": 6,
-   "questions_with_complete_draw": 1,
-   "questions_target_down_in_most": 1,
+   "questions": 0,
+   "genes": [],
+   "draws": 0,
+   "complete": 0,
+   "target_down": 0,
+   "target_up": 0,
+   "questions_with_complete_draw": 0,
+   "questions_target_down_in_most": 0,
    "questions_target_never_down": 0,
-   "per_question_fraction_down": [
-    0.6
-   ]
+   "per_question_fraction_down": []
   },
   "K562 cell 0|not shown": {
-   "questions": 6,
+   "questions": 7,
    "genes": [
     "BCL11A",
+    "CD47",
     "GATA1",
     "KLF1",
     "MYC",
     "SIRPA",
     "ZBTB7A"
    ],
-   "draws": 96,
-   "complete": 53,
-   "target_down": 15,
-   "target_up": 6,
-   "questions_with_complete_draw": 6,
-   "questions_target_down_in_most": 2,
+   "draws": 112,
+   "complete": 68,
+   "target_down": 24,
+   "target_up": 12,
+   "questions_with_complete_draw": 7,
+   "questions_target_down_in_most": 3,
    "questions_target_never_down": 3,
    "per_question_fraction_down": [
     0.929,
@@ -115,13 +175,9 @@
     1.0,
     0.125,
     0.0,
+    0.6,
     0.0
    ]
-  },
-  "K562 cell 0|test": {
-   "mann_whitney_per_question_fraction_down_p": 0.7952978836076402,
-   "fisher_pooled_draws_down_p": 0.03319252818220005,
-   "fisher_complete_draws_p": 0.004313179131759466
   }
  },
  "not_on_gene_list": {
@@ -166,15 +222,15 @@
  },
  "unfinished": {
   "K562 pseudobulk": {
-   "draws": 384,
-   "unfinished": 170,
-   "prompt_tokens_min": 4134,
+   "draws": 896,
+   "unfinished": 383,
+   "prompt_tokens_min": 4104,
    "prompt_tokens_max": 4914,
    "token_budget_min": 11470,
-   "token_budget_max": 12250,
-   "mean_listed": 5772.4,
-   "mean_distinct": 3765.6,
-   "mean_repeats": 2006.8
+   "token_budget_max": 12280,
+   "mean_listed": 5680.9,
+   "mean_distinct": 3697.5,
+   "mean_repeats": 1983.4
   },
   "liver macrophage": {
    "draws": 112,
@@ -190,202 +246,264 @@
  },
  "overlap_first_100": {
   "same|down": {
-   "pairs": 1368,
-   "mean": 0.4608,
-   "median": 0.5039
+   "pairs": 2901,
+   "mean": 0.5386,
+   "median": 0.552
   },
   "same|up": {
-   "pairs": 1368,
-   "mean": 0.2761,
-   "median": 0.2903
+   "pairs": 2901,
+   "mean": 0.3327,
+   "median": 0.3514
   },
   "different|down": {
-   "pairs": 21423,
-   "mean": 0.1978,
-   "median": 0.1736
+   "pairs": 128427,
+   "mean": 0.1628,
+   "median": 0.1193
   },
   "different|up": {
-   "pairs": 21423,
-   "mean": 0.0919,
-   "median": 0.0541
+   "pairs": 128427,
+   "mean": 0.0639,
+   "median": 0.0258
   },
-  "complete_draws": 214,
-  "knockdowns": 22
+  "complete_draws": 513,
+  "knockdowns": 53
  },
  "overlap_same_knockdown_by_group": {
   "shown": {
-   "questions_with_a_pair": 6,
+   "questions_with_a_pair": 21,
    "per_question_mean_down": {
     "EPB41": 0.4295,
+    "GLRX5": 0.5667,
+    "HBG1": 0.4918,
     "HBG2": 0.4384,
     "HK1": 0.3418,
     "MYC": 0.5301,
+    "RPL11": 0.577,
+    "RPL15": 0.5472,
+    "RPL17": 0.6176,
+    "RPL27": 0.7259,
+    "RPL31": 0.7475,
+    "RPL35A": 0.7205,
+    "RPL9": 0.6312,
+    "RPS10": 0.9236,
     "RPS19": 0.7433,
+    "RPS24": 0.6772,
+    "RPS26": 0.8493,
+    "RPS29": 0.8542,
+    "RPS7": 0.6777,
+    "SBDS": 0.6748,
     "TPI1": 0.5665
    },
    "per_question_mean_up": {
     "EPB41": 0.2358,
+    "GLRX5": 0.3087,
+    "HBG1": 0.3303,
     "HBG2": 0.3078,
     "HK1": 0.2102,
     "MYC": 0.3483,
+    "RPL11": 0.4037,
+    "RPL15": 0.3044,
+    "RPL17": 0.4272,
+    "RPL27": 0.564,
+    "RPL31": 0.5363,
+    "RPL35A": 0.4244,
+    "RPL9": 0.4939,
+    "RPS10": 0.5349,
     "RPS19": 0.5074,
+    "RPS24": 0.4846,
+    "RPS26": 0.4549,
+    "RPS29": 0.4545,
+    "RPS7": 0.36,
+    "SBDS": 0.555,
     "TPI1": 0.2393
    },
-   "mean_of_questions_down": 0.5083,
+   "mean_of_questions_down": 0.6348,
    "min_down": 0.3418,
-   "max_down": 0.7433,
-   "mean_of_questions_up": 0.3081,
+   "max_down": 0.9236,
+   "mean_of_questions_up": 0.4041,
    "min_up": 0.2102,
-   "max_up": 0.5074
+   "max_up": 0.564
   },
   "not shown": {
-   "questions_with_a_pair": 15,
+   "questions_with_a_pair": 31,
    "per_question_mean_down": {
+    "ABCG5": 0.4164,
     "ANK1": 0.2546,
     "BCL11A": 0.5594,
     "CD47": 0.319,
+    "CUBN": 0.3291,
     "CYBB": 0.4008,
+    "DHFR": 0.7063,
+    "EPB42": 0.2771,
     "GATA1": 0.4085,
     "GBA1": 0.4049,
+    "GCLC": 0.5043,
+    "GPI": 0.3398,
+    "HBA1": 0.4305,
     "HBB": 0.441,
+    "HBD": 0.2085,
     "KCNN4": 0.6576,
     "KLF1": 0.2762,
+    "LARS2": 0.6423,
     "LIPA": 0.4137,
     "PIEZO1": 0.5744,
+    "SEC23B": 0.4577,
     "SIRPA": 0.5785,
+    "SLC19A2": 0.4529,
+    "SLC25A38": 0.7479,
     "SLC40A1": 0.6468,
     "SLC4A1": 0.2914,
+    "SPTA1": 0.3476,
+    "SPTB": 0.2859,
+    "TF": 0.5906,
+    "UMPS": 0.4132,
     "ZBTB7A": 0.2505
    },
    "per_question_mean_up": {
+    "ABCG5": 0.2375,
     "ANK1": 0.1482,
     "BCL11A": 0.0893,
     "CD47": 0.1578,
+    "CUBN": 0.071,
     "CYBB": 0.1887,
+    "DHFR": 0.7127,
+    "EPB42": 0.1874,
     "GATA1": 0.4924,
     "GBA1": 0.304,
+    "GCLC": 0.3058,
+    "GPI": 0.1149,
+    "HBA1": 0.3777,
     "HBB": 0.4384,
+    "HBD": 0.2186,
     "KCNN4": 0.3395,
     "KLF1": 0.2685,
+    "LARS2": 0.6028,
     "LIPA": 0.1402,
     "PIEZO1": 0.1907,
+    "SEC23B": 0.1204,
     "SIRPA": 0.286,
+    "SLC19A2": 0.3048,
+    "SLC25A38": 0.5171,
     "SLC40A1": 0.3159,
     "SLC4A1": 0.227,
+    "SPTA1": 0.2379,
+    "SPTB": 0.1003,
+    "TF": 0.3786,
+    "UMPS": 0.155,
     "ZBTB7A": 0.1363
    },
-   "mean_of_questions_down": 0.4318,
-   "min_down": 0.2505,
-   "max_down": 0.6576,
-   "mean_of_questions_up": 0.2482,
-   "min_up": 0.0893,
-   "max_up": 0.4924
+   "mean_of_questions_down": 0.4396,
+   "min_down": 0.2085,
+   "max_down": 0.7479,
+   "mean_of_questions_up": 0.2699,
+   "min_up": 0.071,
+   "max_up": 0.7127
   },
-  "mann_whitney_p_down": 0.3022998673153472,
-  "mann_whitney_p_up": 0.20510835913312694
+  "mann_whitney_p_down": 0.00012215884216805798,
+  "mann_whitney_p_up": 0.0005603420078642546
  },
  "common_down": [
   {
+   "gene": "PTMA",
+   "draws": 398,
+   "knockdowns": 49
+  },
+  {
    "gene": "HSPD1",
-   "draws": 177,
-   "knockdowns": 21
+   "draws": 372,
+   "knockdowns": 47
   },
   {
    "gene": "NCL",
-   "draws": 173,
-   "knockdowns": 21
-  },
-  {
-   "gene": "NPM1",
-   "draws": 173,
-   "knockdowns": 20
-  },
-  {
-   "gene": "PTMA",
-   "draws": 172,
-   "knockdowns": 21
-  },
-  {
-   "gene": "RAN",
-   "draws": 165,
-   "knockdowns": 21
+   "draws": 370,
+   "knockdowns": 48
   },
   {
    "gene": "HSPE1",
-   "draws": 163,
-   "knockdowns": 21
+   "draws": 364,
+   "knockdowns": 46
+  },
+  {
+   "gene": "HSP90AA1",
+   "draws": 348,
+   "knockdowns": 48
+  },
+  {
+   "gene": "NPM1",
+   "draws": 334,
+   "knockdowns": 44
+  },
+  {
+   "gene": "PRDX1",
+   "draws": 332,
+   "knockdowns": 50
   },
   {
    "gene": "ENO1",
-   "draws": 162,
-   "knockdowns": 19
+   "draws": 329,
+   "knockdowns": 43
   },
   {
-   "gene": "SERBP1",
-   "draws": 160,
-   "knockdowns": 17
+   "gene": "HSP90AB1",
+   "draws": 314,
+   "knockdowns": 45
   },
   {
-   "gene": "PA2G4",
-   "draws": 159,
-   "knockdowns": 19
-  },
-  {
-   "gene": "CYCS",
-   "draws": 154,
-   "knockdowns": 18
+   "gene": "RAN",
+   "draws": 311,
+   "knockdowns": 41
   }
  ],
  "common_up": [
   {
    "gene": "MDK",
-   "draws": 161,
-   "knockdowns": 18
+   "draws": 299,
+   "knockdowns": 41
   },
   {
    "gene": "BTG2",
-   "draws": 148,
-   "knockdowns": 19
+   "draws": 242,
+   "knockdowns": 33
   },
   {
    "gene": "LGALS1",
-   "draws": 143,
-   "knockdowns": 19
+   "draws": 227,
+   "knockdowns": 35
+  },
+  {
+   "gene": "FTH1",
+   "draws": 211,
+   "knockdowns": 38
+  },
+  {
+   "gene": "APOE",
+   "draws": 208,
+   "knockdowns": 31
   },
   {
    "gene": "TUBA1A",
-   "draws": 131,
-   "knockdowns": 14
-  },
-  {
-   "gene": "BBLN",
-   "draws": 129,
-   "knockdowns": 18
-  },
-  {
-   "gene": "CPXM1",
-   "draws": 129,
-   "knockdowns": 13
+   "draws": 206,
+   "knockdowns": 29
   },
   {
    "gene": "SH3BGRL3",
-   "draws": 126,
-   "knockdowns": 20
+   "draws": 205,
+   "knockdowns": 36
   },
   {
-   "gene": "MT-CYB",
-   "draws": 118,
-   "knockdowns": 14
+   "gene": "BBLN",
+   "draws": 204,
+   "knockdowns": 31
   },
   {
-   "gene": "GYPB",
-   "draws": 115,
-   "knockdowns": 14
+   "gene": "ALAS2",
+   "draws": 199,
+   "knockdowns": 30
   },
   {
-   "gene": "SLC7A8",
-   "draws": 114,
-   "knockdowns": 12
+   "gene": "DDIT3",
+   "draws": 188,
+   "knockdowns": 34
   }
  ],
  "gaucher_truth": {
@@ -475,7 +593,7 @@
    "tag": "a_myc_k562",
    "baseline": "K562 cell 0",
    "gene": "MYC",
-   "rank": 1322,
+   "rank": 1267,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -486,14 +604,15 @@
    "target_both": 0,
    "mean_genes_down": 446.6,
    "mean_genes_up": 345.3,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass3",
    "tag": "b2_zbtb7a_k562",
    "baseline": "K562 cell 0",
    "gene": "ZBTB7A",
-   "rank": 13976,
+   "rank": 15974,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -504,14 +623,15 @@
    "target_both": 0,
    "mean_genes_down": 739.4,
    "mean_genes_up": 939.3,
-   "no_counts": true
+   "no_counts": true,
+   "tie_at_cut": false
   },
   {
    "folder": "pass3",
    "tag": "b3_gata1_k562",
    "baseline": "K562 cell 0",
    "gene": "GATA1",
-   "rank": 2305,
+   "rank": 2914,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -522,14 +642,15 @@
    "target_both": 0,
    "mean_genes_down": 2550.0,
    "mean_genes_up": 2511.0,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass3",
    "tag": "b4_klf1_k562",
    "baseline": "K562 cell 0",
    "gene": "KLF1",
-   "rank": 5515,
+   "rank": 5917,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -540,14 +661,15 @@
    "target_both": 0,
    "mean_genes_down": 879.6,
    "mean_genes_up": 1081.4,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass3",
    "tag": "b_bcl11a_k562",
    "baseline": "K562 cell 0",
    "gene": "BCL11A",
-   "rank": 10936,
+   "rank": 7580,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -558,16 +680,17 @@
    "target_both": 0,
    "mean_genes_down": 1344.8,
    "mean_genes_up": 715.4,
-   "no_counts": true
+   "no_counts": true,
+   "tie_at_cut": false
   },
   {
    "folder": "pass3",
    "tag": "c_cd47_k562",
    "baseline": "K562 cell 0",
    "gene": "CD47",
-   "rank": 993,
+   "rank": 1010,
    "on_gene_list": true,
-   "shown": true,
+   "shown": false,
    "in_mean_line": false,
    "draws": 16,
    "complete": 15,
@@ -576,14 +699,15 @@
    "target_both": 2,
    "mean_genes_down": 717.7,
    "mean_genes_up": 484.7,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": true
   },
   {
    "folder": "pass3",
    "tag": "d_sirpa_k562",
    "baseline": "K562 cell 0",
    "gene": "SIRPA",
-   "rank": 16678,
+   "rank": 16816,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -594,7 +718,8 @@
    "target_both": 0,
    "mean_genes_down": 350.9,
    "mean_genes_up": 488.9,
-   "no_counts": true
+   "no_counts": true,
+   "tie_at_cut": false
   },
   {
    "folder": "pass3",
@@ -612,14 +737,15 @@
    "target_both": 0,
    "mean_genes_down": 816.9,
    "mean_genes_up": 779.1,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass5",
    "tag": "p_bcl11a_k562pb",
    "baseline": "K562 pseudobulk",
    "gene": "BCL11A",
-   "rank": 12162,
+   "rank": 12264,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -630,7 +756,8 @@
    "target_both": 0,
    "mean_genes_down": 549.3,
    "mean_genes_up": 1647.0,
-   "no_counts": true
+   "no_counts": true,
+   "tie_at_cut": false
   },
   {
    "folder": "pass5",
@@ -648,7 +775,8 @@
    "target_both": 1,
    "mean_genes_down": 355.3,
    "mean_genes_up": 910.9,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass5",
@@ -666,7 +794,8 @@
    "target_both": 0,
    "mean_genes_down": 1002.5,
    "mean_genes_up": 994.0,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass5",
@@ -684,7 +813,8 @@
    "target_both": 0,
    "mean_genes_down": 581.6,
    "mean_genes_up": 703.5,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass5",
@@ -702,7 +832,8 @@
    "target_both": 0,
    "mean_genes_down": 1090.2,
    "mean_genes_up": 1527.0,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass5",
@@ -720,7 +851,8 @@
    "target_both": 0,
    "mean_genes_down": 552.9,
    "mean_genes_up": 794.6,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass5",
@@ -738,7 +870,8 @@
    "target_both": 0,
    "mean_genes_down": 312.5,
    "mean_genes_up": 509.1,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass5",
@@ -756,7 +889,8 @@
    "target_both": 0,
    "mean_genes_down": 864.2,
    "mean_genes_up": 2290.8,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
@@ -774,7 +908,8 @@
    "target_both": 0,
    "mean_genes_down": 959.4,
    "mean_genes_up": 1767.6,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
@@ -792,7 +927,8 @@
    "target_both": 0,
    "mean_genes_down": 1591.0,
    "mean_genes_up": 1582.0,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
@@ -810,14 +946,15 @@
    "target_both": 0,
    "mean_genes_down": 511.7,
    "mean_genes_up": 849.1,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
    "tag": "d_gba1_livermac",
    "baseline": "liver macrophage",
    "gene": "GBA1",
-   "rank": 2682,
+   "rank": 2690,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -828,14 +965,15 @@
    "target_both": 0,
    "mean_genes_down": 1084.4,
    "mean_genes_up": 603.8,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
    "tag": "d_gla_livermac",
    "baseline": "liver macrophage",
    "gene": "GLA",
-   "rank": 2373,
+   "rank": 2375,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -846,14 +984,15 @@
    "target_both": 0,
    "mean_genes_down": "",
    "mean_genes_up": "",
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
    "tag": "d_hbb_k562pb",
    "baseline": "K562 pseudobulk",
    "gene": "HBB",
-   "rank": 14106,
+   "rank": 15026,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -864,14 +1003,15 @@
    "target_both": 0,
    "mean_genes_down": 587.1,
    "mean_genes_up": 1201.6,
-   "no_counts": true
+   "no_counts": true,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
    "tag": "d_kcnn4_k562pb",
    "baseline": "K562 pseudobulk",
    "gene": "KCNN4",
-   "rank": 11306,
+   "rank": 11305,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -882,7 +1022,8 @@
    "target_both": 0,
    "mean_genes_down": 78.0,
    "mean_genes_up": 298.4,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
@@ -900,14 +1041,15 @@
    "target_both": 0,
    "mean_genes_down": 149.0,
    "mean_genes_up": 39.0,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
    "tag": "d_npc1_livermac",
    "baseline": "liver macrophage",
    "gene": "NPC1",
-   "rank": 6042,
+   "rank": 6057,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -918,7 +1060,8 @@
    "target_both": 0,
    "mean_genes_down": 1940.5,
    "mean_genes_up": 1123.2,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
@@ -936,7 +1079,8 @@
    "target_both": 0,
    "mean_genes_down": 1004.1,
    "mean_genes_up": 1292.3,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
@@ -954,7 +1098,8 @@
    "target_both": 0,
    "mean_genes_down": 410.2,
    "mean_genes_up": 1607.2,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
@@ -972,14 +1117,15 @@
    "target_both": 0,
    "mean_genes_down": 2556.0,
    "mean_genes_up": 2498.0,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
    "tag": "d_slc4a1_k562pb",
    "baseline": "K562 pseudobulk",
    "gene": "SLC4A1",
-   "rank": 18067,
+   "rank": 16748,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -990,14 +1136,15 @@
    "target_both": 0,
    "mean_genes_down": 1937.2,
    "mean_genes_up": 1908.9,
-   "no_counts": true
+   "no_counts": true,
+   "tie_at_cut": false
   },
   {
    "folder": "pass9",
    "tag": "d_smpd1_livermac",
    "baseline": "liver macrophage",
    "gene": "SMPD1",
-   "rank": 5690,
+   "rank": 5694,
    "on_gene_list": true,
    "shown": false,
    "in_mean_line": false,
@@ -1008,7 +1155,8 @@
    "target_both": 0,
    "mean_genes_down": 56.7,
    "mean_genes_up": 43.2,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass10",
@@ -1026,7 +1174,8 @@
    "target_both": 0,
    "mean_genes_down": 779.7,
    "mean_genes_up": 943.1,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass10",
@@ -1044,7 +1193,8 @@
    "target_both": 0,
    "mean_genes_down": 527.1,
    "mean_genes_up": 837.2,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass10",
@@ -1062,7 +1212,8 @@
    "target_both": 0,
    "mean_genes_down": 314.4,
    "mean_genes_up": 701.2,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass10",
@@ -1080,7 +1231,8 @@
    "target_both": 2,
    "mean_genes_down": 604.9,
    "mean_genes_up": 1086.2,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass10",
@@ -1098,7 +1250,8 @@
    "target_both": 0,
    "mean_genes_down": 2431.0,
    "mean_genes_up": 1295.0,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass10",
@@ -1116,7 +1269,8 @@
    "target_both": 0,
    "mean_genes_down": 265.4,
    "mean_genes_up": 546.8,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass10",
@@ -1134,7 +1288,8 @@
    "target_both": 0,
    "mean_genes_down": 450.8,
    "mean_genes_up": 743.1,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
   },
   {
    "folder": "pass10",
@@ -1152,7 +1307,616 @@
    "target_both": 0,
    "mean_genes_down": 276.7,
    "mean_genes_up": 491.4,
-   "no_counts": false
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_abcg5_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "ABCG5",
+   "rank": 12251,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 15,
+   "target_down": 0,
+   "target_up": 4,
+   "target_both": 0,
+   "mean_genes_down": 531.5,
+   "mean_genes_up": 1040.7,
+   "no_counts": true,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_cubn_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "CUBN",
+   "rank": 11219,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 8,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 422.5,
+   "mean_genes_up": 754.5,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_dhfr_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "DHFR",
+   "rank": 1061,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 12,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 448.2,
+   "mean_genes_up": 492.7,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_epb42_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "EPB42",
+   "rank": 16234,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 10,
+   "target_down": 0,
+   "target_up": 2,
+   "target_both": 0,
+   "mean_genes_down": 1130.3,
+   "mean_genes_up": 1520.3,
+   "no_counts": true,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_gclc_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "GCLC",
+   "rank": 5357,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 10,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 760.2,
+   "mean_genes_up": 1028.3,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_glrx5_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "GLRX5",
+   "rank": 871,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 6,
+   "target_down": 1,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 308.2,
+   "mean_genes_up": 542.3,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_gpi_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "GPI",
+   "rank": 1431,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 7,
+   "target_down": 7,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 827.0,
+   "mean_genes_up": 1099.0,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_hba1_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "HBA1",
+   "rank": 2145,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 11,
+   "target_down": 1,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 445.4,
+   "mean_genes_up": 592.7,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_hbd_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "HBD",
+   "rank": 1870,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 12,
+   "target_down": 0,
+   "target_up": 7,
+   "target_both": 0,
+   "mean_genes_down": 665.9,
+   "mean_genes_up": 962.3,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_hbg1_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "HBG1",
+   "rank": 234,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 11,
+   "target_down": 0,
+   "target_up": 7,
+   "target_both": 0,
+   "mean_genes_down": 617.3,
+   "mean_genes_up": 1215.5,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_lars2_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "LARS2",
+   "rank": 4758,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 7,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 406.0,
+   "mean_genes_up": 749.1,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rpl11_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPL11",
+   "rank": 30,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 4,
+   "target_down": 4,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 258.0,
+   "mean_genes_up": 1779.2,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rpl15_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPL15",
+   "rank": 24,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 11,
+   "target_down": 11,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 384.9,
+   "mean_genes_up": 1056.3,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rpl17_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPL17",
+   "rank": 67,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 3,
+   "target_down": 3,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 1579.0,
+   "mean_genes_up": 3201.0,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rpl27_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPL27",
+   "rank": 115,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 13,
+   "target_down": 13,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 149.8,
+   "mean_genes_up": 975.8,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rpl31_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPL31",
+   "rank": 280,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 5,
+   "target_down": 5,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 579.4,
+   "mean_genes_up": 1659.2,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rpl35a_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPL35A",
+   "rank": 93,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 14,
+   "target_down": 14,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 225.2,
+   "mean_genes_up": 2318.6,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rpl5_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPL5",
+   "rank": 45,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 0,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": "",
+   "mean_genes_up": "",
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rpl9_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPL9",
+   "rank": 53,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 3,
+   "target_down": 3,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 2231.7,
+   "mean_genes_up": 2448.0,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rps10_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPS10",
+   "rank": 194,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 16,
+   "target_down": 16,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 95.0,
+   "mean_genes_up": 327.9,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rps24_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPS24",
+   "rank": 52,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 4,
+   "target_down": 4,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 217.2,
+   "mean_genes_up": 2331.5,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rps26_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPS26",
+   "rank": 142,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 16,
+   "target_down": 16,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 121.0,
+   "mean_genes_up": 1392.2,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rps29_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPS29",
+   "rank": 109,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 16,
+   "target_down": 16,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 125.0,
+   "mean_genes_up": 563.4,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_rps7_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "RPS7",
+   "rank": 37,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 8,
+   "target_down": 1,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 345.1,
+   "mean_genes_up": 1351.8,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_sbds_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "SBDS",
+   "rank": 952,
+   "on_gene_list": true,
+   "shown": true,
+   "in_mean_line": true,
+   "draws": 16,
+   "complete": 9,
+   "target_down": 9,
+   "target_up": 2,
+   "target_both": 2,
+   "mean_genes_down": 826.6,
+   "mean_genes_up": 1728.3,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_sec23b_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "SEC23B",
+   "rank": 4536,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 8,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 659.9,
+   "mean_genes_up": 891.9,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_slc19a2_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "SLC19A2",
+   "rank": 7566,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 10,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 532.6,
+   "mean_genes_up": 872.9,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_slc25a38_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "SLC25A38",
+   "rank": 5244,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 15,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 390.3,
+   "mean_genes_up": 550.7,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_spta1_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "SPTA1",
+   "rank": 8765,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 4,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 754.8,
+   "mean_genes_up": 1021.0,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_sptb_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "SPTB",
+   "rank": 7933,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 13,
+   "target_down": 1,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 965.8,
+   "mean_genes_up": 1393.6,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_tf_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "TF",
+   "rank": 9310,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 10,
+   "target_down": 0,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 762.5,
+   "mean_genes_up": 966.3,
+   "no_counts": false,
+   "tie_at_cut": false
+  },
+  {
+   "folder": "pass11",
+   "tag": "k_umps_k562pb",
+   "baseline": "K562 pseudobulk",
+   "gene": "UMPS",
+   "rank": 2127,
+   "on_gene_list": true,
+   "shown": false,
+   "in_mean_line": false,
+   "draws": 16,
+   "complete": 8,
+   "target_down": 2,
+   "target_up": 0,
+   "target_both": 0,
+   "mean_genes_down": 609.2,
+   "mean_genes_up": 848.5,
+   "no_counts": false,
+   "tie_at_cut": false
   }
  ]
 }

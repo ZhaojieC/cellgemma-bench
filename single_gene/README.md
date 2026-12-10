@@ -17,14 +17,23 @@ pip install numpy scipy
 python single_gene/score_knockdowns.py --check
 ```
 
-It reads every draw in `results/pass3`, `pass5`, `pass9` and `pass10`, prints the tables and ends
-with
+It reads every draw in `results/pass3`, `pass5`, `pass9`, `pass10` and `pass11`, prints the tables
+and ends with
 
 ```
 5 of 5 tables reproduced
 ```
 
-Without `--check` the script writes the five tables into `single_gene/out/`.
+Without `--check` the script writes the five tables into `single_gene/out/`. Two further scripts
+read the same draws and need `score_knockdowns.py` to have run first:
+
+```
+python single_gene/specificity.py      # the gene under the other knockdowns of the same baseline
+python single_gene/score_nametest.py   # the name test of the edited prompts
+```
+
+They write four more files into `single_gene/out/`. The copies in this repository are the ones the
+paper quotes, so `git diff --stat single_gene/out` stays empty when every script is run again.
 
 ## The answers
 
@@ -38,10 +47,24 @@ Every question was asked with the settings of the first paper: temperature 0.7 a
 | `results/pass9` | the same K562 pseudobulk | RPS19, EPB41, PIEZO1, ANK1, KCNN4, HBB, SLC4A1 |
 | `results/pass9` | liver macrophage profile (`*_livermac`) | LIPA, SLC40A1, CYBB, GLA, GBA1, SMPD1, NPC1 |
 | `results/pass10` | the K562 pseudobulk | HBG2, TPI1, HSPA9, HK1, CYBB, LIPA, SLC40A1, GBA1 (32 draws) |
+| `results/pass11` | the same K562 pseudobulk | 32 panel genes, 16 the prompt shows and 16 it does not (`k_*`) |
+| `results/pass11` | the same K562 pseudobulk | the name test: the 21 knockdowns of passes 9 and 10 asked again with one edit to the gene lists (`n_*`) |
 
 Passes 3 and 5 are the answers of the first paper. The files of these passes do not store the
 name of the baseline, so `python -m cgread report` prints its default label for them. The table
 above is the record.
+
+The 32 knockdowns of `results/pass11` were fixed before they were asked: the 16 shown genes are
+the diagnostic-grade red-cell panel genes the prompt shows that had not been asked yet, and the
+other 16 were drawn from the 49 it does not show with `random.Random(20261209).sample`.
+
+- shown: GLRX5, HBG1, RPL5, RPL9, RPL11, RPL15, RPL17, RPL27, RPL31, RPL35A, RPS7, RPS10, RPS24,
+  RPS26, RPS29, SBDS
+- not shown: ABCG5, CUBN, DHFR, EPB42, GCLC, GPI, HBA1, HBD, LARS2, SEC23B, SLC19A2, SLC25A38,
+  SPTA1, SPTB, TF, UMPS
+
+The `n_*` records of the same folder are not plain knockdowns. Each carries an edited prompt under
+`prompt_edit`, so `score_knockdowns.py` leaves them out and `score_nametest.py` reads them.
 
 ## Reading rules
 
@@ -50,13 +73,20 @@ above is the record.
 - Listed up and listed down are counted separately. They are never added.
 - A gene that is not on the gene list of the K562 decoder cannot be stored by any answer. *GBA1*
   is such a gene. It is left out of the test on the knocked-down gene.
+- Ranks come from a stable sort of the baseline, so a block of genes that share a value keeps the
+  order of the model's own gene list. Many genes do share one: 6219 genes of the single cell take
+  136 values. A gene whose value equals that of the last gene the prompt shows sits on the cut, and
+  the tie rule alone decides whether the prompt shows it. The column `tie_at_cut` marks those
+  genes, so none of them is silent.
 
 ## Files
 
 ```
 score_knockdowns.py        the tables from the stored answers (numpy and scipy)
+specificity.py             the knocked-down gene under the other knockdowns of the same baseline
+score_nametest.py          the name test of the edited prompts
 baseline_ranks.csv         rank of every knocked-down gene and every reference gene in the three
-                           baselines, and whether the prompt shows it
+                           baselines, whether the prompt shows it, and whether it sits on the cut
 ground_truth_gaucher.json  27 genes with a direction measured in Gaucher patients, each with its
                            source
 panel_gene_ranks.csv       rank of the 135 diagnostic-grade genes of three PanelApp panels in
@@ -70,6 +100,11 @@ out/knockdown_overlap.csv       overlap of two answers to the same and to differ
 out/knockdown_common_genes.csv  the genes most answers list whatever was knocked down
 out/gaucher_truth_counts.csv    the reference genes under the GBA1 knockdown and under seven
                                 other knockdowns
+out/knockdown_specificity.csv   per knockdown: the fraction of its own draws that list the gene
+                                down, and its fraction under every other knockdown
+out/knockdown_specificity.json  the two groups, the Mann-Whitney tests and the specific genes
+out/nametest_scores.csv         per knockdown: the fraction before and after the edit
+out/nametest_summary.json       the two arms, the Fisher and the Wilcoxon test
 ```
 
 `baseline_ranks.csv` can be built again from the files distributed with the model. This needs
