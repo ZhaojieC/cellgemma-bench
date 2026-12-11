@@ -2,8 +2,8 @@
 
 Stored answers, tables and the scoring script for the second paper
 
-> Z. Chai and G. E. Karniadakis, *Asking a Cell-Response Language Model about Single-Gene
-> Diseases* (2026).
+> Z. Chai and G. E. Karniadakis, *Asking the Cell-Response Language Model CellGemma: Prompt
+> Coverage, Specificity and Inference Cost* (2026).
 
 The paper asks CellGemma for the response to the knockdown of one gene. A knockdown lowers its
 own gene. So the first thing to read in an answer is whether the knocked-down gene is listed as

@@ -346,6 +346,41 @@ def score(kds, OUT):
         grp["shown"]["mean_of_questions_up"], grp["not shown"]["mean_of_questions_up"],
         grp.get("mann_whitney_p_up", float("nan"))))
 
+    # the third read-out fixed in advance: the overlap between the answers to DIFFERENT knockdowns,
+    # per knockdown (its complete draws against the complete draws of every other knockdown), by group
+    perd = {}
+    for (t1, d1, u1), (t2, d2, u2) in itertools.combinations(draws, 2):
+        if t1 == t2:
+            continue
+        for t in (t1, t2):
+            perd.setdefault(t, {"down": [], "up": []})
+            perd[t]["down"].append(jac(d1, d2))
+            perd[t]["up"].append(jac(u1, u2))
+    grpd = {}
+    for shown in (True, False):
+        key = "shown" if shown else "not shown"
+        grpd[key] = {"knockdowns": 0, "per_knockdown_mean_down": {}, "per_knockdown_mean_up": {}}
+        for t, v in sorted(perd.items()):
+            if shown_of[t] is not shown:
+                continue
+            grpd[key]["knockdowns"] += 1
+            for lst in ("down", "up"):
+                vv = [z for z in v[lst] if z == z]
+                grpd[key]["per_knockdown_mean_" + lst][t] = round(float(np.mean(vv)), 4) if vv else None
+        for lst in ("down", "up"):
+            vals = [z for z in grpd[key]["per_knockdown_mean_" + lst].values() if z is not None]
+            grpd[key]["mean_of_knockdowns_" + lst] = round(float(np.mean(vals)), 4) if vals else None
+    for lst in ("down", "up"):
+        a_, n_ = ([z for z in grpd[k]["per_knockdown_mean_" + lst].values() if z is not None] for k in ("shown", "not shown"))
+        if a_ and n_:
+            grpd["mann_whitney_p_" + lst] = float(stats.mannwhitneyu(a_, n_, alternative="two-sided").pvalue)
+    summary["overlap_different_knockdowns_by_group"] = grpd
+    for lst in ("down", "up"):
+        print("  different knockdowns, per knockdown, listed %-4s: shown %s (n %d), not shown %s (n %d), Mann-Whitney p = %.3g" % (
+            lst, grpd["shown"]["mean_of_knockdowns_" + lst], grpd["shown"]["knockdowns"],
+            grpd["not shown"]["mean_of_knockdowns_" + lst], grpd["not shown"]["knockdowns"],
+            grpd.get("mann_whitney_p_" + lst, float("nan"))))
+
     # genes the answers have in common whatever was knocked down
     ntag = len({t for t, _, _ in draws})
     with open(os.path.join(OUT, "knockdown_common_genes.csv"), "w", newline="") as fo:
