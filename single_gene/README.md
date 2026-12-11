@@ -24,16 +24,52 @@ and ends with
 5 of 5 tables reproduced
 ```
 
-Without `--check` the script writes the five tables into `single_gene/out/`. Two further scripts
-read the same draws and need `score_knockdowns.py` to have run first:
+Without `--check` the script writes the five tables into `single_gene/out/`. Three further
+scripts read the same draws. The first two need `score_knockdowns.py` to have run first:
 
 ```
 python single_gene/specificity.py      # the gene under the other knockdowns of the same baseline
 python single_gene/score_nametest.py   # the name test of the edited prompts
+python single_gene/cost.py             # what a question costs
 ```
 
-They write four more files into `single_gene/out/`. The copies in this repository are the ones the
-paper quotes, so `git diff --stat single_gene/out` stays empty when every script is run again.
+The first two write four more files into `single_gene/out/`. The copies in this repository are the
+ones the paper quotes, so `git diff --stat single_gene/out` stays empty when every script is run
+again.
+
+## What a question costs
+
+`cost.py` prices the runs. Each record holds the generate time of the question and, per draw, the
+tokens it decoded and whether the model ended it. One generate call returns a batch of draws and
+runs until every draw in the batch has stopped, so a batch costs its longest draw:
+
+```
+steps = sum over batches of max(new_tokens + 1 if the draw ended itself) over the batch
+```
+
+```
+python single_gene/cost.py             # the tables
+python single_gene/cost.py --check     # every cost number of the paper
+```
+
+`--check` ends with
+
+```
+36 of 36 numbers reproduced
+```
+
+It reads `results/pass5`, `pass9`, `pass10` and `pass11` for the 83 questions of this paper, all
+on one H100, and `results/gpu` for the four cards of the first paper, repriced per decode step.
+Time is linear in the decode steps with an R-squared of 0.997 and a slope of 44.95 ms per step,
+so a
+question costs the length of its answers and nothing else. The token budget of a question is what
+the 16384-token context leaves after its prompt, 11470 to 12280 tokens here, and a draw that runs
+to it holds its whole batch open to the end.
+
+The number of draws decoded at a time is not stored in the records. It was 8 for every question
+and for three of the four cards, and 2 on the 3090, the one card that cannot hold eight streams of
+this context; `--batch` sets it. The seconds in each record are generate time alone. Loading the
+model is in `results/gpu/model_load_seconds.json`.
 
 ## The answers
 
@@ -85,6 +121,7 @@ The `n_*` records of the same folder are not plain knockdowns. Each carries an e
 score_knockdowns.py        the tables from the stored answers (numpy and scipy)
 specificity.py             the knocked-down gene under the other knockdowns of the same baseline
 score_nametest.py          the name test of the edited prompts
+cost.py                    decode steps, the rate per step and the cost of one usable answer
 baseline_ranks.csv         rank of every knocked-down gene and every reference gene in the three
                            baselines, whether the prompt shows it, and whether it sits on the cut
 ground_truth_gaucher.json  27 genes with a direction measured in Gaucher patients, each with its
