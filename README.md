@@ -1,9 +1,15 @@
 # cellgemma-bench
 
-Code, stored answers and a small benchmark for the paper
+Code, stored answers and a small benchmark for two papers
 
+> Z. Chai and G. E. Karniadakis, *Asking the Cell-Response Language Model CellGemma: Prompt
+> Coverage, Specificity and Inference Cost*, bioRxiv 2026.12.11.773294 (2026).
+> https://www.biorxiv.org/content/10.64898/2026.12.11.773294v1
+> (called the second paper below, folder `single_gene/`)
+>
 > Z. Chai and G. E. Karniadakis, *Auditing CellGemma: An Independent Evaluation of a
-> Cell-Response Language Model* (2026).
+> Cell-Response Language Model* (2026). Manuscript in preparation.
+> (called the paper below)
 
 [CellGemma](https://huggingface.co/google/cellgemma-e4b) is a language model that is given a cell
 as text and writes, as text, which genes go up and which go down after a knockdown, a cytokine or
@@ -245,10 +251,17 @@ as curated and distributed by CZ CELLxGENE Discover under CC BY 4.0. The sources
 
 ## Cite
 
-Our paper is not online yet. Until it is, please cite the model this repository is about:
+If you use the stored answers, the scorer or `cgread`, please cite
+
+> Z. Chai and G. E. Karniadakis, *Asking the Cell-Response Language Model CellGemma: Prompt
+> Coverage, Specificity and Inference Cost*, bioRxiv 2026.12.11.773294 (2026).
+> https://doi.org/10.64898/2026.12.11.773294
+
+and the model this repository is about:
 
 > E. Wang, P. Mahmoudieh, W. Zhou, D. Zhu, *et al.*, *Predicting Transcriptional Responses to
 > Diverse Perturbations with CellGemma*, technical report, Google DeepMind, 1 December 2026.
 > Model: https://huggingface.co/google/cellgemma-e4b
 
-and link to this repository. The reference of our paper will be added here when it is online.
+*Auditing CellGemma*, the first paper, is in preparation. Its reference will be added here when it
+is online.
