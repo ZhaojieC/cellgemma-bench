@@ -1,6 +1,8 @@
 # Single-gene diseases
 
-Stored answers, tables and the scoring script for the second paper
+[Preprint](https://doi.org/10.64898/2026.12.11.773294) · [BibTeX](../CellGemma.bib) · [Stored tables](out/)
+
+Stored responses, tables and scoring code for the bioRxiv preprint
 
 > Z. Chai and G. E. Karniadakis, *Asking the Cell-Response Language Model CellGemma: Prompt
 > Coverage, Specificity and Inference Cost*, bioRxiv 2026.12.11.773294 (2026).
@@ -38,6 +40,22 @@ The first two write four more files into `single_gene/out/`. The copies in this 
 ones the paper quotes, so `git diff --stat single_gene/out` stays empty when every script is run
 again.
 
+## Reading the denominators
+
+To recover the 53 targets from the per-target CSV, select rows with
+`baseline = K562 pseudobulk` and `on_gene_list = True`. This excludes the two
+GBA1 records because that target is outside the K562 decoder’s output vocabulary.
+The `shown` column records a separate property, whether a target appears in
+the baseline prompt.
+
+The K562 baseline list contained 23 of the 53 targets. Of those 23, 17 were reported
+as decreased in a majority of completed responses. One target, RPL5, had no complete
+response in 16 draws. The abstract counts all 23 targets. The console summary counts
+only the 22 with a complete response, so it prints **17 of 22**.
+For the 30 targets absent from the baseline list, both counts give **3 of 30**.
+
+[Per-target counts](out/knockdown_scores.csv) · [Summary by baseline](out/knockdown_summary.json)
+
 ## What a question costs
 
 `cost.py` prices the runs. Each record holds the generate time of the question and, per draw, the
@@ -60,7 +78,7 @@ python single_gene/cost.py --check     # every cost number of the paper
 ```
 
 It reads `results/pass5`, `pass9`, `pass10` and `pass11` for the 83 questions of this paper, all
-on one H100, and `results/gpu` for the four cards of the first paper, repriced per decode step.
+on one H100, and `results/gpu` for the four cards of the companion audit, repriced per decode step.
 Time is linear in the decode steps with an R-squared of 0.997 and a slope of 44.95 ms per step,
 so a
 question costs the length of its answers and nothing else. The token budget of a question is what
@@ -74,7 +92,7 @@ model is in `results/gpu/model_load_seconds.json`.
 
 ## The answers
 
-Every question was asked with the settings of the first paper: temperature 0.7 and a context of
+Every question was asked with the settings of the companion audit: temperature 0.7 and a context of
 16384 tokens. Each has 16 draws. The second *GBA1* run has 32.
 
 | folder | baseline | knockdowns |
@@ -87,7 +105,7 @@ Every question was asked with the settings of the first paper: temperature 0.7 a
 | `results/pass11` | the same K562 pseudobulk | 32 panel genes, 16 the prompt shows and 16 it does not (`k_*`) |
 | `results/pass11` | the same K562 pseudobulk | the name test: the 21 knockdowns of passes 9 and 10 asked again with one edit to the gene lists (`n_*`) |
 
-Passes 3 and 5 are the answers of the first paper. The files of these passes do not store the
+Passes 3 and 5 are the answers of the companion audit. The files of these passes do not store the
 name of the baseline, so `python -m cgread report` prints its default label for them. The table
 above is the record.
 

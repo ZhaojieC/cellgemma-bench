@@ -1,37 +1,54 @@
 # cellgemma-bench
 
-Code, stored answers and a small benchmark for two papers
+**How often does CellGemma report a decrease in the gene that was knocked down?**
+We tested 53 targets in a K562 pseudobulk profile. CellGemma reported a decrease in most completed
+responses for 17 of 23 targets listed in the baseline prompt and 3 of 30 targets absent
+from that list. [See how incomplete responses are counted](single_gene/README.md#reading-the-denominators).
 
-> Z. Chai and G. E. Karniadakis, *Asking the Cell-Response Language Model CellGemma: Prompt
-> Coverage, Specificity and Inference Cost*, bioRxiv 2026.12.11.773294 (2026).
-> https://www.biorxiv.org/content/10.64898/2026.12.11.773294v1
-> (called the second paper below, folder `single_gene/`)
->
-> Z. Chai and G. E. Karniadakis, *Auditing CellGemma: An Independent Evaluation of a
-> Cell-Response Language Model* (2026). Manuscript in preparation.
-> (called the paper below)
+[**Asking the Cell-Response Language Model CellGemma: Prompt Coverage, Specificity and Inference Cost**](https://doi.org/10.64898/2026.12.11.773294)
+
+Zhaojie Chai and George Em Karniadakis · bioRxiv preprint · 14 December 2026
+
+[Reproduce the tables](single_gene/README.md) · [Inference cost](single_gene/README.md#what-a-question-costs) · [BibTeX](CellGemma.bib) · [Citation and model credit](#cite)
+
+## Reproduce the bioRxiv results without a GPU
+
+From the repository root, use the stored responses to check the tables and the reported
+inference costs. You do not need the model weights or a model account.
+
+```bash
+python -m pip install numpy scipy
+python single_gene/score_knockdowns.py --check
+python single_gene/cost.py --check
+```
+
+The checks should finish with `5 of 5 tables reproduced` and `36 of 36 numbers reproduced`.
+The [single-gene guide](single_gene/README.md) also covers specificity and the name test.
+
+## Companion study and benchmark
+
+*Auditing CellGemma: An Independent Evaluation of a Cell-Response Language Model*
+is a separate manuscript in preparation by Zhaojie Chai and George Em Karniadakis.
+The benchmark sections below refer to that study.
 
 [CellGemma](https://huggingface.co/google/cellgemma-e4b) is a language model that is given a cell
 as text and writes, as text, which genes go up and which go down after a knockdown, a cytokine or
-a drug. This repository is about how to read what it writes. It gives you three things:
+a drug. This repository is about how to read what it writes. The companion audit includes the following resources.
 
-1. every answer behind the paper, and one command that recomputes the paper's numbers from them;
-2. a small tool, `cgread`, that asks the model your own question the way the paper does;
-3. the questions and the literature directions we scored against, and a scorer that takes a plain
+1. Every answer from the audit and a command that reproduces its headline numbers.
+2. A small tool, `cgread`, that asks the model your own question using the audit settings.
+3. The questions and the literature directions we scored against, and a scorer that takes a plain
    table, so that another model or a later version of this one can be put through the same test.
 
-The folder [`single_gene/`](single_gene/README.md) holds the answers, the tables and the scoring
-script of a second paper, on the knockdown of single disease genes.
-
-## One command, no GPU
+### Reproduce the companion audit without a GPU
 
 ```
 pip install numpy
 python reproduce.py
 ```
 
-It reads `results/` (39 questions, 16 draws each, and four timing runs), prints the tables of
-the paper and ends with
+It reads `results/` (39 questions, 16 draws each, and four timing runs), checks the audit tables
+and ends with
 
 ```
 32 of 32 headline numbers reproduced
@@ -77,7 +94,7 @@ python -m cgread ask --dataset k562 --baseline pool --knockdown MYC \
 python -m cgread report my_results/myc.json --genes MYC,PSAP
 ```
 
-The report looks like this (the *CD47* knockdown of the paper):
+The report looks like this (the *CD47* knockdown in the audit):
 
 ```
 c_cd47_k562  (k562, baseline cell:0)
@@ -100,11 +117,11 @@ Options of `ask`:
 - `--knockdown GENE` or `--cytokine GENE` take the description of the gene from the knowledge
   graph sentences distributed with the model. `--text` takes any perturbation text, for example a
   drug with its SMILES string.
-- `--draws` (16), `--temperature` (0.7) and `--context` (16384) are the settings of the paper.
+- `--draws` (16), `--temperature` (0.7) and `--context` (16384) are the settings of the audit.
 
 ## The benchmark
 
-`benchmark/questions.json` holds the 34 questions of the paper. `benchmark/ground_truth.json`
+`benchmark/questions.json` holds the 34 questions of the audit. `benchmark/ground_truth.json`
 holds 16 entries (20 question and gene pairs) whose direction a primary source reports in the
 stated human cells, each with its reference. Pairs without such a source are left out and not scored.
 
@@ -147,7 +164,7 @@ python -m cgread score-csv my_model.csv                 # no GPU, no numpy
 ```
 
 prints every pair with the call on your table and, beside it, the call of the data-set average.
-That average is the change CellGemma gives a gene its answer does not list (Eq. 1 of the paper);
+That average is the change CellGemma gives a gene its answer does not list (Eq. 1 of the audit);
 the CellGemma report calls it the mean-shift baseline. It needs no model, and it is the reference
 a model should beat. It always predicts some change, so it is scored only on pairs with a
 direction. To compare with the average change of your own training data instead, give a table
@@ -206,13 +223,13 @@ One JSON file per question: the perturbation text, the number of prompt tokens a
 for the answer, and for every draw whether the model ended it (`finished`), the lengths of its
 lists, how many genes it repeated or listed both ways, and what it says about each watched gene.
 Files written by this package also hold the full up and down lists of every draw. The files in
-`results/` come from the scripts the paper was made with; they hold the first hundred genes of
+`results/` come from the audit scripts. They hold the first hundred genes of
 each list and the watched genes.
 
 ## Files
 
 ```
-reproduce.py                 the numbers of the paper from results/, no GPU
+reproduce.py                 the audit results from results/, no GPU
 cgread/model.py              prompt, generation, decoder call, one question asked many times
 cgread/read.py               reading rules: complete draws, listed up and down, scoring
 cgread/table.py              the table route: export our answers, score any model's table
@@ -220,9 +237,9 @@ cgread/baselines.py          the baselines that need no model, and the McNemar t
 cgread/decoder.py            the decoder network of the model card
 benchmark/                   the questions, the literature directions, our answers as a table
                              and the data-set average of each pair
-results/pass3 ... pass7      every draw of every question of the paper
-results/pass9, pass10        every draw of the knockdowns of the second paper
-single_gene/                 the second paper: scoring script, gene ranks and tables
+results/pass3 ... pass7      stored responses for the audit
+results/pass9 ... pass11     further responses used in the bioRxiv preprint
+single_gene/                 preprint scoring, gene ranks, timing checks and tables
 results/gpu                  the same question timed on four kinds of GPU
 data/monocyte_baseline.json  pseudobulk of 4292 classical monocytes of four healthy donors
 data/macrophage_baselines.json  pseudobulk of liver macrophages, Kupffer cells and spleen macrophages
@@ -251,13 +268,13 @@ as curated and distributed by CZ CELLxGENE Discover under CC BY 4.0. The sources
 
 ## Cite
 
-If you use the stored answers, the scorer or `cgread`, please cite
+If you build on the single-gene study, its stored responses or its analyses, please cite the [preprint](https://doi.org/10.64898/2026.12.11.773294). [BibTeX](CellGemma.bib)
 
 > Z. Chai and G. E. Karniadakis, *Asking the Cell-Response Language Model CellGemma: Prompt
 > Coverage, Specificity and Inference Cost*, bioRxiv 2026.12.11.773294 (2026).
 > https://doi.org/10.64898/2026.12.11.773294
 
-and the model this repository is about:
+If your work uses CellGemma, please also credit the original model.
 
 > E. Wang, P. Mahmoudieh, W. Zhou, D. Zhu, *et al.*, *Predicting Transcriptional Responses to
 > Diverse Perturbations with CellGemma*, technical report, Google DeepMind, 1 December 2026.
